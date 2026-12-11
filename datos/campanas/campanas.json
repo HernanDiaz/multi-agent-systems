@@ -1,0 +1,124 @@
+[
+ {
+  "id": "F1",
+  "nombre": "Primavera en bici",
+  "fechas": "del 15 al 28 de marzo",
+  "descuento_maximo": 15,
+  "unidades_minimas": 3,
+  "flota": 5,
+  "ofertas": {
+   "ventas": 2,
+   "taller": 2,
+   "alquiler": 2
+  },
+  "accesorios_posibles": 4,
+  "packs": 4
+ },
+ {
+  "id": "F2",
+  "nombre": "Vuelta al cole",
+  "fechas": "del 1 al 14 de septiembre",
+  "descuento_maximo": 10,
+  "unidades_minimas": 3,
+  "flota": 4,
+  "ofertas": {
+   "ventas": 2,
+   "empresas": 1,
+   "taller": 1,
+   "alquiler": 1
+  },
+  "accesorios_posibles": 4,
+  "packs": 2
+ },
+ {
+  "id": "F3",
+  "nombre": "Semana de la movilidad",
+  "fechas": "del 16 al 22 de septiembre",
+  "descuento_maximo": 20,
+  "unidades_minimas": 4,
+  "flota": 5,
+  "ofertas": {
+   "empresas": 2,
+   "ventas": 1,
+   "alquiler": 2
+  },
+  "accesorios_posibles": 4,
+  "packs": 2
+ },
+ {
+  "id": "F4",
+  "nombre": "Rebajas de verano",
+  "fechas": "del 1 al 15 de julio",
+  "descuento_maximo": 15,
+  "unidades_minimas": 4,
+  "flota": 4,
+  "ofertas": {
+   "ventas": 2,
+   "empresas": 1,
+   "taller": 2
+  },
+  "accesorios_posibles": 4,
+  "packs": 2
+ },
+ {
+  "id": "F5",
+  "nombre": "Día de la bicicleta",
+  "fechas": "el 3 de junio",
+  "descuento_maximo": 10,
+  "unidades_minimas": 3,
+  "flota": 5,
+  "ofertas": {
+   "taller": 2,
+   "alquiler": 2,
+   "ventas": 1
+  },
+  "accesorios_posibles": 4,
+  "packs": 4
+ },
+ {
+  "id": "F6",
+  "nombre": "Ruta de otoño",
+  "fechas": "del 1 al 31 de octubre",
+  "descuento_maximo": 15,
+  "unidades_minimas": 5,
+  "flota": 5,
+  "ofertas": {
+   "alquiler": 2,
+   "taller": 1,
+   "empresas": 2
+  },
+  "accesorios_posibles": 3,
+  "packs": 3
+ },
+ {
+  "id": "F7",
+  "nombre": "Navidad sobre ruedas",
+  "fechas": "del 1 al 24 de diciembre",
+  "descuento_maximo": 20,
+  "unidades_minimas": 3,
+  "flota": 4,
+  "ofertas": {
+   "ventas": 2,
+   "empresas": 2,
+   "taller": 1,
+   "alquiler": 1
+  },
+  "accesorios_posibles": 4,
+  "packs": 2
+ },
+ {
+  "id": "F8",
+  "nombre": "Empresas en marcha",
+  "fechas": "del 1 al 31 de mayo",
+  "descuento_maximo": 15,
+  "unidades_minimas": 4,
+  "flota": 5,
+  "ofertas": {
+   "empresas": 2,
+   "ventas": 2,
+   "taller": 1
+  },
+  "accesorios_posibles": 4,
+  "packs": 1
+ }
+]

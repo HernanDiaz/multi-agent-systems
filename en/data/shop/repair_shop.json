@@ -1,0 +1,47 @@
+{
+ "hourly_rate": 30,
+ "services": {
+  "basic tune-up": {"price": 35, "includes": "adjusting the gears and brakes, lubricating the drivetrain, tire pressure and bolt torque"},
+  "full tune-up": {"price": 75, "includes": "the basic tune-up, truing both wheels and bleeding the hydraulic brakes"},
+  "e-bike tune-up": {"price": 55, "includes": "diagnosis of the motor and the electrical system and software update; e-bikes only"},
+  "battery check": {"price": 25, "includes": "measuring the capacity the battery still has"}
+ },
+ "jobs": {
+  "replace inner tube": {"hours": 0.25, "part": "inner tube"},
+  "replace tire": {"hours": 0.25, "part": "tire"},
+  "replace brake pads (one wheel)": {"hours": 0.25, "part": "brake pads (set for one wheel)"},
+  "replace chain": {"hours": 0.5, "part": "chain"},
+  "replace shift cable": {"hours": 0.5, "part": "shift cable with housing"},
+  "replace brake cable": {"hours": 0.5, "part": "brake cable with housing"},
+  "bleed hydraulic brake (one)": {"hours": 0.5, "part": null},
+  "true wheel (one)": {"hours": 0.5, "part": null},
+  "replace cog": {"hours": 0.5, "part": "cog"}
+ },
+ "parts": {
+  "inner tube": 7,
+  "city tire": 25,
+  "mountain tire": 39,
+  "road tire": 35,
+  "brake pads (set for one wheel)": 18,
+  "9- or 10-speed chain": 29,
+  "11- or 12-speed chain": 45,
+  "shift cable with housing": 12,
+  "brake cable with housing": 10,
+  "cog": 49
+ },
+ "history": [
+  {"customer": "CL-0003", "date": "2026-07-02", "bike": "Mountain 29 (bought at another store)", "jobs": ["basic tune-up", "replace chain"], "amount": 79.0},
+  {"customer": "CL-0005", "date": "2026-09-30", "bike": "Aero 3 (order NC-11020)", "jobs": ["basic tune-up"], "amount": 0.0, "note": "free first tune-up already used"},
+  {"customer": "CL-0011", "date": "2026-05-20", "bike": "E-City 400 (store invoice I-2026-0312, delivered 2026-03-15)", "jobs": ["e-bike tune-up"], "amount": 55.0},
+  {"customer": "CL-0007", "date": "2025-11-12", "bike": "Classic Cruiser (store invoice I-2024-0877, delivered 2024-10-02)", "jobs": ["full tune-up", "replace tire"], "amount": 107.5}
+ ],
+ "schedule": {
+  "2026-10-08": {"free_slots": 0},
+  "2026-10-09": {"free_slots": 2},
+  "2026-10-12": {"free_slots": 0, "note": "holiday"},
+  "2026-10-13": {"free_slots": 1},
+  "2026-10-14": {"free_slots": 3},
+  "2026-10-15": {"free_slots": 0},
+  "2026-10-16": {"free_slots": 4}
+ }
+}

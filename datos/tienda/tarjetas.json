@@ -1,0 +1,58 @@
+{
+ "ventas": {
+  "nombre": "ventas",
+  "descripcion": "Catálogo, precios de venta al público, existencias, envíos y formas de pago de la tienda online.",
+  "habilidades": [
+   {"id": "precio", "nombre": "Precio de un producto", "descripcion": "Precio con IVA de cualquier producto del catálogo.", "ejemplos": ["¿Cuánto cuesta la Gravel Ruta?"]},
+   {"id": "existencias", "nombre": "Existencias y reposición", "descripcion": "Unidades por talla y fecha de la próxima reposición.", "ejemplos": ["¿Queda la Montaña 29 en talla L?"]},
+   {"id": "envio", "nombre": "Gastos de envío", "descripcion": "Coste del envío de un pedido según el destino y el importe.", "ejemplos": ["¿Cuánto cuesta enviar 94 euros de compra a Santa Cruz de Tenerife?"]},
+   {"id": "pago", "nombre": "Formas de pago", "descripcion": "Formas de pago, plazos y transferencias.", "ejemplos": ["¿Puedo pagar a plazos?"]}
+  ],
+  "necesita": "Para un envío, el destino (ciudad o código postal) y el importe de la compra. No conoce a los clientes: la ciudad de un cliente la sabe atención al cliente.",
+  "no_hace": "Precios y descuentos para empresas (empresas), presupuestos de taller (taller), alquileres (alquiler)."
+ },
+ "atencion": {
+  "nombre": "atencion",
+  "descripcion": "Clientes, pedidos de la web, devoluciones, cambios y garantía.",
+  "habilidades": [
+   {"id": "cliente", "nombre": "Datos de un cliente", "descripcion": "Ciudad, código de cliente y números de sus pedidos.", "ejemplos": ["¿En qué ciudad vive Elena Martín?"]},
+   {"id": "pedido", "nombre": "Datos de un pedido", "descripcion": "Líneas, tallas, importes, envío, estado, fechas de pedido y de entrega, destino y pago.", "ejemplos": ["¿Cuándo se entregó el pedido CN-10482?"]},
+   {"id": "devolucion", "nombre": "Devoluciones y cambios", "descripcion": "Si se puede devolver o cambiar un producto, hasta cuándo y cuánto se reembolsa.", "ejemplos": ["¿Puedo devolver hoy las alforjas del pedido CN-10544?"]}
+  ],
+  "necesita": "El nombre del cliente o el número de pedido.",
+  "no_hace": "Precios de productos que no están en un pedido (ventas), presupuestos de taller (taller), empresas (empresas)."
+ },
+ "taller": {
+  "nombre": "taller",
+  "descripcion": "Presupuestos de revisiones y reparaciones, historial del taller de cada cliente y agenda.",
+  "habilidades": [
+   {"id": "presupuesto", "nombre": "Presupuesto de taller", "descripcion": "Precio total de un trabajo: servicio, mano de obra y piezas, con la revisión gratuita, los descuentos, la urgencia, el suplemento de las eléctricas y la recogida a domicilio.", "ejemplos": ["¿Cuánto cuesta una revisión completa y cambiar la cadena de 11 velocidades?"]},
+   {"id": "historial", "nombre": "Historial del taller", "descripcion": "Bicicletas de un cliente que han pasado por el taller, con su fecha de entrega y los trabajos hechos.", "ejemplos": ["¿Qué se le hizo a la Paseo Clásica de Carmen Díez?"]},
+   {"id": "agenda", "nombre": "Agenda", "descripcion": "Huecos libres un día concreto.", "ejemplos": ["¿Hay hueco el 14 de octubre?"]}
+  ],
+  "necesita": "Los trabajos que se piden, el tipo de bicicleta y si es eléctrica, y el nombre del cliente si la compró en la tienda (para la revisión gratuita) o pide recogida a domicilio (que solo se hace en Oviedo: la ciudad la sabe atención al cliente). Si la bicicleta es de alquiler o de una empresa, da el presupuesto con las tarifas normales: los descuentos o la franquicia los aplican alquiler o empresas.",
+  "no_hace": "Precios de venta de bicicletas (ventas), condiciones de alquiler (alquiler) o de empresas (empresas)."
+ },
+ "alquiler": {
+  "nombre": "alquiler",
+  "descripcion": "Alquiler de bicicletas por horas, días o semanas, fianzas, seguro, retrasos y rutas guiadas.",
+  "habilidades": [
+   {"id": "precio_alquiler", "nombre": "Precio de un alquiler", "descripcion": "Precio según el modelo, la duración y los días (con el recargo de fin de semana y la tarifa semanal), con seguro y extras.", "ejemplos": ["¿Cuánto cuesta una eléctrica cinco días con seguro?"]},
+   {"id": "rutas", "nombre": "Rutas guiadas", "descripcion": "Precio por persona, niños, grupos, suplemento eléctrico y plazas libres un día.", "ejemplos": ["¿Quedan plazas en la Senda del Oso el sábado?"]},
+   {"id": "danos", "nombre": "Daños en una bici de alquiler", "descripcion": "Cuánto paga el cliente por una avería: con seguro, la franquicia; sin seguro, la reparación entera (pide el presupuesto al taller).", "ejemplos": ["He pinchado con una bici alquilada sin seguro, ¿cuánto pago?"]}
+  ],
+  "necesita": "El modelo de bicicleta de alquiler, las fechas o las horas, y el número y la edad de las personas en las rutas.",
+  "no_hace": "Presupuestos de reparación (taller), ventas de productos (ventas)."
+ },
+ "empresas": {
+  "nombre": "empresas",
+  "descripcion": "Clientes empresa: compras de flotas con descuento por volumen, renting, bonos de mantenimiento y contratos.",
+  "habilidades": [
+   {"id": "flota", "nombre": "Compra de una flota", "descripcion": "Precio para una empresa que compra cinco o más bicicletas, con el descuento por volumen y el IVA.", "ejemplos": ["Somos una empresa y queremos diez Urbana 5, ¿cuánto pagamos?"]},
+   {"id": "renting", "nombre": "Renting", "descripcion": "Cuotas mensuales, cancelación y compra al final del contrato.", "ejemplos": ["¿Cuánto cuesta el renting de tres E-Urbana 400 a 24 meses?"]},
+   {"id": "contratos", "nombre": "Contratos de empresas cliente", "descripcion": "Estado del contrato, bonos y revisiones que quedan, descuentos en el taller para empresas.", "ejemplos": ["¿Cuántas revisiones le quedan al Ayuntamiento de Siero?"]}
+  ],
+  "necesita": "El nombre de la empresa si ya es cliente; para descuentos sobre el taller, el presupuesto normal del taller.",
+  "no_hace": "Ventas a particulares (ventas), presupuestos de taller con tarifas normales (taller)."
+ }
+}

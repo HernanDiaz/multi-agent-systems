@@ -1,0 +1,58 @@
+{
+ "sales": {
+  "name": "sales",
+  "description": "Catalog, retail prices, stock, shipping and payment methods of the online store.",
+  "skills": [
+   {"id": "price", "name": "Price of a product", "description": "Price including tax of any product in the catalog.", "examples": ["How much is the Gravel Road?"]},
+   {"id": "stock", "name": "Stock and restocking", "description": "Units by size and date of the next restock.", "examples": ["Is the Mountain 29 still available in size L?"]},
+   {"id": "shipping", "name": "Shipping costs", "description": "Cost of shipping an order by destination and amount.", "examples": ["How much does it cost to ship a $94 purchase to Honolulu?"]},
+   {"id": "payment", "name": "Payment methods", "description": "Payment methods, installments and bank transfers.", "examples": ["Can I pay in installments?"]}
+  ],
+  "needs": "For shipping, the destination (city or ZIP code) and the amount of the purchase. It does not know the customers: customer service knows a customer's city.",
+  "does_not_do": "Prices and discounts for businesses (business), repair estimates (repair_shop), rentals (rentals)."
+ },
+ "customer_service": {
+  "name": "customer_service",
+  "description": "Customers, website orders, returns, exchanges and warranty.",
+  "skills": [
+   {"id": "customer", "name": "Customer details", "description": "City, customer code and the numbers of their orders.", "examples": ["What city does Ellen Martin live in?"]},
+   {"id": "order", "name": "Order details", "description": "Lines, sizes, amounts, shipping, status, order and delivery dates, destination and payment.", "examples": ["When was order NC-10482 delivered?"]},
+   {"id": "returns", "name": "Returns and exchanges", "description": "Whether a product can be returned or exchanged, until when and how much is refunded.", "examples": ["Can I return the panniers from order NC-10544 today?"]}
+  ],
+  "needs": "The customer's name or the order number.",
+  "does_not_do": "Prices of products that are not in an order (sales), repair estimates (repair_shop), businesses (business)."
+ },
+ "repair_shop": {
+  "name": "repair_shop",
+  "description": "Estimates for tune-ups and repairs, each customer's repair shop history and the schedule.",
+  "skills": [
+   {"id": "estimate", "name": "Repair estimate", "description": "Total price of a job: service, labor and parts, with the free tune-up, the discounts, the rush surcharge, the e-bike surcharge and home pickup.", "examples": ["How much is a full tune-up and replacing the 11-speed chain?"]},
+   {"id": "history", "name": "Repair shop history", "description": "A customer's bikes that have been through the repair shop, with their delivery date and the jobs done.", "examples": ["What was done to Carol Dixon's Classic Cruiser?"]},
+   {"id": "schedule", "name": "Schedule", "description": "Free slots on a given day.", "examples": ["Is there a slot on October 14?"]}
+  ],
+  "needs": "The jobs requested, the type of bike and whether it is electric, and the customer's name if they bought it at the store (for the free tune-up) or ask for home pickup (only done in Portland: customer service knows the city). If the bike is a rental or belongs to a business, it gives the estimate at the regular prices: rentals or business apply the discounts or the deductible.",
+  "does_not_do": "Retail prices of bikes (sales), rental terms (rentals) or business terms (business)."
+ },
+ "rentals": {
+  "name": "rentals",
+  "description": "Bike rentals by the hour, day or week, deposits, insurance, late returns and guided rides.",
+  "skills": [
+   {"id": "rental_price", "name": "Price of a rental", "description": "Price by model, length and days (with the weekend surcharge and the weekly rate), with insurance and extras.", "examples": ["How much is an e-bike for five days with insurance?"]},
+   {"id": "rides", "name": "Guided rides", "description": "Price per person, children, groups, e-bike surcharge and free spots on a day.", "examples": ["Are there spots left on the Banks–Vernonia Trail on Saturday?"]},
+   {"id": "damage", "name": "Damage to a rental bike", "description": "How much the customer pays for a breakdown: with insurance, the deductible; without insurance, the whole repair (ask the repair shop for the estimate).", "examples": ["I got a flat on a rental bike without insurance, how much do I pay?"]}
+  ],
+  "needs": "The rental bike model, the dates or hours, and the number and age of the people on the rides.",
+  "does_not_do": "Repair estimates (repair_shop), product sales (sales)."
+ },
+ "business": {
+  "name": "business",
+  "description": "Business customers: fleet purchases with a volume discount, leasing, maintenance plans and contracts.",
+  "skills": [
+   {"id": "fleet", "name": "Buying a fleet", "description": "Price for a business buying five or more bikes, with the volume discount and the sales tax.", "examples": ["We are a company and we want ten City 5 bikes, how much do we pay?"]},
+   {"id": "leasing", "name": "Leasing", "description": "Monthly payments, cancellation and buying the bikes at the end of the contract.", "examples": ["How much does it cost to lease three E-City 400 for 24 months?"]},
+   {"id": "contracts", "name": "Business customer contracts", "description": "Status of the contract, maintenance plans and tune-ups left, repair shop discounts for businesses.", "examples": ["How many tune-ups does the City of Gresham have left?"]}
+  ],
+  "needs": "The business's name if it is already a customer; for discounts on repairs, the repair shop's regular estimate.",
+  "does_not_do": "Sales to individuals (sales), repair estimates at regular prices (repair_shop)."
+ }
+}

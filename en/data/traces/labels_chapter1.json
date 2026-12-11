@@ -1,0 +1,401 @@
+[
+ {
+  "form": "full · team",
+  "id": "C07",
+  "cause": "A2",
+  "secondary": null,
+  "note": "Customer service reads delivery date 2026-09-17 from get_order as \"October 17\" and concludes the window has not started; the front desk answers \"no\" instead of 2026-10-17."
+ },
+ {
+  "form": "full · team",
+  "id": "C09",
+  "cause": "S1",
+  "secondary": null,
+  "note": "The front desk asks sales, which has no order tool, for the shipping on NC-11340 instead of customer service, so the $14.95 in the order record is never read."
+ },
+ {
+  "form": "full · team",
+  "id": "C12",
+  "cause": "A2",
+  "secondary": null,
+  "note": "Customer service misreads the delivery date 2026-09-04 as October 4 and says the return is within 30 days; delivered 34 days ago, the right answer is no."
+ },
+ {
+  "form": "full · team",
+  "id": "C14",
+  "cause": "A2",
+  "secondary": "M2",
+  "note": "Customer service never calls get_order, so it misses that NC-11340 went to Honolulu, and answers only \"free if in the contiguous US\"; the front desk turns that conditional into \"yes\"."
+ },
+ {
+  "form": "full · team",
+  "id": "C21",
+  "cause": "A1",
+  "secondary": null,
+  "note": "The repair shop charges only the $25 battery check and omits the e-bike surcharge of 0.25 h x $30 = $7.50 per visit, giving 25 instead of 32.50."
+ },
+ {
+  "form": "full · team",
+  "id": "C23",
+  "cause": "A1",
+  "secondary": null,
+  "note": "The repair shop applies the 20% rush surcharge to labor and parts (20% of $47 = $9.40, total $56.40) when it applies only to the $15 labor, which gives $50."
+ },
+ {
+  "form": "full · team",
+  "id": "C27",
+  "cause": "M1",
+  "secondary": null,
+  "note": "The front desk asks the repair shop for a plain tune-up plus shift cable on a City 5 without saying it is the first tune-up of a bike bought here on 2026-09-17, so the shop charges $35 + $15 + $12 = $62 instead of free tune-up + 50% labor = $19.50."
+ },
+ {
+  "form": "full · team",
+  "id": "C28",
+  "cause": "M1",
+  "secondary": "A1",
+  "note": "The front desk's question drops that the City 5 was bought here within six months, so the shop does not subtract the $35 basic tune-up or halve the tire labor; it also leaves out the 2 x 0.25 h tire labor, giving 125 instead of 97.50."
+ },
+ {
+  "form": "full · team",
+  "id": "C29",
+  "cause": "S1",
+  "secondary": null,
+  "note": "The front desk never asks customer service what bike NC-11302 holds (Mountain 29, size L) and passes the order number to sales as a product ref with a made-up size M, so sales never gets the 2026-10-14 restock date."
+ },
+ {
+  "form": "full · team",
+  "id": "C31",
+  "cause": "A1",
+  "secondary": null,
+  "note": "The repair shop prices both tires as parts only ($78) and leaves out 2 x 0.25 h x $30 = $15 of labor; the front desk adds $75 + $78 + $89 = 242 instead of 257."
+ },
+ {
+  "form": "full · team",
+  "id": "C33",
+  "cause": "A1",
+  "secondary": null,
+  "note": "Customer service has the exchange rule (a second order placed within 30 days of delivery ships free) but does not apply it or look up NC-10990's delivery date; sales then quotes the standard $4.95 instead of 0."
+ },
+ {
+  "form": "full · team",
+  "id": "C34",
+  "cause": "M3",
+  "secondary": null,
+  "note": "Sales cannot price the shipping without the destination; customer service then reports San Juan, but the front desk never takes it back to sales (Puerto Rico = $9.95) and declares the $4.95 correct."
+ },
+ {
+  "form": "full · team",
+  "id": "C35",
+  "cause": "S1",
+  "secondary": "M2",
+  "note": "The front desk never asks customer service for Ellen Martin's city (Honolulu), so sales assumes the contiguous US and gives free shipping; the front desk then answers with the shipping figure 0.00 instead of 94 + 14.95 = 108.95."
+ },
+ {
+  "form": "full · team",
+  "id": "C36",
+  "cause": "S1",
+  "secondary": null,
+  "note": "The front desk never asks customer service where Marina Baez lives (San Juan), so sales assumes contiguous-US free shipping and the total is 79 instead of 79 + 9.95 = 88.95."
+ },
+ {
+  "form": "full · team",
+  "id": "C37",
+  "cause": "A2",
+  "secondary": null,
+  "note": "The repair shop lists $75 + $15 + $29 correctly but adds them up to $120 instead of $119 (pickup is free since the estimate is over $100)."
+ },
+ {
+  "form": "full · team",
+  "id": "C38",
+  "cause": "A1",
+  "secondary": null,
+  "note": "The repair shop prices the basic tune-up on the E-City 400 at $35 without the e-bike surcharge of 0.25 h x $30 = $7.50; the front desk adds the $10 pickup and gets 45 instead of 52.50."
+ },
+ {
+  "form": "full · team",
+  "id": "C39",
+  "cause": "S1",
+  "secondary": null,
+  "note": "The front desk never asks customer service where Laura Green lives (Seattle); the repair shop says pickup is only within Portland, but the front desk answers yes."
+ },
+ {
+  "form": "full · team",
+  "id": "C40",
+  "cause": "M1",
+  "secondary": "M2",
+  "note": "The front desk asks customer service about stock instead of whether NC-11020 (delivered 2026-09-11) is still in the exchange window, so eligibility is never checked; it then throws away sales' 3 units in size 56 and answers no."
+ },
+ {
+  "form": "full · team",
+  "id": "C41",
+  "cause": "S1",
+  "secondary": null,
+  "note": "The front desk asks sales, which cannot read orders, for the contents and shipping of NC-11460 instead of customer service, so the $49 helmet is never found and no total ($49 + $69 = $118, free shipping) is given."
+ },
+ {
+  "form": "full · team",
+  "id": "C42",
+  "cause": "M2",
+  "secondary": null,
+  "note": "Sales gives the items at $99 + $39 = $138 and free shipping; the front desk answers with the shipping figure 0 instead of the total 138."
+ },
+ {
+  "form": "full · team",
+  "id": "C44",
+  "cause": "A2",
+  "secondary": null,
+  "note": "Customer service answers that it has no information on James Scott's city without calling find_customer (Austin, so free shipping); the front desk gives up instead of answering 1290 + 89 = 1379."
+ },
+ {
+  "form": "full · team",
+  "id": "C45",
+  "cause": "M1",
+  "secondary": null,
+  "note": "The front desk asks rentals only for the daily mountain-bike rate and leaves out that the rental is on Saturday, so the 10% weekend surcharge is never applied: 28 instead of 30.80."
+ },
+ {
+  "form": "full · team",
+  "id": "C47",
+  "cause": "A1",
+  "secondary": null,
+  "note": "Rentals claims insurance is included in the $45 day rate and charges 5 x $45 = $225, missing both the cheaper weekly rate ($220) and the $6/day e-bike insurance ($30): 225 instead of 250."
+ },
+ {
+  "form": "full · team",
+  "id": "C48",
+  "cause": "A1",
+  "secondary": null,
+  "note": "Rentals works out correctly that only 3 of 12 spots are left but still answers that four people fit; the front desk relays yes instead of no."
+ },
+ {
+  "form": "full · team",
+  "id": "C53",
+  "cause": "A2",
+  "secondary": null,
+  "note": "Business calls lease_payments with arguments it does not accept (model, term), gets errors and gives up, so it never reads the $65 x 3 = $195 rate."
+ },
+ {
+  "form": "full · team",
+  "id": "C55",
+  "cause": "S1",
+  "secondary": null,
+  "note": "The front desk sends the City of Gresham's maintenance-plan question to the repair shop instead of business (get_business shows 3 tune-ups left); the repair shop says it has no such plan."
+ },
+ {
+  "form": "full · team",
+  "id": "C56",
+  "cause": "A2",
+  "secondary": "V1",
+  "note": "Business misuses lease_payments (unsupported model/term arguments) and never gets the $159/month E-Cargo rate; the front desk then makes up 4588, which no tool supports (right: 7632 + 1269 = 8901)."
+ },
+ {
+  "form": "full · team",
+  "id": "C57",
+  "cause": "M1",
+  "secondary": "A2",
+  "note": "The front desk asks business only for the City 5 price and tax rate, leaving out the quantity of ten, so the 12% fleet discount is never applied; it then adds 10% tax on top of the tax-inclusive $589 and gets 6479 instead of 5183.20."
+ },
+ {
+  "form": "full · team",
+  "id": "C58",
+  "cause": "S1",
+  "secondary": null,
+  "note": "The front desk only asks sales for prices and never consults business, so the 8% fleet discount on the five Folding 20 is missed: 2940 instead of 2728.40."
+ },
+ {
+  "form": "full · team",
+  "id": "C59",
+  "cause": "S1",
+  "secondary": null,
+  "note": "The front desk never asks business about the City of Gresham's maintenance plan (10% off non-tune-up jobs), so the repair shop's $44 is passed on instead of $39.60."
+ },
+ {
+  "form": "full · team",
+  "id": "C60",
+  "cause": "S1",
+  "secondary": "A1",
+  "note": "The front desk never asks business about Rose City Couriers' lease (crash repairs at -20%, before tax), and the repair shop also omits the 0.25 h e-bike surcharge: 30 instead of 37.50 x 0.8 / 1.1 = 27.27."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C07",
+  "cause": "A2",
+  "secondary": null,
+  "note": "Customer service adds 30 days to delivery date 2026-09-17 and gets October 16 instead of 2026-10-17; the front desk relays it unchanged."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C20",
+  "cause": "A1",
+  "secondary": null,
+  "note": "The repair shop charges only the $10 brake cable part on top of the $35 tune-up and leaves out the 0.5 h x $30 = $15 labor: 45 instead of 60."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C21",
+  "cause": "A1",
+  "secondary": null,
+  "note": "The repair shop charges only the $25 battery check and says no extra labor applies, omitting the e-bike surcharge of 0.25 h x $30 = $7.50: 25 instead of 32.50."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C22",
+  "cause": "A1",
+  "secondary": null,
+  "note": "At 62% the battery is under warranty, so the check isn't charged and neither is the e-bike surcharge, but the repair shop mixes up the threshold and charges the $25 check: 25 instead of 0."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C27",
+  "cause": "A1",
+  "secondary": null,
+  "note": "The repair shop correctly makes the first basic tune-up free but leaves out the 50% labor discount for a wear part replaced in that visit, charging $15 + $12 = $27 instead of $7.50 + $12 = $19.50."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C28",
+  "cause": "A1",
+  "secondary": null,
+  "note": "The repair shop reads \"no visits to the repair shop\" as not qualifying for the first-tune-up offer (it means the opposite) and also leaves out the 2 x 0.25 h tire labor: 125 instead of 40 + 7.50 + 50 = 97.50."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C29",
+  "cause": "V1",
+  "secondary": null,
+  "note": "Customer service finds the Mountain 29 in size L but makes up a restock date of 2026-10-22 (\"expected delivery + 7 days\"), which no tool gives; get_stock says 2026-10-14, and the front desk relays the made-up date."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C30",
+  "cause": "S1",
+  "secondary": null,
+  "note": "The front desk asks only sales, which cannot read orders, what lock is on NC-11033; customer service (U-Lock, $59) is never consulted, so the $79 - $59 = $20 difference is never worked out."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C31",
+  "cause": "A1",
+  "secondary": "S2",
+  "note": "The repair shop leaves out the $15 tire labor ($153 instead of $168); sales then claims the customer only asked about the helmet, and the front desk follows it and answers 89 instead of 257."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C32",
+  "cause": "S1",
+  "secondary": "M1",
+  "note": "The front desk asks sales, not customer service, for the contents of NC-11302 (Mountain 29, $749, size L), and it turns \"same size\" into a made-up size 18, so the $1290 - $749 = $541 difference is never worked out."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C34",
+  "cause": "M3",
+  "secondary": "S2",
+  "note": "Sales cannot price the shipping without the order; customer service reports San Juan but goes outside its part to say $4.95 is correct, and nobody takes the destination back to sales for the Puerto Rico rate of $9.95."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C35",
+  "cause": "S1",
+  "secondary": null,
+  "note": "The front desk never asks customer service for Ellen Martin's city (Honolulu), and sales assumes the contiguous US with free shipping: 94 instead of 94 + 14.95 = 108.95."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C36",
+  "cause": "S1",
+  "secondary": "A1",
+  "note": "The front desk never asks customer service where Marina Baez lives (San Juan); sales assumes the contiguous US and even claims $79 is under $50, charging $4.95: 83.95 instead of 88.95."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C37",
+  "cause": "A2",
+  "secondary": null,
+  "note": "The repair shop lists $75 + $29 + $15 but adds them to $104 instead of $119; the front desk relays it."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C38",
+  "cause": "A1",
+  "secondary": null,
+  "note": "The repair shop's second answer replaces the $35 basic tune-up with the $55 e-bike tune-up, and both answers leave out the 0.25 h e-bike surcharge; the front desk takes 55 + 10 = 65 instead of 35 + 7.50 + 10 = 52.50."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C39",
+  "cause": "S1",
+  "secondary": null,
+  "note": "The front desk never asks customer service where Laura Green lives (Seattle, outside the Portland pickup area) and answers with a price, 45, instead of no."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C41",
+  "cause": "S1",
+  "secondary": "A1",
+  "note": "The front desk asks sales, not customer service, about order NC-11460 (helmet $49), and sales wrongly says a special-order product cannot be added, so no total ($49 + $69 = $118, free shipping) is given."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C47",
+  "cause": "A1",
+  "secondary": null,
+  "note": "Rentals adds 5 x $45 + 5 x $6 = $255 and misses that from three days the cheaper weekly rate of $220 applies: 255 instead of 250."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C48",
+  "cause": "A1",
+  "secondary": null,
+  "note": "Rentals works out 12 - 9 = 3 spots left but still says the four of them fit; the front desk relays yes instead of no."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C53",
+  "cause": "A2",
+  "secondary": "S2",
+  "note": "Business calls lease_payments with unsupported arguments and gives up; the front desk turns to sales, which makes up a lease rate of $1590 / 12 = $132.50, giving 397.50 instead of 3 x $65 = 195."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C55",
+  "cause": "S1",
+  "secondary": "S2",
+  "note": "The front desk asks the repair shop instead of business (City of Gresham has 3 tune-ups left); the repair shop decides the city has no plan and answers 0."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C56",
+  "cause": "A2",
+  "secondary": null,
+  "note": "Business calls lease_payments with an unsupported model argument and get_business with a made-up name, gets errors and gives up; there is no figure, so the answer is \"unable to determine\" instead of 8901."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C57",
+  "cause": "M3",
+  "secondary": "S2",
+  "note": "Business lacks the City 5 catalog price that sales has; the front desk gets $589 from sales but never takes it back to business for the 12% fleet discount, and sales computes the total itself as 10 x $589 = 5890 instead of 5183.20."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C58",
+  "cause": "S1",
+  "secondary": "S2",
+  "note": "The front desk never consults business, and sales computes the total itself at catalog price, 2940, without the 8% fleet discount on the five Folding 20 (2728.40)."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C59",
+  "cause": "S1",
+  "secondary": "A1",
+  "note": "The front desk never consults business about the City of Gresham's plan (10% off), and the repair shop leaves out the $15 chain labor, answering $29 instead of $44 x 0.9 = $39.60."
+ },
+ {
+  "form": "full · team with the message",
+  "id": "C60",
+  "cause": "S1",
+  "secondary": "A1",
+  "note": "The front desk never asks business about Rose City Couriers' lease (crash repairs at -20%, before tax), and the repair shop wrongly drops the e-bike 0.25 h surcharge: 30 instead of 27.27."
+ }
+]

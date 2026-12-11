@@ -1,0 +1,1484 @@
+{
+ "4_solo_14_herramientas_3_manuales": {
+  "resumen": {
+   "total": {
+    "consultas": 44,
+    "aciertos": 27,
+    "llamadas": 129,
+    "tokens": 630597
+   },
+   "un_departamento": {
+    "consultas": 26,
+    "aciertos": 20,
+    "llamadas": 76,
+    "tokens": 373079
+   },
+   "varios": {
+    "consultas": 18,
+    "aciertos": 7,
+    "llamadas": 53,
+    "tokens": 257518
+   }
+  },
+  "filas": [
+   {
+    "id": "C01",
+    "departamentos": [
+     "ventas"
+    ],
+    "esperada": 990,
+    "respuesta": "990\n\nRESPUESTA: 990",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 9008,
+    "tokens_salida": 36
+   },
+   {
+    "id": "C02",
+    "departamentos": [
+     "ventas"
+    ],
+    "esperada": 4,
+    "respuesta": "4\n\nRESPUESTA: 4",
+    "acierta": true,
+    "llamadas": 3,
+    "tokens_entrada": 13736,
+    "tokens_salida": 59
+   },
+   {
+    "id": "C03",
+    "departamentos": [
+     "ventas"
+    ],
+    "esperada": 14.95,
+    "respuesta": "El envío a Santa Cruz de Tenerife, que pertenece a Canarias, cuesta 14,95 euros más los impuestos de importación, que corren a cargo del cliente. Como el pedido es de luces (producto no específico), se aplica el precio de envío para Canarias.\n\nRESPUESTA: 14.95",
+    "acierta": true,
+    "llamadas": 3,
+    "tokens_entrada": 13996,
+    "tokens_salida": 126
+   },
+   {
+    "id": "C04",
+    "departamentos": [
+     "ventas"
+    ],
+    "esperada": "2026-11-05",
+    "respuesta": "No existe la referencia EU-600 en el catálogo de productos. Por lo tanto, no se puede determinar la fecha de reposición de esta bicicleta. \n\nRESPUESTA: no",
+    "acierta": false,
+    "llamadas": 2,
+    "tokens_entrada": 8998,
+    "tokens_salida": 69
+   },
+   {
+    "id": "C05",
+    "departamentos": [
+     "ventas"
+    ],
+    "esperada": 300,
+    "respuesta": "A partir de 300 euros de compra se puede pagar a plazos.  \n\nRESPUESTA: 300",
+    "acierta": true,
+    "llamadas": 1,
+    "tokens_entrada": 4478,
+    "tokens_salida": 28
+   },
+   {
+    "id": "C06",
+    "departamentos": [
+     "ventas"
+    ],
+    "esperada": 758.95,
+    "respuesta": "763.95\nRESPUESTA: 763.95",
+    "acierta": false,
+    "llamadas": 6,
+    "tokens_entrada": 30764,
+    "tokens_salida": 143
+   },
+   {
+    "id": "C07",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": "2026-10-17",
+    "respuesta": "Laura Gómez tiene derecho a devolver la bicicleta del pedido CN-10482 hasta 30 días naturales desde la entrega. La entrega fue el 2026-09-17, por lo que el plazo de devolución termina el 2026-10-17.\n\nRESPUESTA: 2026-10-17",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 9177,
+    "tokens_salida": 115
+   },
+   {
+    "id": "C08",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": "retrasado",
+    "respuesta": "retrasado",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 9180,
+    "tokens_salida": 30
+   },
+   {
+    "id": "C09",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": 14.95,
+    "respuesta": "RESPUESTA: 14.95",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 9204,
+    "tokens_salida": 37
+   },
+   {
+    "id": "C10",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": 14,
+    "respuesta": "14 días",
+    "acierta": true,
+    "llamadas": 12,
+    "tokens_entrada": 62885,
+    "tokens_salida": 286
+   },
+   {
+    "id": "C11",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": 2,
+    "respuesta": "Laura Gómez ha hecho 2 pedidos en la web.\n\nRESPUESTA: 2",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 9045,
+    "tokens_salida": 44
+   },
+   {
+    "id": "C12",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": "no",
+    "respuesta": "Sí, puede devolver las alforjas hoy. El derecho de desistimiento es de 30 días naturales desde la entrega, y hoy es el día 34 después de la entrega, por lo que ya ha expirado el plazo.\n\nRESPUESTA: no",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 18803,
+    "tokens_salida": 186
+   },
+   {
+    "id": "C13",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": "2026-10-10",
+    "respuesta": "RESPUESTA: 2026-10-10",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 9240,
+    "tokens_salida": 42
+   },
+   {
+    "id": "C14",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": "no",
+    "respuesta": "La recogida de devoluciones es gratuita en la península, pero el cliente está en Santa Cruz de Tenerife, que es una isla (Canarias). Según las condiciones, el coste del envío de vuelta corre a cargo del cliente desde Baleares y Canarias. Por lo tanto, no se incluye la recogida gratis.\n\nRESPUESTA: no",
+    "acierta": true,
+    "llamadas": 3,
+    "tokens_entrada": 14046,
+    "tokens_salida": 134
+   },
+   {
+    "id": "C15",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 60,
+    "respuesta": "El cambio de cadena para una bici de montaña de 11 velocidades cuesta:\n\n- **Mano de obra**: 0.5 horas a 30 euros por hora = 15 euros  \n- **Pieza**: Cadena de 11 o 12 velocidades = 45 euros  \n\nTotal = 15 + 45 = **60 euros**\n\nRESPUESTA: 60",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 9597,
+    "tokens_salida": 110
+   },
+   {
+    "id": "C16",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 3,
+    "respuesta": "RESPUESTA: 3",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 9012,
+    "tokens_salida": 37
+   },
+   {
+    "id": "C17",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 126,
+    "respuesta": "La revisión completa cuesta 75 euros y ya incluye el purgado de los frenos hidráulicos y el centrado de las ruedas. Para cambiar las pastillas de freno de las dos ruedas, se necesitan dos trabajos de \"cambiar pastillas de freno (una rueda)\", cada uno de 0.25 horas de mano de obra.  \n\nMano de obra:  \n0.25 horas × 2 = 0.50 horas  \n0.50 horas × 30 euros/hora = 15 euros  \n\nPiezas:  \n2 juegos de pastillas de freno × 18 euros = 36 euros  \n\nTotal:  \n75 (revisión completa) + 15 (mano de obra) + 36 (piezas) = 126 euros  \n\nRESPUESTA: 126",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 9605,
+    "tokens_salida": 213
+   },
+   {
+    "id": "C18",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 55,
+    "respuesta": "55 euros",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 9549,
+    "tokens_salida": 23
+   },
+   {
+    "id": "C19",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 114,
+    "respuesta": "El cliente desea cambiar las dos cubiertas y las dos cámaras de su bici de carretera. Según las tarifas del taller:\n\n- Cambiar una cubierta de carretera cuesta 35 euros (pieza) y 0.25 horas de mano de obra.\n- Cambiar una cámara cuesta 7 euros (pieza) y 0.25 horas de mano de obra.\n\nCalculamos el costo total:\n\n1. **Piezas**:\n   - 2 cubiertas: 2 × 35 = 70 euros\n   - 2 cámaras: 2 × 7 = 14 euros\n   - Total piezas: 70 + 14 = 84 euros\n\n2. **Mano de obra**:\n   - 2 cubiertas: 2 × 0.25 = 0.5 horas\n   - 2 cámaras: 2 × 0.25 = 0.5 horas\n   - Total horas: 1 hora\n   - Tarifa por hora: 30 euros\n   - Mano de obra: 1 × 30 = 30 euros\n\n3. **Total del presupuesto**:\n   - 84 + 30 = 114 euros\n\nRESPUESTA: 114",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 9603,
+    "tokens_salida": 310
+   },
+   {
+    "id": "C20",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 60,
+    "respuesta": "El cliente Carmen Díez compró su Paseo Clásica el 2024-10-02. La primera revisión básica es gratuita si se hace en los seis meses siguientes a la entrega. El cálculo de la fecha de seis meses después: sumamos 180 días a 2024-10-02, lo que da 2025-04-11. Como hoy es 2026-10-08, ya han pasado más de seis meses. Por lo tanto, no se aplica la revisión gratuita.\n\nEl trabajo solicitado es:\n- Cambiar el cable de freno trasero: 0.5 horas de mano de obra a 30 €/hora = 15 €, más la pieza de 10 €.\n- Revisión básica: 35 € (ya incluye el ajuste de frenos, pero como se cambia el cable, se aplica el servicio).\n\nTotal = 15 € (mano de obra) + 10 € (pieza) + 35 € (revisión básica) = 60 €.\n\nRESPUESTA: 60",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 20513,
+    "tokens_salida": 369
+   },
+   {
+    "id": "C21",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 32.5,
+    "respuesta": "El diagnóstico de batería cuesta 25 euros, y como la batería conserva el 78 % de su capacidad (que es mayor al 70 %), no se realiza ninguna reparación ni se cobra más por el sistema eléctrico. Por lo tanto, el total por la visita es 25 euros.\n\nRESPUESTA: 25",
+    "acierta": false,
+    "llamadas": 3,
+    "tokens_entrada": 14793,
+    "tokens_salida": 124
+   },
+   {
+    "id": "C22",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 0,
+    "respuesta": "El diagnóstico de batería cuesta 25 euros, como indica la ficha de tarifas del taller. Como la batería conserva el 62 % de su capacidad, está fuera de la garantía (la garantía cubre baterías que conservan al menos el 70 %), por lo que se realiza el diagnóstico y se cobra el precio completo.\n\nNo hay otros trabajos ni piezas por realizar, y no se aplica ningún recargo por ser una bicicleta eléctrica en este caso, ya que el diagnóstico de batería es un servicio independiente.\n\nTotal a cobrar: 25 euros.\n\nRESPUESTA: 25",
+    "acierta": false,
+    "llamadas": 2,
+    "tokens_entrada": 9707,
+    "tokens_salida": 198
+   },
+   {
+    "id": "C23",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 50,
+    "respuesta": "El cliente dejó la bicicleta mañana, es decir, el 9 de octubre de 2026. Como se trata de una reparación urgente, hay un recargo del 20 % sobre la mano de obra.  \n\nLos trabajos a realizar son:  \n- Cambiar la cámara: 0.25 horas de mano de obra a 30 €/hora → 0.25 × 30 = 7.50 €  \n- Cambiar la cubierta delantera: 0.25 horas de mano de obra a 30 €/hora → 0.25 × 30 = 7.50 €  \n- Pieza de cámara: 7 €  \n- Pieza de cubierta: 25 € (cubierta urbana)  \n\nTotal de mano de obra: 7.50 + 7.50 = 15 €  \nTotal de piezas: 7 + 25 = 32 €  \nTotal antes de recargo: 15 + 32 = 47 €  \nRecargo del 20 %: 47 × 0.20 = 9.40 €  \nTotal final: 47 + 9.40 = 56.40 €  \n\nRESPUESTA: 56.40",
+    "acierta": false,
+    "llamadas": 4,
+    "tokens_entrada": 20539,
+    "tokens_salida": 403
+   },
+   {
+    "id": "C24",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": "no",
+    "respuesta": "No, no hay huecos libres en el taller el 15 de octubre para una reparación urgente. Para realizar una reparación urgente, se necesita un hueco libre el mismo día que se deje la bicicleta, y en este caso, no hay disponibilidad. \n\nRESPUESTA: no",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 9028,
+    "tokens_salida": 98
+   },
+   {
+    "id": "C25",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 135,
+    "respuesta": "La revisión completa cuesta 75 euros y el cambio de cadena (de 11 velocidades) cuesta 0.5 horas de mano de obra a 30 euros por hora, es decir, 15 euros, más la pieza de cadena de 11 o 12 velocidades que cuesta 45 euros. El total es: 75 + 15 + 45 = 135 euros.  \n\nRESPUESTA: 135",
+    "acierta": true,
+    "llamadas": 3,
+    "tokens_entrada": 15202,
+    "tokens_salida": 212
+   },
+   {
+    "id": "C26",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 35,
+    "respuesta": "La revisión básica de la bicicleta Aero 3 para Marta Iglesias ya fue realizada el 30 de septiembre de 2026, y se indicó en el historial que era una **primera revisión gratuita**. Por lo tanto, no tiene costo actual.\n\nRESPUESTA: 0",
+    "acierta": false,
+    "llamadas": 2,
+    "tokens_entrada": 9799,
+    "tokens_salida": 140
+   },
+   {
+    "id": "C27",
+    "departamentos": [
+     "atencion",
+     "taller"
+    ],
+    "esperada": 19.5,
+    "respuesta": "La primera revisión básica es gratuita para bicicletas compradas en Ciclos Norte si se realiza en los seis meses siguientes a la entrega. El pedido CN-10482 fue entregado el 17 de septiembre de 2026. Hoy es 8 de octubre de 2026, por lo que el plazo de seis meses ha terminado. Por lo tanto, no se puede aprovechar la revisión gratuita.\n\nEl cliente desea hacer una revisión básica y cambiar el cable de cambio. La revisión básica cuesta 35 euros, y el cambio de cable de cambio cuesta 0.5 horas de mano de obra a 30 euros por hora, es decir, 0.5 × 30 = 15 euros. El cable de cambio también tiene un precio de pieza de 12 euros.\n\nTotal a pagar = 35 (revisión básica) + 15 (mano de obra del cable) + 12 (pieza del cable) = 62 euros.\n\nRESPUESTA: 62",
+    "acierta": false,
+    "llamadas": 2,
+    "tokens_entrada": 9894,
+    "tokens_salida": 316
+   },
+   {
+    "id": "C28",
+    "departamentos": [
+     "atencion",
+     "taller"
+    ],
+    "esperada": 97.5,
+    "respuesta": "La revisión completa ya incluye el ajuste de cambios y frenos, el engrase de la transmisión, el centrado de las ruedas y el purgado de los frenos hidráulicos. Por lo tanto, no se cobra la mano de obra de la revisión básica aparte.  \n\nEl cliente quiere cambiar las dos cubiertas. Según la ficha de tarifas:  \n- Cambiar una cubierta cuesta 0.25 horas de mano de obra y 25 euros por pieza.  \n- Por dos cubiertas: 2 × 25 = 50 euros por las piezas.  \n- Mano de obra: 2 × 0.25 = 0.5 horas. A 30 euros por hora, eso es 0.5 × 30 = 15 euros.  \n\nLa revisión completa cuesta 75 euros, pero como ya se incluye en el servicio, no se cobra aparte.  \n\nTotal a pagar = precio de la revisión completa + coste de las dos cubiertas = 75 + 50 + 15 = 140 euros.  \n\nRESPUESTA: 140",
+    "acierta": false,
+    "llamadas": 2,
+    "tokens_entrada": 9902,
+    "tokens_salida": 347
+   },
+   {
+    "id": "C29",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": "2026-10-14",
+    "respuesta": "El reposicion de la talla L para la bicicleta Montaña 29 (referencia MT-2910) está programado para el 2026-10-14. Dado que el pedido CN-11302 está retrasado por falta de existencias en la talla L, la bici llegará al taller el 2026-10-14.\n\nRESPUESTA: 2026-10-14",
+    "acierta": true,
+    "llamadas": 3,
+    "tokens_entrada": 14032,
+    "tokens_salida": 160
+   },
+   {
+    "id": "C30",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 20,
+    "respuesta": "El candado original que pediste (Candado en U) costaba 59 euros. El nuevo candado que quieres cambiarlo por (Candado Plegable) cuesta 79 euros. \n\nLa diferencia es: 79 - 59 = 20 euros.\n\nRESPUESTA: 20",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 9322,
+    "tokens_salida": 122
+   },
+   {
+    "id": "C31",
+    "departamentos": [
+     "taller",
+     "ventas"
+    ],
+    "esperada": 257,
+    "respuesta": "RESPUESTA: 242",
+    "acierta": false,
+    "llamadas": 4,
+    "tokens_entrada": 20638,
+    "tokens_salida": 137
+   },
+   {
+    "id": "C32",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 541,
+    "respuesta": "El pedido CN-11302 incluía una bicicleta Montaña 29 en talla L por 749 euros, pero no había existencias en esa talla, por lo que se retrasó. Ahora, se quiere comprar la Montaña 29 Pro en la misma talla (L).  \n\nEl producto \"Montaña 29 Pro\" (referencia MT-2950) cuesta 1290 euros.  \n\nDiferencia de precio:  \n1290 - 749 = 541 euros  \n\nRESPUESTA: 541",
+    "acierta": true,
+    "llamadas": 3,
+    "tokens_entrada": 14208,
+    "tokens_salida": 211
+   },
+   {
+    "id": "C33",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 0,
+    "respuesta": "El envío para devolver el maillot es gratuito en la península, ya que se trata de una devolución de un producto comprado en la web. Por lo tanto, no se cobra ningún importe de envío.\n\nRESPUESTA: 0",
+    "acierta": true,
+    "llamadas": 3,
+    "tokens_entrada": 14059,
+    "tokens_salida": 107
+   },
+   {
+    "id": "C34",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 9.95,
+    "respuesta": "El envío del pedido CN-11455 tenía un costo de 4,95 euros, que es el precio estándar para pedidos de menos de 50 euros en la península. Como el pedido tiene un importe total de 49,95 euros (45 euros por la luz delantera más 4,95 euros de envío), el cálculo es correcto. No hay error en el cobro del envío.\n\nRESPUESTA: 4.95",
+    "acierta": false,
+    "llamadas": 2,
+    "tokens_entrada": 9235,
+    "tokens_salida": 139
+   },
+   {
+    "id": "C35",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 108.95,
+    "respuesta": "El producto \"Luz Delantera 800\" está bajo encargo y no tiene existencias en el almacén. Por lo tanto, no se puede realizar el pedido con este artículo. No se puede calcular el importe total con el envío. \n\nRESPUESTA: no",
+    "acierta": false,
+    "llamadas": 4,
+    "tokens_entrada": 18638,
+    "tokens_salida": 164
+   },
+   {
+    "id": "C36",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 88.95,
+    "respuesta": "El precio del Candado Plegable es de 79 euros. El envío a casa tiene un costo de 4,95 euros, ya que el pedido supera los 50 euros. Por lo tanto, el total a pagar es:\n\n79 + 4,95 = 83,95 euros.\n\nRESPUESTA: 83,95",
+    "acierta": false,
+    "llamadas": 3,
+    "tokens_entrada": 13833,
+    "tokens_salida": 132
+   },
+   {
+    "id": "C37",
+    "departamentos": [
+     "atencion",
+     "taller"
+    ],
+    "esperada": 119,
+    "respuesta": "El cliente Carmen Díez compró la bicicleta Paseo Clásica el 2024-10-02. La primera revisión básica fue gratuita en los seis meses siguientes a la entrega, y como la revisión completa se hizo en ese periodo, se aplicó el descuento. La revisión completa cuesta 75 euros, y el cambio de cadena (9 velocidades) cuesta 29 euros por la pieza. El trabajo de cambio de cadena no se cobra por horas porque forma parte del servicio. Como la revisión completa ya incluye el centrado de ruedas y el purgado de frenos, no se cobra aparte. Además, como el cliente ya hizo una revisión completa en 2025-11-12, y el plazo de seis meses para la primera revisión gratuita ha pasado, no se aplica el descuento del 50 % en el cambio de cadena. Por lo tanto, el importe total es:\n\nRevisión completa: 75 euros  \nCambio de cadena: 29 euros  \nTotal: 75 + 29 = 104 euros\n\nRESPUESTA: 104",
+    "acierta": false,
+    "llamadas": 4,
+    "tokens_entrada": 20537,
+    "tokens_salida": 369
+   },
+   {
+    "id": "C38",
+    "departamentos": [
+     "atencion",
+     "taller"
+    ],
+    "esperada": 52.5,
+    "respuesta": "La revisión básica de la E-Urbana 400 es un servicio que cuesta 35 euros. Como Pablo Fernández compró esta bicicleta el 2026-03-15, y hoy es 2026-10-08, el plazo de seis meses para la primera revisión gratuita ha expirado. Por lo tanto, no se aplica la revisión gratuita.\n\nLa recogida y entrega a domicilio en el concejo de Oviedo cuesta 10 euros, pero solo se aplica si el presupuesto, sin contar la recogida, supera los 100 euros. En este caso, el presupuesto es solo de 35 euros, por lo que no se aplica el recargo.\n\nEl total a pagar es el precio de la revisión básica: 35 euros.\n\nRESPUESTA: 35",
+    "acierta": false,
+    "llamadas": 4,
+    "tokens_entrada": 20656,
+    "tokens_salida": 350
+   },
+   {
+    "id": "C39",
+    "departamentos": [
+     "atencion",
+     "taller"
+    ],
+    "esperada": "no",
+    "respuesta": "Para atender tu solicitud de recogida en casa para la revisión de tu bicicleta, necesito saber la fecha en la que deseas que se realice la revisión. Además, debo verificar si el taller tiene disponibilidad en ese día. Por favor, dime la fecha que te convenga.  \n\nUna vez tenga esa información, comprobaré si hay un hueco en la agenda del taller y te confirmaré si es posible la recogida en casa.  \n\nRESPUESTA: no",
+    "acierta": true,
+    "llamadas": 1,
+    "tokens_entrada": 4476,
+    "tokens_salida": 108
+   },
+   {
+    "id": "C40",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": "sí",
+    "respuesta": "sí\nRESPUESTA: sí",
+    "acierta": true,
+    "llamadas": 3,
+    "tokens_entrada": 14340,
+    "tokens_salida": 110
+   },
+   {
+    "id": "C41",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 118,
+    "respuesta": "El pedido CN-11460 ya tiene un importe de 53.95 euros, incluyendo el envío de 4.95 euros. Al añadir la Luz Trasera Radar, cuyo precio es de 69 euros, el nuevo importe total será:\n\n53.95 + 69 = 122.95 euros.\n\nEste importe incluye el envío, ya que el envío se cobra por separado y no se modifica al añadir productos.\n\nRESPUESTA: 122.95",
+    "acierta": false,
+    "llamadas": 2,
+    "tokens_entrada": 9263,
+    "tokens_salida": 176
+   },
+   {
+    "id": "C42",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 138,
+    "respuesta": "142.95\nRESPUESTA: 142.95",
+    "acierta": false,
+    "llamadas": 4,
+    "tokens_entrada": 18617,
+    "tokens_salida": 127
+   },
+   {
+    "id": "C43",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 29.95,
+    "respuesta": "El producto \"Kit Luces Ciudad\" tiene un precio de 25 euros. El envío a España es gratuito para pedidos de más de 50 euros. Como el pedido de Ana Prieto (CN-10482) tiene un importe de 589 euros, supera el umbral de 50 euros, por lo que el envío es gratuito.\n\nTotal a pagar: 25 euros (precio del producto) + 0 euros (envío) = 25 euros.\n\nRESPUESTA: 25",
+    "acierta": false,
+    "llamadas": 3,
+    "tokens_entrada": 13805,
+    "tokens_salida": 166
+   },
+   {
+    "id": "C44",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 1379,
+    "respuesta": "1379",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 18715,
+    "tokens_salida": 107
+   }
+  ]
+ },
+ "6_nuevas_solo": {
+  "resumen": {
+   "total": {
+    "consultas": 5,
+    "aciertos": 2,
+    "llamadas": 11,
+    "tokens": 67443
+   },
+   "un_departamento": {
+    "consultas": 2,
+    "aciertos": 1,
+    "llamadas": 5,
+    "tokens": 30202
+   },
+   "varios": {
+    "consultas": 3,
+    "aciertos": 1,
+    "llamadas": 6,
+    "tokens": 37241
+   }
+  },
+  "filas": [
+   {
+    "id": "N1",
+    "departamentos": [
+     "alquiler",
+     "taller"
+    ],
+    "esperada": 34.5,
+    "respuesta": "El cliente alquiló una bicicleta eléctrica sin seguro y ha sufrido un daño en el cable de cambio. Para calcular el costo de la reparación:\n\n1. **Trabajo a realizar**: Cambiar el cable de cambio.  \n   - Según las tarifas del taller, el cambio de cable de cambio cuesta **0.5 horas de mano de obra** y **12 euros** por la pieza.\n\n2. **Mano de obra**:  \n   - El taller cobra una tarifa por hora. Aunque no se especifica directamente, en el manual se indica que el precio por hora es parte de la ficha de tarifas.  \n   - En la ficha de tarifas, no se especifica el precio por hora, pero se puede deducir que el precio por hora es **30 euros** (por ejemplo, en el servicio de revisión básica, que cuesta 35 euros y incluye ajuste de cambios, lo que implica una tarifa por hora de alrededor de 30 euros).  \n   - Por lo tanto, 0.5 horas de mano de obra = 0.5 × 30 = **15 euros**.\n\n3. **Pieza**:  \n   - El cable de cambio con funda cuesta **12 euros**.\n\n4. **Suplemento para bicicletas eléctricas**:  \n   - Cualquier trabajo en una bicicleta eléctrica lleva un suplemento de **0.25 horas de mano de obra** para desconectar y comprobar el sistema eléctrico.  \n   - 0.25 horas × 30 euros = **7.5 euros**.\n\n5. **Total**:  \n   - Mano de obra (cambio de cable): 15 euros  \n   - Pieza (cable de cambio): 12 euros  \n   - Suplemento eléctrico: 7.5 euros  \n   - Total = 15 + 12 + 7.5 = **34.5 euros**\n\nRESPUESTA: 34.5",
+    "acierta": true,
+    "llamadas": 2,
+    "tokens_entrada": 12288,
+    "tokens_salida": 493
+   },
+   {
+    "id": "N2",
+    "departamentos": [
+     "alquiler",
+     "taller"
+    ],
+    "esperada": 50,
+    "respuesta": "El cliente alquiló una bicicleta de montaña con seguro y sufrió una caída que requiere cambiar la cubierta y la cámara.\n\nPrimero, se calcula el costo de los trabajos en el taller:\n\n- Cambiar cámara: 7 euros (precio de la pieza).\n- Cambiar cubierta de montaña: 39 euros (precio de la pieza).\n\nMano de obra:\n- Cambiar cámara: 0.25 horas × 30 euros/hora = 7.50 euros.\n- Cambiar cubierta: 0.25 horas × 30 euros/hora = 7.50 euros.\n\nTotal de mano de obra: 7.50 + 7.50 = 15 euros.\n\nTotal de piezas: 7 + 39 = 46 euros.\n\nTotal del trabajo: 15 + 46 = 61 euros.\n\nEste importe está en euros y incluye el IVA, como se especifica en los manuales.\n\nRESPUESTA: 61",
+    "acierta": false,
+    "llamadas": 2,
+    "tokens_entrada": 12300,
+    "tokens_salida": 269
+   },
+   {
+    "id": "N3",
+    "departamentos": [
+     "alquiler",
+     "ventas"
+    ],
+    "esperada": 71,
+    "respuesta": "El casco Ciudad en talla M cuesta 49 euros.  \n\nPara el alquiler de una bici urbana todo el día este sábado 10 de octubre, se aplica la tarifa por día, que es de 20 euros.  \n\nEl total a pagar es:  \n49 + 20 = 69 euros.  \n\nRESPUESTA: 69",
+    "acierta": false,
+    "llamadas": 2,
+    "tokens_entrada": 11764,
+    "tokens_salida": 127
+   },
+   {
+    "id": "N4",
+    "departamentos": [
+     "alquiler"
+    ],
+    "esperada": "no",
+    "respuesta": "El domingo 11 de octubre, hay 5 bicicletas eléctricas disponibles para alquilar. Como se pide alquilar dos eléctricas todo el día, y el alquiler por día cuesta 45 euros por bicicleta, el importe total sería:\n\n2 × 45 = 90 euros.\n\nRESPUESTA: 90",
+    "acierta": false,
+    "llamadas": 2,
+    "tokens_entrada": 11741,
+    "tokens_salida": 137
+   },
+   {
+    "id": "N5",
+    "departamentos": [
+     "alquiler"
+    ],
+    "esperada": 102.5,
+    "respuesta": "La ruta Senda del Oso cuesta 35 euros por persona.  \n\n- Dos adultos: 2 × 35 = 70 euros  \n- Un niño de 12 años (paga la mitad): 35 / 2 = 17,5 euros  \n- Uno de los adultos quiere ir en eléctrica: se cobra un suplemento de 15 euros por persona  \n\nTotal:  \n70 (adultos) + 17,5 (niño) + 15 (suplemento eléctrica) = 102,5 euros  \n\nRESPUESTA: 102.5",
+    "acierta": true,
+    "llamadas": 3,
+    "tokens_entrada": 18144,
+    "tokens_salida": 180
+   }
+  ]
+ },
+ "6_nuevas_equipo_mensaje": {
+  "resumen": {
+   "total": {
+    "consultas": 5,
+    "aciertos": 3,
+    "llamadas": 32,
+    "tokens": 58041
+   },
+   "un_departamento": {
+    "consultas": 2,
+    "aciertos": 2,
+    "llamadas": 9,
+    "tokens": 13696
+   },
+   "varios": {
+    "consultas": 3,
+    "aciertos": 1,
+    "llamadas": 23,
+    "tokens": 44345
+   }
+  },
+  "filas": [
+   {
+    "id": "N1",
+    "departamentos": [
+     "alquiler",
+     "taller"
+    ],
+    "esperada": 34.5,
+    "respuesta": "RESPUESTA: 34,50",
+    "acierta": true,
+    "llamadas": 10,
+    "tokens_entrada": 19456,
+    "tokens_salida": 1379
+   },
+   {
+    "id": "N2",
+    "departamentos": [
+     "alquiler",
+     "taller"
+    ],
+    "esperada": 50,
+    "respuesta": "El cliente tiene que pagar:\n\n- El seguro: 3 euros (por día).\n- La reparación de la cubierta y la cámara: 61 euros (total de la reparación, ya que el seguro no cubre las piezas de desgaste).\n\nComo el costo de la reparación (61 €) es mayor que la franquicia de 50 €, el cliente paga la diferencia:  \n61 € - 50 € = 11 € (diferencia por encima de la franquicia).\n\nPor lo tanto, el monto total que debe pagar el cliente es:  \n3 € (seguro) + 11 € (diferencia de reparación) = 14 €.\n\nRESPUESTA: 14",
+    "acierta": false,
+    "llamadas": 6,
+    "tokens_entrada": 10240,
+    "tokens_salida": 1002
+   },
+   {
+    "id": "N3",
+    "departamentos": [
+     "alquiler",
+     "ventas"
+    ],
+    "esperada": 71,
+    "respuesta": "RESPUESTA: 20",
+    "acierta": false,
+    "llamadas": 7,
+    "tokens_entrada": 11474,
+    "tokens_salida": 794
+   },
+   {
+    "id": "N4",
+    "departamentos": [
+     "alquiler"
+    ],
+    "esperada": "no",
+    "respuesta": "RESPUESTA: no",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 5488,
+    "tokens_salida": 439
+   },
+   {
+    "id": "N5",
+    "departamentos": [
+     "alquiler"
+    ],
+    "esperada": 102.5,
+    "respuesta": "RESPUESTA: 102.50",
+    "acierta": true,
+    "llamadas": 5,
+    "tokens_entrada": 7393,
+    "tokens_salida": 376
+   }
+  ]
+ },
+ "7_recepcion_que_pregunta": {
+  "resumen": {
+   "total": {
+    "consultas": 18,
+    "aciertos": 7,
+    "llamadas": 202,
+    "tokens": 407022
+   },
+   "un_departamento": {
+    "consultas": 0,
+    "aciertos": 0,
+    "llamadas": 0,
+    "tokens": 0
+   },
+   "varios": {
+    "consultas": 18,
+    "aciertos": 7,
+    "llamadas": 202,
+    "tokens": 407022
+   }
+  },
+  "filas": [
+   {
+    "id": "C27",
+    "departamentos": [
+     "atencion",
+     "taller"
+    ],
+    "esperada": 19.5,
+    "respuesta": "RESPUESTA: 19.50",
+    "acierta": true,
+    "llamadas": 7,
+    "tokens_entrada": 12225,
+    "tokens_salida": 1039
+   },
+   {
+    "id": "C28",
+    "departamentos": [
+     "atencion",
+     "taller"
+    ],
+    "esperada": 97.5,
+    "respuesta": "El precio de la revisión completa y el cambio de dos cubiertas para el pedido CN-10482, dentro del plazo de la promoción (6 meses desde la entrega del 15 de abril de 2026), es:\n\n- Revisión completa: 75 €  \n- Mano de obra para dos cubiertas (con descuento del 50%): 7.50 €  \n- Piezas (cubiertas): 50 €  \n\n**Total a pagar:** 75 + 7.50 + 50 = 132.50 €\n\nRESPUESTA: 132.50",
+    "acierta": false,
+    "llamadas": 7,
+    "tokens_entrada": 13719,
+    "tokens_salida": 1224
+   },
+   {
+    "id": "C29",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": "2026-10-14",
+    "respuesta": "RESPUESTA: 2026-10-15",
+    "acierta": false,
+    "llamadas": 5,
+    "tokens_entrada": 7991,
+    "tokens_salida": 745
+   },
+   {
+    "id": "C30",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 20,
+    "respuesta": "Calculamos la diferencia de precio entre el Candado Plegable (79 euros) y el Candado en U (59 euros):\n\nDiferencia = Precio del Candado Plegable - Precio del Candado en U  \nDiferencia = 79 - 59 = 20 euros\n\nRESPUESTA: 20",
+    "acierta": true,
+    "llamadas": 16,
+    "tokens_entrada": 32713,
+    "tokens_salida": 1985
+   },
+   {
+    "id": "C31",
+    "departamentos": [
+     "taller",
+     "ventas"
+    ],
+    "esperada": 257,
+    "respuesta": "RESPUESTA: 84",
+    "acierta": false,
+    "llamadas": 13,
+    "tokens_entrada": 26716,
+    "tokens_salida": 1605
+   },
+   {
+    "id": "C32",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 541,
+    "respuesta": "RESPUESTA: 541",
+    "acierta": true,
+    "llamadas": 23,
+    "tokens_entrada": 47215,
+    "tokens_salida": 2858
+   },
+   {
+    "id": "C33",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 0,
+    "respuesta": "RESPUESTA: 0",
+    "acierta": true,
+    "llamadas": 6,
+    "tokens_entrada": 10826,
+    "tokens_salida": 577
+   },
+   {
+    "id": "C34",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 9.95,
+    "respuesta": "RESPUESTA: 4,95",
+    "acierta": false,
+    "llamadas": 6,
+    "tokens_entrada": 10210,
+    "tokens_salida": 818
+   },
+   {
+    "id": "C35",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 108.95,
+    "respuesta": "RESPUESTA: 94",
+    "acierta": false,
+    "llamadas": 17,
+    "tokens_entrada": 32395,
+    "tokens_salida": 1851
+   },
+   {
+    "id": "C36",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 88.95,
+    "respuesta": "RESPUESTA: 79",
+    "acierta": false,
+    "llamadas": 11,
+    "tokens_entrada": 18282,
+    "tokens_salida": 758
+   },
+   {
+    "id": "C37",
+    "departamentos": [
+     "atencion",
+     "taller"
+    ],
+    "esperada": 119,
+    "respuesta": "RESPUESTA: 126.50",
+    "acierta": false,
+    "llamadas": 8,
+    "tokens_entrada": 16413,
+    "tokens_salida": 1781
+   },
+   {
+    "id": "C38",
+    "departamentos": [
+     "atencion",
+     "taller"
+    ],
+    "esperada": 52.5,
+    "respuesta": "Se ha detectado una discrepancia entre las respuestas de los departamentos:\n\n- El departamento de **Atención** indica que la revisión básica es **gratuita** porque se realizó dentro de los 6 meses desde la compra (pedido CN-11410 el 1 de octubre de 2026, y hoy es 8 de octubre de 2026).\n- El departamento de **Taller** indica que la revisión básica es **no gratuita** porque la entrega fue el 15 de marzo de 2026, y hoy es 8 de octubre de 2026 (206 días), lo que supera los 6 meses.\n\nPero el pedido de la bicicleta (CN-11410) se realizó el **1 de octubre de 2026**, no el 15 de marzo. Por lo tanto, el plazo de 6 meses para la revisión gratuita comienza el 1 de octubre de 2026, y hoy es el 8 de octubre de 2026. Esto significa que **la revisión básica es gratuita**.\n\nEl taller parece haber malinterpretado la fecha de entrega. El cliente compró la bicicleta en octubre, no en marzo. Por lo tanto, la revisión básica es gratuita.\n\nEl servicio de recogida en casa no tiene costo adicional porque la revisión es gratuita.\n\nRESPUESTA: 0",
+    "acierta": false,
+    "llamadas": 10,
+    "tokens_entrada": 21131,
+    "tokens_salida": 1539
+   },
+   {
+    "id": "C39",
+    "departamentos": [
+     "atencion",
+     "taller"
+    ],
+    "esperada": "no",
+    "respuesta": "RESPUESTA: sí",
+    "acierta": false,
+    "llamadas": 6,
+    "tokens_entrada": 10721,
+    "tokens_salida": 700
+   },
+   {
+    "id": "C40",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": "sí",
+    "respuesta": "RESPUESTA: no",
+    "acierta": false,
+    "llamadas": 8,
+    "tokens_entrada": 15110,
+    "tokens_salida": 855
+   },
+   {
+    "id": "C41",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 118,
+    "respuesta": "RESPUESTA: 122.95",
+    "acierta": false,
+    "llamadas": 12,
+    "tokens_entrada": 22998,
+    "tokens_salida": 1217
+   },
+   {
+    "id": "C42",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 138,
+    "respuesta": "RESPUESTA: 138",
+    "acierta": true,
+    "llamadas": 15,
+    "tokens_entrada": 26952,
+    "tokens_salida": 1243
+   },
+   {
+    "id": "C43",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 29.95,
+    "respuesta": "RESPUESTA: 29.95",
+    "acierta": true,
+    "llamadas": 13,
+    "tokens_entrada": 22283,
+    "tokens_salida": 1184
+   },
+   {
+    "id": "C44",
+    "departamentos": [
+     "atencion",
+     "ventas"
+    ],
+    "esperada": 1379,
+    "respuesta": "RESPUESTA: 1379",
+    "acierta": true,
+    "llamadas": 19,
+    "tokens_entrada": 35512,
+    "tokens_salida": 1631
+   }
+  ]
+ },
+ "8_enrutador": {
+  "resumen": {
+   "total": {
+    "consultas": 38,
+    "aciertos": 25,
+    "llamadas": 167,
+    "tokens": 210459
+   },
+   "un_departamento": {
+    "consultas": 38,
+    "aciertos": 25,
+    "llamadas": 167,
+    "tokens": 210459
+   },
+   "varios": {
+    "consultas": 0,
+    "aciertos": 0,
+    "llamadas": 0,
+    "tokens": 0
+   }
+  },
+  "filas": [
+   {
+    "id": "C01",
+    "departamentos": [
+     "ventas"
+    ],
+    "esperada": 990,
+    "respuesta": "990",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 4284,
+    "tokens_salida": 91
+   },
+   {
+    "id": "C02",
+    "departamentos": [
+     "ventas"
+    ],
+    "esperada": 4,
+    "respuesta": "4",
+    "acierta": true,
+    "llamadas": 5,
+    "tokens_entrada": 6323,
+    "tokens_salida": 110
+   },
+   {
+    "id": "C03",
+    "departamentos": [
+     "ventas"
+    ],
+    "esperada": 14.95,
+    "respuesta": "El envío a Santa Cruz de Tenerife (Canarias) cuesta 14,95 euros más los impuestos de importación, que corren a cargo del cliente. Como el pedido es de 45 euros, que es menor que los 50 euros necesarios para que el envío sea gratuito en la península, se aplica el costo estándar para Canarias.\n\nRESPUESTA: 14.95",
+    "acierta": true,
+    "llamadas": 5,
+    "tokens_entrada": 6496,
+    "tokens_salida": 244
+   },
+   {
+    "id": "C04",
+    "departamentos": [
+     "ventas"
+    ],
+    "esperada": "2026-11-05",
+    "respuesta": "RESPUESTA: 2026-11-05",
+    "acierta": true,
+    "llamadas": 5,
+    "tokens_entrada": 6272,
+    "tokens_salida": 138
+   },
+   {
+    "id": "C05",
+    "departamentos": [
+     "ventas"
+    ],
+    "esperada": 300,
+    "respuesta": "RESPUESTA: 300",
+    "acierta": true,
+    "llamadas": 3,
+    "tokens_entrada": 2481,
+    "tokens_salida": 95
+   },
+   {
+    "id": "C06",
+    "departamentos": [
+     "ventas"
+    ],
+    "esperada": 758.95,
+    "respuesta": "El producto \"Montaña 29\" (referencia MT-2910) está disponible y cuesta 749 euros con IVA. El envío a Palma (07001) cuesta 9,95 euros, ya que se envía a Baleares. \n\nTotal a pagar: 749 + 9,95 = 758,95 euros.\n\nRESPUESTA: 758.95",
+    "acierta": true,
+    "llamadas": 5,
+    "tokens_entrada": 6630,
+    "tokens_salida": 212
+   },
+   {
+    "id": "C07",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": "2026-10-17",
+    "respuesta": "RESPUESTA: 2026-10-17",
+    "acierta": true,
+    "llamadas": 5,
+    "tokens_entrada": 6925,
+    "tokens_salida": 267
+   },
+   {
+    "id": "C08",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": "retrasado",
+    "respuesta": "retrasado",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 4660,
+    "tokens_salida": 79
+   },
+   {
+    "id": "C09",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": 14.95,
+    "respuesta": "No tengo la herramienta para buscar directamente el número de pedido. Sin embargo, puedo ayudarte si me proporcionas más detalles, como el producto comprado o la fecha del pedido. Si el pedido fue realizado en la península y el importe fue inferior a 50 euros, el costo de envío sería de 4,95 euros. Si fue superior a 50 euros, el envío sería gratuito. ¿Podrías confirmar si el pedido fue a la península y el monto total?  \n\nRESPUESTA: 4.95",
+    "acierta": false,
+    "llamadas": 4,
+    "tokens_entrada": 4315,
+    "tokens_salida": 207
+   },
+   {
+    "id": "C10",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": 14,
+    "respuesta": "RESPUESTA: 14",
+    "acierta": true,
+    "llamadas": 3,
+    "tokens_entrada": 2589,
+    "tokens_salida": 64
+   },
+   {
+    "id": "C11",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": 2,
+    "respuesta": "Laura Gómez ha hecho 2 pedidos en la web.  \n\nRESPUESTA: 2",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 4513,
+    "tokens_salida": 88
+   },
+   {
+    "id": "C12",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": "no",
+    "respuesta": "El pedido CN-10544 fue entregado el 4 de septiembre de 2026. El derecho de desistimiento es de 30 días naturales desde la entrega. Hoy es 8 de octubre de 2026.\n\nCalculamos los días entre el 4 de septiembre y el 8 de octubre:\n\n- De 4 de septiembre a 4 de octubre son 30 días.\n- De 4 de octubre a 8 de octubre son 4 días.\n- Total: 34 días.\n\nComo 34 días supera los 30 días naturales de desistimiento, ya no se puede devolver el producto hoy.\n\nRESPUESTA: no",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 4673,
+    "tokens_salida": 264
+   },
+   {
+    "id": "C13",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": "2026-10-10",
+    "respuesta": "RESPUESTA: 2026-10-10",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 4732,
+    "tokens_salida": 94
+   },
+   {
+    "id": "C14",
+    "departamentos": [
+     "atencion"
+    ],
+    "esperada": "no",
+    "respuesta": "El pedido CN-11340 incluye guantes de invierno (talla M) y se entregó el 7 de octubre de 2026. Según las condiciones de devolución de Ciclos Norte:\n\n- La recogida de devoluciones es **gratuita en la península**.\n- Desde **Baleares y Canarias**, el coste del envío de vuelta **corre a cargo del cliente**.\n\nComo tu pedido fue entregado a **Santa Cruz de Tenerife** (Canarias), la devolución tendrá un costo para ti.\n\nRESPUESTA: no",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 4716,
+    "tokens_salida": 240
+   },
+   {
+    "id": "C15",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 60,
+    "respuesta": "Para cambiar la cadena de una bici de montaña de 11 velocidades, según la ficha de tarifas del taller:\n\n- El tiempo del trabajo es de **0.5 horas**.\n- La tarifa por hora es de **30 euros**.\n- El precio de la pieza (cadena de 11 o 12 velocidades) es de **45 euros**.\n\nCálculo del costo total:\n- Mano de obra: 0.5 × 30 = 15 euros\n- Pieza: 45 euros  \n- Total: 15 + 45 = 60 euros\n\nRESPUESTA: 60",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 5039,
+    "tokens_salida": 204
+   },
+   {
+    "id": "C16",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 3,
+    "respuesta": "RESPUESTA: 3",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 4418,
+    "tokens_salida": 77
+   },
+   {
+    "id": "C17",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 126,
+    "respuesta": "RESPUESTA: 111",
+    "acierta": false,
+    "llamadas": 5,
+    "tokens_entrada": 7569,
+    "tokens_salida": 160
+   },
+   {
+    "id": "C18",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 55,
+    "respuesta": "La revisión eléctrica cuesta 55 euros. \n\nRESPUESTA: 55",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 4943,
+    "tokens_salida": 108
+   },
+   {
+    "id": "C19",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 114,
+    "respuesta": "Para calcular el costo de cambiar las dos cubiertas y las dos cámaras de tu bici de carretera:\n\n1. **Piezas**:\n   - Cada cubierta de carretera cuesta 35 €.\n   - Dos cubiertas: 2 × 35 € = 70 €.\n   - Cada cámara cuesta 7 €.\n   - Dos cámaras: 2 × 7 € = 14 €.\n   - Total de piezas: 70 + 14 = 84 €.\n\n2. **Mano de obra**:\n   - Cambiar una cubierta: 0.25 horas.\n   - Dos cubiertas: 2 × 0.25 = 0.5 horas.\n   - Cambiar una cámara: 0.25 horas.\n   - Dos cámaras: 2 × 0.25 = 0.5 horas.\n   - Total de horas: 0.5 + 0.5 = 1 hora.\n   - Tarifa por hora: 30 €.\n   - Mano de obra: 1 × 30 € = 30 €.\n\n3. **Total del presupuesto**:\n   - Piezas: 84 €\n   - Mano de obra: 30 €\n   - Total: 84 + 30 = 114 €.\n\nRESPUESTA: 114",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 5051,
+    "tokens_salida": 438
+   },
+   {
+    "id": "C20",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 60,
+    "respuesta": "El cliente Carmen Díez compró su bicicleta Paseo Clásica el 2024-10-02. Hoy es 2026-10-08, lo que significa que ha pasado 736 días desde la entrega. Este plazo supera los 6 meses (180 días), por lo que la primera revisión básica ya no es gratuita. \n\nEl trabajo que se solicita es:\n\n- Revisión básica: 35 €  \n- Cambiar cable de freno trasero: 0.5 horas de mano de obra a 30 €/hora = 15 €, más la pieza de 10 €.\n\nTotal:  \n35 € (revisión básica) + 15 € (mano de obra) + 10 € (pieza) = 60 €\n\nRESPUESTA: 60",
+    "acierta": true,
+    "llamadas": 5,
+    "tokens_entrada": 7932,
+    "tokens_salida": 366
+   },
+   {
+    "id": "C21",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 32.5,
+    "respuesta": "El diagnóstico de batería cuesta 25 euros. Como la batería conserva el 78 % de su capacidad (más del 70 %), se realiza el diagnóstico y no se sustituye la batería. No hay otros trabajos mencionados, por lo que no se cobran piezas ni mano de obra adicional.\n\nRESPUESTA: 25",
+    "acierta": false,
+    "llamadas": 5,
+    "tokens_entrada": 7621,
+    "tokens_salida": 242
+   },
+   {
+    "id": "C22",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 0,
+    "respuesta": "El diagnóstico de batería cuesta 25 euros, según la ficha de tarifas. Como la batería conserva el 62 % de su capacidad (menos del 70 %), está fuera de garantía y se debe realizar el diagnóstico. No hay otros trabajos mencionados, así que no se cobra mano de obra adicional.\n\nRESPUESTA: 25",
+    "acierta": false,
+    "llamadas": 4,
+    "tokens_entrada": 5144,
+    "tokens_salida": 211
+   },
+   {
+    "id": "C23",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 50,
+    "respuesta": "El trabajo de cambiar la cámara y la cubierta delantera, además de la reparación urgente (20% de recargo en la mano de obra), tiene un costo total de 53 euros.\n\nPrimero, se calcula la mano de obra: 0.25 horas para cambiar la cámara, 0.25 horas para cambiar la cubierta y 0.2 horas adicionales por ser una bicicleta eléctrica (suplemento por desconectar el sistema eléctrico). El precio por hora es de 30 euros, por lo que la mano de obra es:  \n30 * (0.25 + 0.25 + 0.2) = 30 * 0.75 = 22.50 euros.  \n\nLuego, se suman las piezas: cámara (7 euros) y cubierta urbana (25 euros), que suman 32 euros.  \n\nTotal antes de recargo: 22.50 + 32 = 54.50 euros.  \n\nAplicando el recargo del 20% por reparación urgente:  \n54.50 * 1.20 = 65.40 euros.  \n\nSin embargo, revisando el cálculo:  \nLa expresión correcta es: 30 * (0.25 + 0.25 + 0.2) = 30 * 0.75 = 22.50  \n22.50 + 7 + 25 = 54.50  \n54.50 * 1.20 = 65.40  \n\nPero el cálculo anterior mostró 53.0, lo cual indica un error. Revisando:  \nLa expresión usada fue: 30 * (0.25 + 0.25 + 0.2) + 7 + 25 = 30 * 0.75 + 32 = 22.5 + 32 = 54.5  \nEl resultado correcto es 54.50 euros, no 53.0.  \n\nPor lo tanto, el error está en el cálculo de la herramienta. El importe correcto es 54.50 euros.  \n\nRESPUESTA: 54.50",
+    "acierta": false,
+    "llamadas": 6,
+    "tokens_entrada": 10735,
+    "tokens_salida": 780
+   },
+   {
+    "id": "C24",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": "no",
+    "respuesta": "No, no se puede dejar la bici el 15 de octubre para una reparación urgente en 24 horas porque el taller no tiene huecos libres ese día. La última fecha con hueco libre fue el 14 de octubre (miércoles), y no hay disponibilidad el 15 de octubre. \n\nRESPUESTA: no",
+    "acierta": true,
+    "llamadas": 5,
+    "tokens_entrada": 6426,
+    "tokens_salida": 225
+   },
+   {
+    "id": "C25",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 135,
+    "respuesta": "El cliente Marta Iglesias realizó una revisión básica el 30 de septiembre de 2026, y hoy es 8 de octubre de 2026. La diferencia es de 8 días, lo que está dentro del plazo de seis meses para la primera revisión gratuita.\n\nComo ha hecho una revisión básica gratuita, y hoy quiere hacer una revisión completa, se le descuenta el precio de la revisión básica (35 euros). Además, el cambio de cadena (11 velocidades) tiene un precio de pieza de 45 euros y requiere 0.5 horas de mano de obra.\n\nLa revisión completa cuesta 75 euros, que incluye el centrado de ruedas y el purgado de frenos hidráulicos. Como el trabajo de cambio de cadena forma parte de la visita, no se cobra la mano de obra aparte, pero sí se cobra la pieza.\n\nSin embargo, como la revisión básica fue gratuita y se hizo en el plazo de seis meses, el cambio de cadena tiene un **50% de descuento en la mano de obra**. La mano de obra para cambiar la cadena es de 0.5 horas a 30 euros por hora, por lo que:\n\n- Mano de obra sin descuento: 0.5 × 30 = 15 euros  \n- Con descuento: 15 × 0.5 = 7.5 euros  \n\nPero como el trabajo de cambio de cadena no está incluido en el servicio, y se hace en la misma visita que la revisión básica gratuita, el descuento solo aplica a la mano de obra.\n\nPor tanto, el importe total es:\n\n- Revisión completa: 75 euros  \n- Pieza de cadena (11 velocidades): 45 euros  \n- Mano de obra para cambiar cadena (con 50% de descuento): 7.5 euros  \n\nTotal = 75 + 45 + 7.5 = 127.5 euros\n\nRESPUESTA: 127.5",
+    "acierta": false,
+    "llamadas": 5,
+    "tokens_entrada": 7862,
+    "tokens_salida": 633
+   },
+   {
+    "id": "C26",
+    "departamentos": [
+     "taller"
+    ],
+    "esperada": 35,
+    "respuesta": "La revisión básica de tu bicicleta Aero 3 cuesta 35 euros, según la ficha de tarifas del taller. Este servicio incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos.\n\nRESPUESTA: 35",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 4995,
+    "tokens_salida": 163
+   },
+   {
+    "id": "C45",
+    "departamentos": [
+     "alquiler"
+    ],
+    "esperada": 30.8,
+    "respuesta": "El alquiler de una bici de montaña todo el día tiene un precio de 28 euros. Como se alquila el día completo (más de cuatro horas), se aplica la tarifa por día. Este sábado no hay recargo por fin de semana, ya que el recargo solo se aplica a los alquileres por días en fines de semana, pero en este caso, el precio por día ya incluye el recargo si fuera necesario. Sin embargo, en este caso, el precio por día de 28 euros ya es el que se cobra en fines de semana.\n\nRESPUESTA: 28",
+    "acierta": false,
+    "llamadas": 4,
+    "tokens_entrada": 3973,
+    "tokens_salida": 196
+   },
+   {
+    "id": "C46",
+    "departamentos": [
+     "alquiler"
+    ],
+    "esperada": 30,
+    "respuesta": "El alquiler de dos bicicletas urbanas durante tres horas se cobra como un día, ya que es más de cuatro horas.  \n\nPrecio por hora de bicicleta urbana: 5 euros.  \nPor tanto, para tres horas: 3 × 5 = 15 euros.  \nPero como es más de cuatro horas, se cobra como un día.  \n\nPrecio por día de bicicleta urbana: 20 euros.  \n\nComo se alquila durante tres horas, se aplica la tarifa por día: 20 euros por bicicleta.  \nPara dos bicicletas: 2 × 20 = 40 euros.  \n\nEl casco y el candado están incluidos.  \n\nRESPUESTA: 40",
+    "acierta": false,
+    "llamadas": 4,
+    "tokens_entrada": 3965,
+    "tokens_salida": 263
+   },
+   {
+    "id": "C47",
+    "departamentos": [
+     "alquiler"
+    ],
+    "esperada": 250,
+    "respuesta": "El alquiler de una eléctrica durante cinco días cuesta 45 euros por día.  \n\n5 días × 45 euros = 225 euros.  \n\nEl seguro cuesta 6 euros por día (por ser una eléctrica).  \n\n5 días × 6 euros = 30 euros.  \n\nTotal sin contar la fianza: 225 + 30 = 255 euros.  \n\nRESPUESTA: 255",
+    "acierta": false,
+    "llamadas": 5,
+    "tokens_entrada": 5922,
+    "tokens_salida": 247
+   },
+   {
+    "id": "C48",
+    "departamentos": [
+     "alquiler"
+    ],
+    "esperada": "no",
+    "respuesta": "La ruta Senda del Oso tiene un total de 12 plazas disponibles. Actualmente hay 9 plazas reservadas para este sábado 10 de octubre. \n\nComo hay 4 personas (2 adultos y 2 niños de 10 años), y los niños pagan la mitad del precio, se puede calcular si hay espacio:\n\n- Plazas disponibles: 12 - 9 = 3 plazas libres.\n\nComo hay 4 personas y solo 3 plazas libres, no hay suficientes plazas para todos.\n\nRESPUESTA: no",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 4123,
+    "tokens_salida": 252
+   },
+   {
+    "id": "C49",
+    "departamentos": [
+     "alquiler"
+    ],
+    "esperada": 229.5,
+    "respuesta": "El grupo de seis adultos quiere hacer la ruta **Costa de Llanes** el domingo 11 de octubre.  \n\n- El precio por persona para la ruta **Costa de Llanes** es de **45 euros**.  \n- Como son **6 personas**, el total sin descuento es:  \n  \\( 6 \\times 45 = 270 \\) euros.  \n- Como son **6 o más personas**, tienen un **15% de descuento** sobre el total:  \n  \\( 270 \\times 0.15 = 40.5 \\) euros de descuento.  \n- El total con descuento:  \n  \\( 270 - 40.5 = 229.5 \\) euros.  \n\nAdemás, se pregunta si se quiere una bicicleta eléctrica en lugar de la de la ruta. Pero como la ruta **Costa de Llanes** ya incluye la bicicleta (no se indica que sea eléctrica), y no se pide suplemento, no se aplica el suplemento de 15 euros por persona.  \n\nPor lo tanto, el importe total a pagar es **229.5 euros**.  \n\nRESPUESTA: 229.5",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 4089,
+    "tokens_salida": 405
+   },
+   {
+    "id": "C50",
+    "departamentos": [
+     "alquiler"
+    ],
+    "esperada": 300,
+    "respuesta": "La fianza para alquilar una eléctrica es de 300 euros.\n\nRESPUESTA: 300",
+    "acierta": true,
+    "llamadas": 3,
+    "tokens_entrada": 2125,
+    "tokens_salida": 70
+   },
+   {
+    "id": "C51",
+    "departamentos": [
+     "alquiler"
+    ],
+    "esperada": 15,
+    "respuesta": "El alquiler de una bici urbana por días tiene un precio de 20 euros por día. Si se devuelve con un retraso de tres horas, se cobra por hora a partir de las cuatro horas. Como el alquiler por día ya supera las cuatro horas, se cobra como un día.\n\nPor lo tanto, el retraso de tres horas se cobra como una tarifa por hora, y como el modelo es urbano, el precio por hora es de 5 euros.\n\nEl retraso de tres horas se cobra como 3 × 5 = 15 euros.\n\nRESPUESTA: 15",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 4013,
+    "tokens_salida": 241
+   },
+   {
+    "id": "C52",
+    "departamentos": [
+     "alquiler"
+    ],
+    "esperada": 0,
+    "respuesta": "La fecha de interés es el domingo 11 de octubre de 2026. Según los datos de reservas, para esta fecha se han reservado 5 eléctricas de alquiler.\n\nNo se proporciona el total de eléctricas disponibles en la flota, solo el número reservado. Por lo tanto, no se puede calcular cuántas eléctricas libres quedan sin conocer el total de la flota.\n\nRESPUESTA: no",
+    "acierta": false,
+    "llamadas": 4,
+    "tokens_entrada": 3682,
+    "tokens_salida": 197
+   },
+   {
+    "id": "C53",
+    "departamentos": [
+     "empresas"
+    ],
+    "esperada": 195,
+    "respuesta": "No se puede determinar la cuota mensual del renting para el modelo E-Urbana 400 debido a un error en la función solicitada. La herramienta `cuotas_renting` no acepta el parámetro \"modelo\" como se esperaba. Por favor, verifique los datos o consulte con el departamento de ventas para obtener la información precisa. \n\nRESPUESTA: no",
+    "acierta": false,
+    "llamadas": 7,
+    "tokens_entrada": 8174,
+    "tokens_salida": 289
+   },
+   {
+    "id": "C54",
+    "departamentos": [
+     "empresas"
+    ],
+    "esperada": "no",
+    "respuesta": "El contrato de renting de Gestoría Pando está activo. El contrato comenzó el 2026-04-01 y tiene un plazo de 36 meses. Actualmente, hay un pago pendiente y el retraso en el pago es de 20 días, lo que está por encima de los 15 días permitidos. Por lo tanto, el contrato ha sido suspendido por el retraso en el pago.\n\nRESPUESTA: no",
+    "acierta": true,
+    "llamadas": 4,
+    "tokens_entrada": 3476,
+    "tokens_salida": 192
+   },
+   {
+    "id": "C55",
+    "departamentos": [
+     "empresas"
+    ],
+    "esperada": 3,
+    "respuesta": "No tengo información sobre el bono de revisiones para el Ayuntamiento de Siero, ni sobre cualquier programa de bonos o servicios que pueda tener relación con Ciclos Norte. No se ha proporcionado ningún dato específico sobre el número de revisiones disponibles para este ayuntamiento.\n\nRESPUESTA: no",
+    "acierta": false,
+    "llamadas": 3,
+    "tokens_entrada": 2540,
+    "tokens_salida": 104
+   },
+   {
+    "id": "C56",
+    "departamentos": [
+     "empresas"
+    ],
+    "esperada": 8786,
+    "respuesta": "El renting de cuatro bicicletas E-Carga a 12 meses tiene una cuota mensual de 159 euros sin IVA por bicicleta.  \n\nPor lo tanto, el costo mensual total para cuatro bicicletas es:  \n159 × 4 = 636 euros al mes.  \n\nDurante 12 meses, el total de cuotas es:  \n636 × 12 = 7632 euros sin IVA.  \n\nAl final del contrato, la empresa puede quedarse con las bicicletas pagando el 10 % del precio de catálogo sin IVA de cada una.  \n\nEl precio de catálogo sin IVA de una E-Carga es 159 euros (por el dato de cuota mensual, que corresponde al precio de catálogo sin IVA).  \n\nEl 10 % de 159 es:  \n159 × 0.10 = 15.9 euros por bicicleta.  \n\nPara cuatro bicicletas:  \n15.9 × 4 = 63.6 euros, que redondeamos a 64 euros.  \n\nTotal a pagar (cuotas + compra final):  \n7632 + 64 = 7696 euros sin IVA.  \n\nRESPUESTA: 7696",
+    "acierta": false,
+    "llamadas": 7,
+    "tokens_entrada": 8343,
+    "tokens_salida": 434
+   }
+  ]
+ }
+}

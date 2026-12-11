@@ -1,0 +1,12 @@
+{
+ "monthly_lease_payment": {
+  "E-City 400": {"12": 79, "24": 65, "36": 55},
+  "E-Cargo": {"12": 159, "24": 129, "36": 109},
+  "City 5": {"12": 39, "24": 32, "36": 27}
+ },
+ "business_customers": {
+  "Rose City Couriers": {"contract": "lease", "model": "E-Cargo", "bikes": 4, "term_months": 24, "start": "2025-10-01", "pending_payments": 0},
+  "City of Gresham": {"contract": "maintenance plan", "tune_ups_left": 3, "expires": "2027-02-01"},
+  "Parker Accounting": {"contract": "lease", "model": "E-City 400", "bikes": 3, "term_months": 36, "start": "2026-04-01", "pending_payments": 1, "days_late": 20}
+ }
+}

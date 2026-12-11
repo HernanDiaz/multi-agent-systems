@@ -1,0 +1,47 @@
+{
+ "tarifa_hora": 30,
+ "servicios": {
+  "revisión básica": {"precio": 35, "incluye": "ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos"},
+  "revisión completa": {"precio": 75, "incluye": "la revisión básica, centrado de las dos ruedas y purgado de los frenos hidráulicos"},
+  "revisión eléctrica": {"precio": 55, "incluye": "diagnóstico del motor y del sistema eléctrico y actualización del programa; solo bicicletas eléctricas"},
+  "diagnóstico de batería": {"precio": 25, "incluye": "medida de la capacidad que conserva la batería"}
+ },
+ "trabajos": {
+  "cambiar cámara": {"horas": 0.25, "pieza": "cámara"},
+  "cambiar cubierta": {"horas": 0.25, "pieza": "cubierta"},
+  "cambiar pastillas de freno (una rueda)": {"horas": 0.25, "pieza": "pastillas de freno (juego de una rueda)"},
+  "cambiar cadena": {"horas": 0.5, "pieza": "cadena"},
+  "cambiar cable de cambio": {"horas": 0.5, "pieza": "cable de cambio con funda"},
+  "cambiar cable de freno": {"horas": 0.5, "pieza": "cable de freno con funda"},
+  "purgar freno hidráulico (uno)": {"horas": 0.5, "pieza": null},
+  "centrar rueda (una)": {"horas": 0.5, "pieza": null},
+  "cambiar piñón": {"horas": 0.5, "pieza": "piñón"}
+ },
+ "piezas": {
+  "cámara": 7,
+  "cubierta urbana": 25,
+  "cubierta de montaña": 39,
+  "cubierta de carretera": 35,
+  "pastillas de freno (juego de una rueda)": 18,
+  "cadena de 9 o 10 velocidades": 29,
+  "cadena de 11 o 12 velocidades": 45,
+  "cable de cambio con funda": 12,
+  "cable de freno con funda": 10,
+  "piñón": 49
+ },
+ "historial": [
+  {"cliente": "CL-0003", "fecha": "2026-07-02", "bicicleta": "Montaña 29 (comprada en otra tienda)", "trabajos": ["revisión básica", "cambiar cadena"], "importe": 79.0},
+  {"cliente": "CL-0005", "fecha": "2026-09-30", "bicicleta": "Aero 3 (pedido CN-11020)", "trabajos": ["revisión básica"], "importe": 0.0, "nota": "primera revisión gratuita ya usada"},
+  {"cliente": "CL-0011", "fecha": "2026-05-20", "bicicleta": "E-Urbana 400 (factura de tienda F-2026-0312, entregada el 2026-03-15)", "trabajos": ["revisión eléctrica"], "importe": 55.0},
+  {"cliente": "CL-0007", "fecha": "2025-11-12", "bicicleta": "Paseo Clásica (factura de tienda F-2024-0877, entregada el 2024-10-02)", "trabajos": ["revisión completa", "cambiar cubierta"], "importe": 107.5}
+ ],
+ "agenda": {
+  "2026-10-08": {"huecos_libres": 0},
+  "2026-10-09": {"huecos_libres": 2},
+  "2026-10-12": {"huecos_libres": 0, "nota": "festivo"},
+  "2026-10-13": {"huecos_libres": 1},
+  "2026-10-14": {"huecos_libres": 3},
+  "2026-10-15": {"huecos_libres": 0},
+  "2026-10-16": {"huecos_libres": 4}
+ }
+}

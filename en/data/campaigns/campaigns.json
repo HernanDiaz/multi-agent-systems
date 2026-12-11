@@ -1,0 +1,124 @@
+[
+ {
+  "id": "F1",
+  "name": "Spring on Two Wheels",
+  "dates": "March 15–28",
+  "max_discount": 15,
+  "min_units": 3,
+  "fleet": 5,
+  "offers": {
+   "sales": 2,
+   "repair_shop": 2,
+   "rentals": 2
+  },
+  "possible_accessories": 4,
+  "bundles": 4
+ },
+ {
+  "id": "F2",
+  "name": "Back to School",
+  "dates": "September 1–14",
+  "max_discount": 10,
+  "min_units": 3,
+  "fleet": 4,
+  "offers": {
+   "sales": 2,
+   "business": 1,
+   "repair_shop": 1,
+   "rentals": 1
+  },
+  "possible_accessories": 4,
+  "bundles": 2
+ },
+ {
+  "id": "F3",
+  "name": "Mobility Week",
+  "dates": "September 16–22",
+  "max_discount": 20,
+  "min_units": 4,
+  "fleet": 5,
+  "offers": {
+   "business": 2,
+   "sales": 1,
+   "rentals": 2
+  },
+  "possible_accessories": 4,
+  "bundles": 2
+ },
+ {
+  "id": "F4",
+  "name": "Summer Sale",
+  "dates": "July 1–15",
+  "max_discount": 15,
+  "min_units": 4,
+  "fleet": 4,
+  "offers": {
+   "sales": 2,
+   "business": 1,
+   "repair_shop": 2
+  },
+  "possible_accessories": 4,
+  "bundles": 2
+ },
+ {
+  "id": "F5",
+  "name": "World Bicycle Day",
+  "dates": "June 3",
+  "max_discount": 10,
+  "min_units": 3,
+  "fleet": 5,
+  "offers": {
+   "repair_shop": 2,
+   "rentals": 2,
+   "sales": 1
+  },
+  "possible_accessories": 4,
+  "bundles": 4
+ },
+ {
+  "id": "F6",
+  "name": "Fall Ride",
+  "dates": "October 1–31",
+  "max_discount": 15,
+  "min_units": 5,
+  "fleet": 5,
+  "offers": {
+   "rentals": 2,
+   "repair_shop": 1,
+   "business": 2
+  },
+  "possible_accessories": 3,
+  "bundles": 3
+ },
+ {
+  "id": "F7",
+  "name": "Holidays on Wheels",
+  "dates": "December 1–24",
+  "max_discount": 20,
+  "min_units": 3,
+  "fleet": 4,
+  "offers": {
+   "sales": 2,
+   "business": 2,
+   "repair_shop": 1,
+   "rentals": 1
+  },
+  "possible_accessories": 4,
+  "bundles": 2
+ },
+ {
+  "id": "F8",
+  "name": "Businesses on the Move",
+  "dates": "May 1–31",
+  "max_discount": 15,
+  "min_units": 4,
+  "fleet": 5,
+  "offers": {
+   "business": 2,
+   "sales": 2,
+   "repair_shop": 1
+  },
+  "possible_accessories": 4,
+  "bundles": 1
+ }
+]

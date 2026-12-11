@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "R001",
+  "text": "I chose the City 5 after trying several. At the store they kept me waiting twenty minutes without paying any attention to me. The color is just like in the photos. I'm not sure I'll buy here again.",
+  "product": "City 5",
+  "complaint": "service"
+ },
+ {
+  "id": "R002",
+  "text": "I ride the E-Cargo almost every day. It arrived in two days, very well packed. I only had to put on the pedals; everything else came ready. It's wonderful for the city. I'm delighted.",
+  "product": "E-Cargo",
+  "complaint": "none"
+ },
+ {
+  "id": "R003",
+  "text": "I bought the Mountain 29 to ride to work. It's very good value for money. Shipping was super fast. I mostly use it on weekends. Nothing to object to, all good.",
+  "product": "Mountain 29",
+  "complaint": "none"
+ },
+ {
+  "id": "R004",
+  "text": "I bought the E-Trekking to ride to work. I only had to put on the pedals; everything else came ready. They answered my email within an hour. I mostly use it on weekends. Very happy with the purchase.",
+  "product": "E-Trekking",
+  "complaint": "none"
+ },
+ {
+  "id": "R005",
+  "text": "I chose the E-City 600 after trying several. The box arrived dented with one corner open; the driver didn't even stop. You can feel it on the hills. That's no way to treat a customer.",
+  "product": "E-City 600",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R006",
+  "text": "I ordered the Rain Jacket on the website. It came perfectly assembled and adjusted. At the store they gave me very good advice. It's a bit heavier than I expected, but it doesn't bother me. I recommend it without hesitation.",
+  "product": "Rain Jacket",
+  "complaint": "none"
+ },
+ {
+  "id": "R007",
+  "text": "I gave my partner the Kids 20 as a gift. They answered my email within an hour. The repair shop left it like new. I'm delighted.",
+  "product": "Kids 20",
+  "complaint": "none"
+ },
+ {
+  "id": "R008",
+  "text": "I chose the Folding 20 after trying several. The accessories they recommend with the purchase make the bill skyrocket. The color is just like in the photos. A shame, because the product itself is fine.",
+  "product": "Folding 20",
+  "complaint": "price"
+ },
+ {
+  "id": "R009",
+  "text": "I ride the E-Trekking almost every day. I took it in for a tune-up and they gave it back with the same noise it had. I hope they improve.",
+  "product": "E-Trekking",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R010",
+  "text": "I bought the Folding 20 to ride to work. I asked for it before the long weekend and it didn't arrive in time. It's very good value for money. I mostly use it on weekends. It left a bad taste in my mouth.",
+  "product": "Folding 20",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R011",
+  "text": "I bought the City Helmet along with the bike. I asked for it before the long weekend and it didn't arrive in time. You can feel it on the hills. That's no way to treat a customer.",
+  "product": "City Helmet",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R012",
+  "text": "I gave my partner the E-City 600 as a gift. I asked for it before the long weekend and it didn't arrive in time. The tune-up was quick and they explained everything they did. It's wonderful for the city. I hope they improve.",
+  "product": "E-City 600",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R013",
+  "text": "I've had the Aero 3 since June. Two of the rack bolts were missing and the instructions make no sense. It's wonderful for the city. I hope they improve.",
+  "product": "Aero 3",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R014",
+  "text": "I ordered the Rain Jacket on the website. The order tracking didn't move for a week. It's wonderful for the city. A shame, because the product itself is fine.",
+  "product": "Rain Jacket",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R015",
+  "text": "I ordered the Rain Jacket on the website. The repair shop left it like new. It arrived in two days, very well packed. I mostly use it on weekends. I'll definitely buy here again.",
+  "product": "Rain Jacket",
+  "complaint": "none"
+ },
+ {
+  "id": "R016",
+  "text": "I chose the Folding 20 after trying several. It arrived in two days, very well packed. The gears kept skipping from the very first mile; it came badly adjusted. The color is just like in the photos. It left a bad taste in my mouth.",
+  "product": "Folding 20",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R017",
+  "text": "I ride the Mountain 29 almost every day. It arrived in two days, very well packed. I only had to put on the pedals; everything else came ready. It's a bit heavier than I expected, but it doesn't bother me. I'm delighted.",
+  "product": "Mountain 29",
+  "complaint": "none"
+ },
+ {
+  "id": "R018",
+  "text": "I bought the Rain Jacket for winter rides. I took advantage of a sale and got a very good price. Shipping was super fast. You can feel it on the hills. Very happy with the purchase.",
+  "product": "Rain Jacket",
+  "complaint": "none"
+ },
+ {
+  "id": "R019",
+  "text": "I gave my partner the E-City 600 as a gift. Shipping was super fast. I took it in for a tune-up and they gave it back with the same noise it had. It's a bit heavier than I expected, but it doesn't bother me. I'm not sure I'll buy here again.",
+  "product": "E-City 600",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R020",
+  "text": "I bought the Gravel Road to ride to work. I took it in for a tune-up and they gave it back with the same noise it had. It's a bit heavier than I expected, but it doesn't bother me. I hope they improve.",
+  "product": "Gravel Road",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R021",
+  "text": "I gave my partner the Mountain 29 as a gift. After going through the repair shop, the rear brake was worse than before. At the store they gave me very good advice. It's a bit heavier than I expected, but it doesn't bother me. It left a bad taste in my mouth.",
+  "product": "Mountain 29",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R022",
+  "text": "I gave my partner the Kids 20 as a gift. They answered my email within an hour. I only had to put on the pedals; everything else came ready. The color is just like in the photos. I'm delighted.",
+  "product": "Kids 20",
+  "complaint": "none"
+ },
+ {
+  "id": "R023",
+  "text": "I bought the Mountain 29 to ride to work. To return it they made every excuse in the book. The repair shop left it like new. You can feel it on the hills. That's no way to treat a customer.",
+  "product": "Mountain 29",
+  "complaint": "service"
+ },
+ {
+  "id": "R024",
+  "text": "I ride the E-City 600 almost every day. At the store they gave me very good advice. It came perfectly assembled and adjusted. The color is just like in the photos. I'll definitely buy here again.",
+  "product": "E-City 600",
+  "complaint": "none"
+ },
+ {
+  "id": "R025",
+  "text": "I bought the E-Trekking to ride to work. The gears kept skipping from the very first mile; it came badly adjusted. It's wonderful for the city. I'm not sure I'll buy here again.",
+  "product": "E-Trekking",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R026",
+  "text": "I've had the Folding 20 since June. The person on the phone was quite rude and hung up on me in the middle of my question. A shame, because the product itself is fine.",
+  "product": "Folding 20",
+  "complaint": "service"
+ },
+ {
+  "id": "R027",
+  "text": "I bought the Mountain 29 to ride to work. Shipping was super fast. It arrived in two days, very well packed. It's wonderful for the city. Nothing to object to, all good.",
+  "product": "Mountain 29",
+  "complaint": "none"
+ },
+ {
+  "id": "R028",
+  "text": "I chose the Mountain 29 after trying several. To return it they made every excuse in the book. A shame, because the product itself is fine.",
+  "product": "Mountain 29",
+  "complaint": "service"
+ },
+ {
+  "id": "R029",
+  "text": "I chose the E-Cargo after trying several. Two of the rack bolts were missing and the instructions make no sense. You can feel it on the hills. I hope they improve.",
+  "product": "E-Cargo",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R030",
+  "text": "I bought the Rain Jacket for winter rides. I think it's way too expensive for what it is; I wouldn't buy it again at that price. You can feel it on the hills. A shame, because the product itself is fine.",
+  "product": "Rain Jacket",
+  "complaint": "price"
+ },
+ {
+  "id": "R031",
+  "text": "I've had the Kids 20 since June. Three weeks waiting for the package, and nobody could tell me where it was. It's a bit heavier than I expected, but it doesn't bother me. That's no way to treat a customer.",
+  "product": "Kids 20",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R032",
+  "text": "I bought the E-Cargo to ride to work. I asked for a tune-up appointment and they gave me one a month away. I took advantage of a sale and got a very good price. You can feel it on the hills. It left a bad taste in my mouth.",
+  "product": "E-Cargo",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R033",
+  "text": "I've had the E-Trekking since June. The repair shop left it like new. Shipping was super fast. Nothing to object to, all good.",
+  "product": "E-Trekking",
+  "complaint": "none"
+ },
+ {
+  "id": "R034",
+  "text": "I bought the City Helmet along with the bike. The tune-up was quick and they explained everything they did. Three weeks waiting for the package, and nobody could tell me where it was. You can feel it on the hills. That's no way to treat a customer.",
+  "product": "City Helmet",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R035",
+  "text": "I ordered the Rain Jacket on the website. Shipping was super fast. It arrived in two days, very well packed. It's a bit heavier than I expected, but it doesn't bother me. I'll definitely buy here again.",
+  "product": "Rain Jacket",
+  "complaint": "none"
+ },
+ {
+  "id": "R036",
+  "text": "I ride the Gravel Road almost every day. The tune-up was quick and they explained everything they did. I paid for express shipping and it took as long as the regular one. I hope they improve.",
+  "product": "Gravel Road",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R037",
+  "text": "I bought the Folding 20 to ride to work. I only had to put on the pedals; everything else came ready. Shipping was super fast. It's a bit heavier than I expected, but it doesn't bother me. Very happy with the purchase.",
+  "product": "Folding 20",
+  "complaint": "none"
+ },
+ {
+  "id": "R038",
+  "text": "I chose the Gravel Road after trying several. Three weeks waiting for the package, and nobody could tell me where it was.",
+  "product": "Gravel Road",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R039",
+  "text": "I bought the Kids 20 to ride to work. The tune-up was quick and they explained everything they did. The pedals were on the wrong sides and it took me an afternoon to fix it. I mostly use it on weekends. I'm not sure I'll buy here again.",
+  "product": "Kids 20",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R040",
+  "text": "I ride the Gravel Road almost every day. I only had to put on the pedals; everything else came ready. Shipping was super fast. You can feel it on the hills. Very happy with the purchase.",
+  "product": "Gravel Road",
+  "complaint": "none"
+ },
+ {
+  "id": "R041",
+  "text": "I've had the Kids 20 since June. The accessories they recommend with the purchase make the bill skyrocket. The repair shop left it like new. I mostly use it on weekends. I hope they improve.",
+  "product": "Kids 20",
+  "complaint": "price"
+ },
+ {
+  "id": "R042",
+  "text": "I bought the Mountain 29 to ride to work. Every time I call they tell me something different about the warranty. You can feel it on the hills. I hope they improve.",
+  "product": "Mountain 29",
+  "complaint": "service"
+ },
+ {
+  "id": "R043",
+  "text": "I bought the E-City 600 to ride to work. It came perfectly assembled and adjusted. The tune-up was quick and they explained everything they did. Very happy with the purchase.",
+  "product": "E-City 600",
+  "complaint": "none"
+ },
+ {
+  "id": "R044",
+  "text": "I gave my partner the Mountain 29 as a gift. I took advantage of a sale and got a very good price. I only had to put on the pedals; everything else came ready. It's a bit heavier than I expected, but it doesn't bother me. Very happy with the purchase.",
+  "product": "Mountain 29",
+  "complaint": "none"
+ },
+ {
+  "id": "R045",
+  "text": "I ride the E-City 600 almost every day. Shipping was super fast. The front wheel came out of true and rubbed against the brake. It's a bit heavier than I expected, but it doesn't bother me. I'm not sure I'll buy here again.",
+  "product": "E-City 600",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R046",
+  "text": "I ride the Folding 20 almost every day. They answered my email within an hour. It's very good value for money. The color is just like in the photos. It does everything it promised.",
+  "product": "Folding 20",
+  "complaint": "none"
+ },
+ {
+  "id": "R047",
+  "text": "I ride the E-Trekking almost every day. It's very good value for money. The shipment was delayed twice and I had to call to find out. It's wonderful for the city. It left a bad taste in my mouth.",
+  "product": "E-Trekking",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R048",
+  "text": "I bought the U-Lock along with the bike. They answered my email within an hour. I only had to put on the pedals; everything else came ready. It's a bit heavier than I expected, but it doesn't bother me. I'll definitely buy here again.",
+  "product": "U-Lock",
+  "complaint": "none"
+ },
+ {
+  "id": "R049",
+  "text": "I bought the U-Lock along with the bike. They answered my email within an hour. Shipping was super fast. The color is just like in the photos. It does everything it promised.",
+  "product": "U-Lock",
+  "complaint": "none"
+ },
+ {
+  "id": "R050",
+  "text": "I've had the E-City 600 since June. The tune-up was quick and they explained everything they did. They answered my email within an hour. I mostly use it on weekends. Very happy with the purchase.",
+  "product": "E-City 600",
+  "complaint": "none"
+ },
+ {
+  "id": "R051",
+  "text": "I bought the Gravel Road to ride to work. They told me it would arrive on Tuesday and it showed up twelve days later. The tune-up was quick and they explained everything they did. I mostly use it on weekends. I hope they improve.",
+  "product": "Gravel Road",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R052",
+  "text": "I bought the Rain Jacket for winter rides. At the store they gave me very good advice. They left it in the lobby without telling me and I almost missed it. It left a bad taste in my mouth.",
+  "product": "Rain Jacket",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R053",
+  "text": "I ride the Folding 20 almost every day. I took it in for a tune-up and they gave it back with the same noise it had. At the store they gave me very good advice. You can feel it on the hills. I hope they improve.",
+  "product": "Folding 20",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R054",
+  "text": "I ride the Aero 3 almost every day. Shipping was super fast. They answered my email within an hour. The color is just like in the photos. I'm delighted.",
+  "product": "Aero 3",
+  "complaint": "none"
+ },
+ {
+  "id": "R055",
+  "text": "I gave my partner the City 5 as a gift. The box arrived dented with one corner open; the driver didn't even stop. The color is just like in the photos. I hope they improve.",
+  "product": "City 5",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R056",
+  "text": "I bought the U-Lock along with the bike. I asked for it before the long weekend and it didn't arrive in time. It's wonderful for the city. It left a bad taste in my mouth.",
+  "product": "U-Lock",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R057",
+  "text": "I bought the Kids 20 to ride to work. I only had to put on the pedals; everything else came ready. At the store they gave me very good advice. You can feel it on the hills. It does everything it promised.",
+  "product": "Kids 20",
+  "complaint": "none"
+ },
+ {
+  "id": "R058",
+  "text": "I bought the City Helmet along with the bike. At the store they gave me very good advice. Shipping was super fast. The color is just like in the photos. Nothing to object to, all good.",
+  "product": "City Helmet",
+  "complaint": "none"
+ },
+ {
+  "id": "R059",
+  "text": "I bought the Gravel Road to ride to work. I think it's way too expensive for what it is; I wouldn't buy it again at that price. The repair shop left it like new. The color is just like in the photos. I'm not sure I'll buy here again.",
+  "product": "Gravel Road",
+  "complaint": "price"
+ },
+ {
+  "id": "R060",
+  "text": "I bought the U-Lock along with the bike. I paid for express shipping and it took as long as the regular one. They answered my email within an hour. A shame, because the product itself is fine.",
+  "product": "U-Lock",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R061",
+  "text": "I chose the Kids 20 after trying several. I asked for it before the long weekend and it didn't arrive in time. It's a bit heavier than I expected, but it doesn't bother me. I'm not sure I'll buy here again.",
+  "product": "Kids 20",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R062",
+  "text": "I bought the E-Cargo to ride to work. At the store they gave me very good advice. The tune-up was quick and they explained everything they did. I'll definitely buy here again.",
+  "product": "E-Cargo",
+  "complaint": "none"
+ },
+ {
+  "id": "R063",
+  "text": "I ride the Aero 3 almost every day. Shipping was super fast. The tune-up was quick and they explained everything they did. The color is just like in the photos. I'll definitely buy here again.",
+  "product": "Aero 3",
+  "complaint": "none"
+ },
+ {
+  "id": "R064",
+  "text": "I picked up the City Helmet at the Portland store. Every time I call they tell me something different about the warranty. It's a bit heavier than I expected, but it doesn't bother me. That's no way to treat a customer.",
+  "product": "City Helmet",
+  "complaint": "service"
+ },
+ {
+  "id": "R065",
+  "text": "I ordered the City Helmet on the website. Shipping was super fast. The repair shop left it like new. You can feel it on the hills. I'll definitely buy here again.",
+  "product": "City Helmet",
+  "complaint": "none"
+ },
+ {
+  "id": "R066",
+  "text": "I ride the Mountain 29 almost every day. The repair shop left it like new. I took advantage of a sale and got a very good price. The color is just like in the photos. Nothing to object to, all good.",
+  "product": "Mountain 29",
+  "complaint": "none"
+ },
+ {
+  "id": "R067",
+  "text": "I've had the Mountain 29 since June. They left it in the lobby without telling me and I almost missed it. I took advantage of a sale and got a very good price. I mostly use it on weekends. I hope they improve.",
+  "product": "Mountain 29",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R068",
+  "text": "I've had the E-City 600 since June. It arrived in two days, very well packed. I think it's way too expensive for what it is; I wouldn't buy it again at that price. It's a bit heavier than I expected, but it doesn't bother me. A shame, because the product itself is fine.",
+  "product": "E-City 600",
+  "complaint": "price"
+ },
+ {
+  "id": "R069",
+  "text": "I ride the Folding 20 almost every day. For what it costs, I expected much better quality. I only had to put on the pedals; everything else came ready. I mostly use it on weekends. I hope they improve.",
+  "product": "Folding 20",
+  "complaint": "price"
+ },
+ {
+  "id": "R070",
+  "text": "I bought the City 5 to ride to work. It came perfectly assembled and adjusted. The repair shop left it like new. You can feel it on the hills. Nothing to object to, all good.",
+  "product": "City 5",
+  "complaint": "none"
+ },
+ {
+  "id": "R071",
+  "text": "I've had the Gravel Road since June. It arrived in two days, very well packed. I took advantage of a sale and got a very good price. It's a bit heavier than I expected, but it doesn't bother me. Nothing to object to, all good.",
+  "product": "Gravel Road",
+  "complaint": "none"
+ },
+ {
+  "id": "R072",
+  "text": "I bought the U-Lock along with the bike. At the store they gave me very good advice. I only had to put on the pedals; everything else came ready. You can feel it on the hills. It does everything it promised.",
+  "product": "U-Lock",
+  "complaint": "none"
+ },
+ {
+  "id": "R073",
+  "text": "I bought the E-Cargo to ride to work. The person on the phone was quite rude and hung up on me in the middle of my question. I took advantage of a sale and got a very good price. The color is just like in the photos. I'm not sure I'll buy here again.",
+  "product": "E-Cargo",
+  "complaint": "service"
+ },
+ {
+  "id": "R074",
+  "text": "I've had the E-City 600 since June. At the store they gave me very good advice. It came with the brakes unadjusted: on the first day I almost had a scare. You can feel it on the hills.",
+  "product": "E-City 600",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R075",
+  "text": "I ride the E-City 600 almost every day. They told me it would arrive on Tuesday and it showed up twelve days later. It's a bit heavier than I expected, but it doesn't bother me.",
+  "product": "E-City 600",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R076",
+  "text": "I ride the Kids 20 almost every day. The gears kept skipping from the very first mile; it came badly adjusted. I hope they improve.",
+  "product": "Kids 20",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R077",
+  "text": "I chose the Aero 3 after trying several. Shipping was super fast. At the store they gave me very good advice. It's a bit heavier than I expected, but it doesn't bother me. I recommend it without hesitation.",
+  "product": "Aero 3",
+  "complaint": "none"
+ },
+ {
+  "id": "R078",
+  "text": "I ride the E-Trekking almost every day. The pedals were on the wrong sides and it took me an afternoon to fix it. I mostly use it on weekends. A shame, because the product itself is fine.",
+  "product": "E-Trekking",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R079",
+  "text": "I ride the Folding 20 almost every day. It's very good value for money. It arrived in two days, very well packed. I mostly use it on weekends. Very happy with the purchase.",
+  "product": "Folding 20",
+  "complaint": "none"
+ },
+ {
+  "id": "R080",
+  "text": "I bought the Rain Jacket for winter rides. The tune-up was quick and they explained everything they did. Shipping was super fast. It's wonderful for the city. Very happy with the purchase.",
+  "product": "Rain Jacket",
+  "complaint": "none"
+ },
+ {
+  "id": "R081",
+  "text": "I bought the E-City 600 to ride to work. To return it they made every excuse in the book. That's no way to treat a customer.",
+  "product": "E-City 600",
+  "complaint": "service"
+ },
+ {
+  "id": "R082",
+  "text": "I bought the City Helmet along with the bike. The person on the phone was quite rude and hung up on me in the middle of my question. It's wonderful for the city.",
+  "product": "City Helmet",
+  "complaint": "service"
+ },
+ {
+  "id": "R083",
+  "text": "I ride the Folding 20 almost every day. It arrived in two days, very well packed. The handlebar was crooked and the saddle loose; you can tell they assembled it in a rush. You can feel it on the hills. That's no way to treat a customer.",
+  "product": "Folding 20",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R084",
+  "text": "I bought the Folding 20 to ride to work. The gears kept skipping from the very first mile; it came badly adjusted. You can feel it on the hills. A shame, because the product itself is fine.",
+  "product": "Folding 20",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R085",
+  "text": "I gave my partner the Aero 3 as a gift. They told me it would arrive on Tuesday and it showed up twelve days later. It came perfectly assembled and adjusted. It's wonderful for the city. That's no way to treat a customer.",
+  "product": "Aero 3",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R086",
+  "text": "I chose the Mountain 29 after trying several. A week after I bought it they marked it down 20% and didn't refund me the difference. It came perfectly assembled and adjusted. You can feel it on the hills. It left a bad taste in my mouth.",
+  "product": "Mountain 29",
+  "complaint": "price"
+ },
+ {
+  "id": "R087",
+  "text": "I've had the Kids 20 since June. Shipping was super fast. I took advantage of a sale and got a very good price. Nothing to object to, all good.",
+  "product": "Kids 20",
+  "complaint": "none"
+ },
+ {
+  "id": "R088",
+  "text": "I've had the Folding 20 since June. The accessories they recommend with the purchase make the bill skyrocket. You can feel it on the hills. I hope they improve.",
+  "product": "Folding 20",
+  "complaint": "price"
+ },
+ {
+  "id": "R089",
+  "text": "I bought the Aero 3 to ride to work. I only had to put on the pedals; everything else came ready. They answered my email within an hour. I mostly use it on weekends. Very happy with the purchase.",
+  "product": "Aero 3",
+  "complaint": "none"
+ },
+ {
+  "id": "R090",
+  "text": "I've had the Gravel Road since June. The order tracking didn't move for a week. The color is just like in the photos.",
+  "product": "Gravel Road",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R091",
+  "text": "I gave my partner the E-Cargo as a gift. They charged me for a part that I later saw they hadn't replaced. It arrived in two days, very well packed. It's a bit heavier than I expected, but it doesn't bother me. I hope they improve.",
+  "product": "E-Cargo",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R092",
+  "text": "I ride the E-City 600 almost every day. I asked for it before the long weekend and it didn't arrive in time. The tune-up was quick and they explained everything they did. I mostly use it on weekends. I'm not sure I'll buy here again.",
+  "product": "E-City 600",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R093",
+  "text": "I bought the City Helmet along with the bike. The box arrived dented with one corner open; the driver didn't even stop. It came perfectly assembled and adjusted. You can feel it on the hills. It left a bad taste in my mouth.",
+  "product": "City Helmet",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R094",
+  "text": "I bought the E-Trekking to ride to work. The person on the phone was quite rude and hung up on me in the middle of my question. It's very good value for money. You can feel it on the hills.",
+  "product": "E-Trekking",
+  "complaint": "service"
+ },
+ {
+  "id": "R095",
+  "text": "I bought the Rain Jacket for winter rides. I wrote three emails and nobody answered me. It came perfectly assembled and adjusted. It's wonderful for the city. I hope they improve.",
+  "product": "Rain Jacket",
+  "complaint": "service"
+ },
+ {
+  "id": "R096",
+  "text": "I ride the E-Cargo almost every day. The repair shop left it like new. They told me it would arrive on Tuesday and it showed up twelve days later.",
+  "product": "E-Cargo",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R097",
+  "text": "I chose the City 5 after trying several. At the store they gave me very good advice. It's very good value for money. I mostly use it on weekends. It does everything it promised.",
+  "product": "City 5",
+  "complaint": "none"
+ },
+ {
+  "id": "R098",
+  "text": "I chose the E-City 600 after trying several. When I took it out of the box, the seatpost wouldn't tighten and the saddle kept sliding down. I'm not sure I'll buy here again.",
+  "product": "E-City 600",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R099",
+  "text": "I ride the City 5 almost every day. They answered my email within an hour. I took advantage of a sale and got a very good price. It's a bit heavier than I expected, but it doesn't bother me. I recommend it without hesitation.",
+  "product": "City 5",
+  "complaint": "none"
+ },
+ {
+  "id": "R100",
+  "text": "I ride the Folding 20 almost every day. They scratched the frame during the repair and nobody took responsibility. It's very good value for money. You can feel it on the hills.",
+  "product": "Folding 20",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R101",
+  "text": "I chose the E-Trekking after trying several. I asked for a tune-up appointment and they gave me one a month away. I only had to put on the pedals; everything else came ready. I mostly use it on weekends. It left a bad taste in my mouth.",
+  "product": "E-Trekking",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R102",
+  "text": "I bought the Rain Jacket for winter rides. It came perfectly assembled and adjusted. At the store they gave me very good advice. It's a bit heavier than I expected, but it doesn't bother me. I'll definitely buy here again.",
+  "product": "Rain Jacket",
+  "complaint": "none"
+ },
+ {
+  "id": "R103",
+  "text": "I picked up the U-Lock at the Portland store. To return it they made every excuse in the book. It came perfectly assembled and adjusted. A shame, because the product itself is fine.",
+  "product": "U-Lock",
+  "complaint": "service"
+ },
+ {
+  "id": "R104",
+  "text": "I've had the City 5 since June. The tune-up was quick and they explained everything they did. They answered my email within an hour. You can feel it on the hills. Very happy with the purchase.",
+  "product": "City 5",
+  "complaint": "none"
+ },
+ {
+  "id": "R105",
+  "text": "I've had the Folding 20 since June. It came perfectly assembled and adjusted. Shipping was super fast. It's wonderful for the city. Very happy with the purchase.",
+  "product": "Folding 20",
+  "complaint": "none"
+ },
+ {
+  "id": "R106",
+  "text": "I ordered the Rain Jacket on the website. The order tracking didn't move for a week. At the store they gave me very good advice. You can feel it on the hills.",
+  "product": "Rain Jacket",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R107",
+  "text": "I ordered the Rain Jacket on the website. I only had to put on the pedals; everything else came ready. I took advantage of a sale and got a very good price. The color is just like in the photos. I recommend it without hesitation.",
+  "product": "Rain Jacket",
+  "complaint": "none"
+ },
+ {
+  "id": "R108",
+  "text": "I gave my partner the City 5 as a gift. Shipping was super fast. They answered my email within an hour. The color is just like in the photos. It does everything it promised.",
+  "product": "City 5",
+  "complaint": "none"
+ },
+ {
+  "id": "R109",
+  "text": "I ordered the U-Lock on the website. The tune-up was quick and they explained everything they did. It's very good value for money. I mostly use it on weekends. I'm delighted.",
+  "product": "U-Lock",
+  "complaint": "none"
+ },
+ {
+  "id": "R110",
+  "text": "I picked up the U-Lock at the Portland store. I think it's way too expensive for what it is; I wouldn't buy it again at that price. I mostly use it on weekends.",
+  "product": "U-Lock",
+  "complaint": "price"
+ },
+ {
+  "id": "R111",
+  "text": "I ride the City 5 almost every day. I only had to put on the pedals; everything else came ready. The tune-up was quick and they explained everything they did. It's wonderful for the city. I recommend it without hesitation.",
+  "product": "City 5",
+  "complaint": "none"
+ },
+ {
+  "id": "R112",
+  "text": "I chose the E-Trekking after trying several. Every time I call they tell me something different about the warranty. The color is just like in the photos. That's no way to treat a customer.",
+  "product": "E-Trekking",
+  "complaint": "service"
+ },
+ {
+  "id": "R113",
+  "text": "I've had the City 5 since June. Three weeks waiting for the package, and nobody could tell me where it was. You can feel it on the hills. I'm not sure I'll buy here again.",
+  "product": "City 5",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R114",
+  "text": "I chose the Kids 20 after trying several. It's very good value for money. It arrived in two days, very well packed. The color is just like in the photos. I recommend it without hesitation.",
+  "product": "Kids 20",
+  "complaint": "none"
+ },
+ {
+  "id": "R115",
+  "text": "I bought the Aero 3 to ride to work. At the store they gave me very good advice. I only had to put on the pedals; everything else came ready. I mostly use it on weekends. I'll definitely buy here again.",
+  "product": "Aero 3",
+  "complaint": "none"
+ },
+ {
+  "id": "R116",
+  "text": "I ordered the Rain Jacket on the website. The repair shop left it like new. I asked for it before the long weekend and it didn't arrive in time. The color is just like in the photos.",
+  "product": "Rain Jacket",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R117",
+  "text": "I've had the Folding 20 since June. I only had to put on the pedals; everything else came ready. They left it in the lobby without telling me and I almost missed it. It left a bad taste in my mouth.",
+  "product": "Folding 20",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R118",
+  "text": "I picked up the City Helmet at the Portland store. At the store they gave me very good advice. It's very good value for money. The color is just like in the photos. I'll definitely buy here again.",
+  "product": "City Helmet",
+  "complaint": "none"
+ },
+ {
+  "id": "R119",
+  "text": "I ordered the U-Lock on the website. To return it they made every excuse in the book. Shipping was super fast. It's a bit heavier than I expected, but it doesn't bother me. A shame, because the product itself is fine.",
+  "product": "U-Lock",
+  "complaint": "service"
+ },
+ {
+  "id": "R120",
+  "text": "I bought the E-Cargo to ride to work. They answered my email within an hour. It came perfectly assembled and adjusted. It's a bit heavier than I expected, but it doesn't bother me. I'll definitely buy here again.",
+  "product": "E-Cargo",
+  "complaint": "none"
+ },
+ {
+  "id": "R121",
+  "text": "I ride the E-Cargo almost every day. It's very good value for money. I took advantage of a sale and got a very good price. It's wonderful for the city. Very happy with the purchase.",
+  "product": "E-Cargo",
+  "complaint": "none"
+ },
+ {
+  "id": "R122",
+  "text": "I gave my partner the E-City 600 as a gift. They charged me for a part that I later saw they hadn't replaced. It came perfectly assembled and adjusted. You can feel it on the hills. I hope they improve.",
+  "product": "E-City 600",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R123",
+  "text": "I bought the Folding 20 to ride to work. I wrote three emails and nobody answered me.",
+  "product": "Folding 20",
+  "complaint": "service"
+ },
+ {
+  "id": "R124",
+  "text": "I ride the Mountain 29 almost every day. They answered my email within an hour. At the store they gave me very good advice. I'll definitely buy here again.",
+  "product": "Mountain 29",
+  "complaint": "none"
+ },
+ {
+  "id": "R125",
+  "text": "I ride the E-City 600 almost every day. I only had to put on the pedals; everything else came ready. To return it they made every excuse in the book. I mostly use it on weekends. It left a bad taste in my mouth.",
+  "product": "E-City 600",
+  "complaint": "service"
+ },
+ {
+  "id": "R126",
+  "text": "I bought the Folding 20 to ride to work. Shipping was super fast. The repair shop left it like new. The color is just like in the photos. I recommend it without hesitation.",
+  "product": "Folding 20",
+  "complaint": "none"
+ },
+ {
+  "id": "R127",
+  "text": "I gave my partner the E-Cargo as a gift. A week after I bought it they marked it down 20% and didn't refund me the difference. The tune-up was quick and they explained everything they did. I mostly use it on weekends. That's no way to treat a customer.",
+  "product": "E-Cargo",
+  "complaint": "price"
+ },
+ {
+  "id": "R128",
+  "text": "I ride the E-City 600 almost every day. I asked for the invoice for my company and I'm still waiting for it. It's wonderful for the city. That's no way to treat a customer.",
+  "product": "E-City 600",
+  "complaint": "service"
+ },
+ {
+  "id": "R129",
+  "text": "I bought the Aero 3 to ride to work. They answered my email within an hour. It's very good value for money. It does everything it promised.",
+  "product": "Aero 3",
+  "complaint": "none"
+ },
+ {
+  "id": "R130",
+  "text": "I gave my partner the E-City 600 as a gift. I only had to put on the pedals; everything else came ready. The box arrived dented with one corner open; the driver didn't even stop. It's wonderful for the city. That's no way to treat a customer.",
+  "product": "E-City 600",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R131",
+  "text": "I ride the Gravel Road almost every day. Shipping was super fast. The tune-up was quick and they explained everything they did. Nothing to object to, all good.",
+  "product": "Gravel Road",
+  "complaint": "none"
+ },
+ {
+  "id": "R132",
+  "text": "I chose the Gravel Road after trying several. They left it in the lobby without telling me and I almost missed it. I only had to put on the pedals; everything else came ready. You can feel it on the hills. It left a bad taste in my mouth.",
+  "product": "Gravel Road",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R133",
+  "text": "I ride the E-Trekking almost every day. At the store they gave me very good advice. The repair shop left it like new. I mostly use it on weekends. Very happy with the purchase.",
+  "product": "E-Trekking",
+  "complaint": "none"
+ },
+ {
+  "id": "R134",
+  "text": "I've had the E-Cargo since June. The shipment was delayed twice and I had to call to find out. That's no way to treat a customer.",
+  "product": "E-Cargo",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R135",
+  "text": "I gave my partner the E-Cargo as a gift. A week after I bought it they marked it down 20% and didn't refund me the difference. I'm not sure I'll buy here again.",
+  "product": "E-Cargo",
+  "complaint": "price"
+ },
+ {
+  "id": "R136",
+  "text": "I gave my partner the Gravel Road as a gift. At the store they gave me very good advice. It's very good value for money. The color is just like in the photos. I'll definitely buy here again.",
+  "product": "Gravel Road",
+  "complaint": "none"
+ },
+ {
+  "id": "R137",
+  "text": "I ride the Mountain 29 almost every day. It arrived in two days, very well packed. It came perfectly assembled and adjusted. I recommend it without hesitation.",
+  "product": "Mountain 29",
+  "complaint": "none"
+ },
+ {
+  "id": "R138",
+  "text": "I bought the Kids 20 to ride to work. I asked for the invoice for my company and I'm still waiting for it. The tune-up was quick and they explained everything they did. You can feel it on the hills. That's no way to treat a customer.",
+  "product": "Kids 20",
+  "complaint": "service"
+ },
+ {
+  "id": "R139",
+  "text": "I picked up the City Helmet at the Portland store. I paid for express shipping and it took as long as the regular one. It came perfectly assembled and adjusted. I mostly use it on weekends.",
+  "product": "City Helmet",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R140",
+  "text": "I bought the E-City 600 to ride to work. Shipping was super fast. After going through the repair shop, the rear brake was worse than before. A shame, because the product itself is fine.",
+  "product": "E-City 600",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R141",
+  "text": "I bought the E-Cargo to ride to work. The handlebar was crooked and the saddle loose; you can tell they assembled it in a rush. I mostly use it on weekends. I'm not sure I'll buy here again.",
+  "product": "E-Cargo",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R142",
+  "text": "I ride the E-Cargo almost every day. Three weeks waiting for the package, and nobody could tell me where it was. The color is just like in the photos. I'm not sure I'll buy here again.",
+  "product": "E-Cargo",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R143",
+  "text": "I ride the City 5 almost every day. I paid for express shipping and it took as long as the regular one. You can feel it on the hills.",
+  "product": "City 5",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R144",
+  "text": "I bought the Mountain 29 to ride to work. I paid for express shipping and it took as long as the regular one. You can feel it on the hills. That's no way to treat a customer.",
+  "product": "Mountain 29",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R145",
+  "text": "I chose the Kids 20 after trying several. At the store they gave me very good advice. They scratched the frame during the repair and nobody took responsibility. It's wonderful for the city.",
+  "product": "Kids 20",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R146",
+  "text": "I chose the Kids 20 after trying several. It came with the brakes unadjusted: on the first day I almost had a scare. I took advantage of a sale and got a very good price. It's a bit heavier than I expected, but it doesn't bother me. It left a bad taste in my mouth.",
+  "product": "Kids 20",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R147",
+  "text": "I gave my partner the Gravel Road as a gift. It came with the brakes unadjusted: on the first day I almost had a scare. I mostly use it on weekends. I hope they improve.",
+  "product": "Gravel Road",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R148",
+  "text": "I chose the City 5 after trying several. They answered my email within an hour. Shipping was super fast. It's a bit heavier than I expected, but it doesn't bother me. Very happy with the purchase.",
+  "product": "City 5",
+  "complaint": "none"
+ },
+ {
+  "id": "R149",
+  "text": "I bought the E-Trekking to ride to work. At the store they gave me very good advice. It's very good value for money. The color is just like in the photos. I'm delighted.",
+  "product": "E-Trekking",
+  "complaint": "none"
+ },
+ {
+  "id": "R150",
+  "text": "I gave my partner the Folding 20 as a gift. I only had to put on the pedals; everything else came ready. I took it in for a tune-up and they gave it back with the same noise it had. It's a bit heavier than I expected, but it doesn't bother me. It left a bad taste in my mouth.",
+  "product": "Folding 20",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R151",
+  "text": "I bought the Folding 20 to ride to work. They charged me for a part that I later saw they hadn't replaced.",
+  "product": "Folding 20",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R152",
+  "text": "I ordered the U-Lock on the website. They left it in the lobby without telling me and I almost missed it. It's a bit heavier than I expected, but it doesn't bother me. It left a bad taste in my mouth.",
+  "product": "U-Lock",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R153",
+  "text": "I've had the Folding 20 since June. A week to replace an inner tube; somewhere else they do it the same day. At the store they gave me very good advice. The color is just like in the photos. I hope they improve.",
+  "product": "Folding 20",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R154",
+  "text": "I bought the Mountain 29 to ride to work. For what it costs, I expected much better quality. I only had to put on the pedals; everything else came ready. It's wonderful for the city. That's no way to treat a customer.",
+  "product": "Mountain 29",
+  "complaint": "price"
+ },
+ {
+  "id": "R155",
+  "text": "I chose the Gravel Road after trying several. It arrived in two days, very well packed. It came perfectly assembled and adjusted. I mostly use it on weekends. I recommend it without hesitation.",
+  "product": "Gravel Road",
+  "complaint": "none"
+ },
+ {
+  "id": "R156",
+  "text": "I chose the E-City 600 after trying several. The person on the phone was quite rude and hung up on me in the middle of my question. It's wonderful for the city. I hope they improve.",
+  "product": "E-City 600",
+  "complaint": "service"
+ },
+ {
+  "id": "R157",
+  "text": "I ride the E-City 600 almost every day. Shipping was super fast. They answered my email within an hour. The color is just like in the photos. I'll definitely buy here again.",
+  "product": "E-City 600",
+  "complaint": "none"
+ },
+ {
+  "id": "R158",
+  "text": "I chose the Gravel Road after trying several. At the store they gave me very good advice. The tune-up was quick and they explained everything they did. It's a bit heavier than I expected, but it doesn't bother me. I'm delighted.",
+  "product": "Gravel Road",
+  "complaint": "none"
+ },
+ {
+  "id": "R159",
+  "text": "I bought the City Helmet along with the bike. At the store they gave me very good advice. I took advantage of a sale and got a very good price. It does everything it promised.",
+  "product": "City Helmet",
+  "complaint": "none"
+ },
+ {
+  "id": "R160",
+  "text": "I chose the E-Trekking after trying several. Shipping was super fast. It arrived in two days, very well packed. I mostly use it on weekends. I'll definitely buy here again.",
+  "product": "E-Trekking",
+  "complaint": "none"
+ },
+ {
+  "id": "R161",
+  "text": "I gave my partner the E-Trekking as a gift. I only had to put on the pedals; everything else came ready. A week after I bought it they marked it down 20% and didn't refund me the difference. The color is just like in the photos. A shame, because the product itself is fine.",
+  "product": "E-Trekking",
+  "complaint": "price"
+ },
+ {
+  "id": "R162",
+  "text": "I've had the Mountain 29 since June. The shipment was delayed twice and I had to call to find out. The tune-up was quick and they explained everything they did. I mostly use it on weekends. A shame, because the product itself is fine.",
+  "product": "Mountain 29",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R163",
+  "text": "I've had the Mountain 29 since June. Shipping was super fast. At the store they gave me very good advice. I'm delighted.",
+  "product": "Mountain 29",
+  "complaint": "none"
+ },
+ {
+  "id": "R164",
+  "text": "I bought the E-City 600 to ride to work. They answered my email within an hour. I asked for a tune-up appointment and they gave me one a month away. You can feel it on the hills. I'm not sure I'll buy here again.",
+  "product": "E-City 600",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R165",
+  "text": "I've had the E-Trekking since June. The tune-up was quick and they explained everything they did. The repair shop left it like new. It does everything it promised.",
+  "product": "E-Trekking",
+  "complaint": "none"
+ },
+ {
+  "id": "R166",
+  "text": "I ride the Aero 3 almost every day. The box arrived dented with one corner open; the driver didn't even stop. I only had to put on the pedals; everything else came ready. I mostly use it on weekends.",
+  "product": "Aero 3",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R167",
+  "text": "I gave my partner the E-City 600 as a gift. The order tracking didn't move for a week. I took advantage of a sale and got a very good price. I mostly use it on weekends. That's no way to treat a customer.",
+  "product": "E-City 600",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R168",
+  "text": "I ride the Gravel Road almost every day. It came perfectly assembled and adjusted. I only had to put on the pedals; everything else came ready. It's a bit heavier than I expected, but it doesn't bother me. It does everything it promised.",
+  "product": "Gravel Road",
+  "complaint": "none"
+ },
+ {
+  "id": "R169",
+  "text": "I bought the Aero 3 to ride to work. For what it costs, I expected much better quality. You can feel it on the hills. I hope they improve.",
+  "product": "Aero 3",
+  "complaint": "price"
+ },
+ {
+  "id": "R170",
+  "text": "I bought the E-City 600 to ride to work. It's very good value for money. It arrived in two days, very well packed. You can feel it on the hills. I'm delighted.",
+  "product": "E-City 600",
+  "complaint": "none"
+ },
+ {
+  "id": "R171",
+  "text": "I've had the Aero 3 since June. Three weeks waiting for the package, and nobody could tell me where it was. The color is just like in the photos. I hope they improve.",
+  "product": "Aero 3",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R172",
+  "text": "I bought the Aero 3 to ride to work. Shipping was super fast. The repair shop left it like new. I mostly use it on weekends. Very happy with the purchase.",
+  "product": "Aero 3",
+  "complaint": "none"
+ },
+ {
+  "id": "R173",
+  "text": "I ordered the City Helmet on the website. They told me it would arrive on Tuesday and it showed up twelve days later. It's very good value for money. I hope they improve.",
+  "product": "City Helmet",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R174",
+  "text": "I gave my partner the Mountain 29 as a gift. I took advantage of a sale and got a very good price. The tune-up was quick and they explained everything they did. The color is just like in the photos. I recommend it without hesitation.",
+  "product": "Mountain 29",
+  "complaint": "none"
+ },
+ {
+  "id": "R175",
+  "text": "I bought the E-City 600 to ride to work. Three weeks waiting for the package, and nobody could tell me where it was. I took advantage of a sale and got a very good price. I hope they improve.",
+  "product": "E-City 600",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R176",
+  "text": "I chose the E-City 600 after trying several. The front wheel came out of true and rubbed against the brake. It's very good value for money. I hope they improve.",
+  "product": "E-City 600",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R177",
+  "text": "I ride the City 5 almost every day. At the store they gave me very good advice. It came perfectly assembled and adjusted. It's a bit heavier than I expected, but it doesn't bother me. I'll definitely buy here again.",
+  "product": "City 5",
+  "complaint": "none"
+ },
+ {
+  "id": "R178",
+  "text": "I ordered the U-Lock on the website. I wrote three emails and nobody answered me. I mostly use it on weekends. I hope they improve.",
+  "product": "U-Lock",
+  "complaint": "service"
+ },
+ {
+  "id": "R179",
+  "text": "I ride the E-Cargo almost every day. The tune-up was quick and they explained everything they did. When I took it out of the box, the seatpost wouldn't tighten and the saddle kept sliding down. The color is just like in the photos.",
+  "product": "E-Cargo",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R180",
+  "text": "I ride the E-Cargo almost every day. The tune-up was quick and they explained everything they did. It arrived in two days, very well packed. I'll definitely buy here again.",
+  "product": "E-Cargo",
+  "complaint": "none"
+ },
+ {
+  "id": "R181",
+  "text": "I ride the Folding 20 almost every day. It arrived in two days, very well packed. For what it costs, I expected much better quality. It's a bit heavier than I expected, but it doesn't bother me. I hope they improve.",
+  "product": "Folding 20",
+  "complaint": "price"
+ },
+ {
+  "id": "R182",
+  "text": "I ride the City 5 almost every day. It's very good value for money. Shipping was super fast. It's a bit heavier than I expected, but it doesn't bother me. Nothing to object to, all good.",
+  "product": "City 5",
+  "complaint": "none"
+ },
+ {
+  "id": "R183",
+  "text": "I picked up the U-Lock at the Portland store. It's very good value for money. The repair shop left it like new. I mostly use it on weekends. It does everything it promised.",
+  "product": "U-Lock",
+  "complaint": "none"
+ },
+ {
+  "id": "R184",
+  "text": "I chose the Mountain 29 after trying several. It's very good value for money. I only had to put on the pedals; everything else came ready. It's a bit heavier than I expected, but it doesn't bother me. I'll definitely buy here again.",
+  "product": "Mountain 29",
+  "complaint": "none"
+ },
+ {
+  "id": "R185",
+  "text": "I gave my partner the Aero 3 as a gift. They scratched the frame during the repair and nobody took responsibility. I only had to put on the pedals; everything else came ready. I mostly use it on weekends. I'm not sure I'll buy here again.",
+  "product": "Aero 3",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R186",
+  "text": "I bought the City Helmet along with the bike. It's very good value for money. It arrived in two days, very well packed. I recommend it without hesitation.",
+  "product": "City Helmet",
+  "complaint": "none"
+ },
+ {
+  "id": "R187",
+  "text": "I bought the City Helmet along with the bike. Other stores sell it fifty dollars cheaper, and here they won't match it. They answered my email within an hour. It's a bit heavier than I expected, but it doesn't bother me.",
+  "product": "City Helmet",
+  "complaint": "price"
+ },
+ {
+  "id": "R188",
+  "text": "I've had the City 5 since June. I wrote three emails and nobody answered me. You can feel it on the hills.",
+  "product": "City 5",
+  "complaint": "service"
+ },
+ {
+  "id": "R189",
+  "text": "I bought the Mountain 29 to ride to work. They answered my email within an hour. The repair shop left it like new. I mostly use it on weekends. I recommend it without hesitation.",
+  "product": "Mountain 29",
+  "complaint": "none"
+ },
+ {
+  "id": "R190",
+  "text": "I picked up the City Helmet at the Portland store. Shipping was super fast. It arrived in two days, very well packed. Very happy with the purchase.",
+  "product": "City Helmet",
+  "complaint": "none"
+ },
+ {
+  "id": "R191",
+  "text": "I ride the Gravel Road almost every day. A week to replace an inner tube; somewhere else they do it the same day. They answered my email within an hour. I mostly use it on weekends.",
+  "product": "Gravel Road",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R192",
+  "text": "I ride the Kids 20 almost every day. I asked for it before the long weekend and it didn't arrive in time. It's wonderful for the city. I hope they improve.",
+  "product": "Kids 20",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R193",
+  "text": "I've had the City 5 since June. I took advantage of a sale and got a very good price. The order tracking didn't move for a week. It's wonderful for the city. I'm not sure I'll buy here again.",
+  "product": "City 5",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R194",
+  "text": "I gave my partner the City 5 as a gift. A week to replace an inner tube; somewhere else they do it the same day. It's a bit heavier than I expected, but it doesn't bother me. It left a bad taste in my mouth.",
+  "product": "City 5",
+  "complaint": "repairs"
+ },
+ {
+  "id": "R195",
+  "text": "I've had the E-City 600 since June. The pedals were on the wrong sides and it took me an afternoon to fix it. The color is just like in the photos. It left a bad taste in my mouth.",
+  "product": "E-City 600",
+  "complaint": "assembly"
+ },
+ {
+  "id": "R196",
+  "text": "I bought the City 5 to ride to work. The repair shop left it like new. At the store they gave me very good advice. You can feel it on the hills. I'm delighted.",
+  "product": "City 5",
+  "complaint": "none"
+ },
+ {
+  "id": "R197",
+  "text": "I bought the Rain Jacket for winter rides. It's very good value for money. I only had to put on the pedals; everything else came ready. I recommend it without hesitation.",
+  "product": "Rain Jacket",
+  "complaint": "none"
+ },
+ {
+  "id": "R198",
+  "text": "I gave my partner the Aero 3 as a gift. I took advantage of a sale and got a very good price. Shipping was super fast. It's wonderful for the city. It does everything it promised.",
+  "product": "Aero 3",
+  "complaint": "none"
+ },
+ {
+  "id": "R199",
+  "text": "I ride the City 5 almost every day. At the store they gave me very good advice. I asked for it before the long weekend and it didn't arrive in time. The color is just like in the photos.",
+  "product": "City 5",
+  "complaint": "delivery"
+ },
+ {
+  "id": "R200",
+  "text": "I chose the Folding 20 after trying several. I took advantage of a sale and got a very good price. They answered my email within an hour. It's a bit heavier than I expected, but it doesn't bother me. I'll definitely buy here again.",
+  "product": "Folding 20",
+  "complaint": "none"
+ }
+]

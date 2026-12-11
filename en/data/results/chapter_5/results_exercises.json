@@ -1,0 +1,1732 @@
+{
+ "single · full breakdown · no sampling": {
+  "summary": {
+   "cases": 30,
+   "correct": 15,
+   "calls": 3.33,
+   "tokens": 202232
+  },
+  "rows": [
+   {
+    "id": "P01",
+    "expected": 86.0,
+    "answer": "The estimate includes:\n\n- Basic tune-up: $35 (as per the service price list, includes gear and brake adjustment, drivetrain lubrication, tire pressure, and bolt torque).\n- Replace brake pads (one wheel): $18 (part price), done for both wheels → 2 × $18 = $36.\n\nLabor for replacing brake pads on both wheels: 0.25 hours per wheel × 2 = 0.5 hours.  \nLabor cost: 0.5 hours × $30/hour = $15.\n\nTotal estimate:  \nBasic tune-up: $35  \nBrake pads (both wheels): $36  \nLabor for brake pad replacement: $15  \nTotal = $35 + $36 + $15 = $86.\n\nANSWER: 86",
+    "correct": true,
+    "amounts": [
+     86.0
+    ],
+    "calls": 3,
+    "input_tokens": 5487,
+    "output_tokens": 217
+   },
+   {
+    "id": "P02",
+    "expected": 36.5,
+    "answer": "The customer bought the City 3 and it was delivered on August 20, 2026. The first basic tune-up is free if done within six months of delivery. The current date is October 8, 2026.  \n\nDays between August 20, 2026, and October 8, 2026: 49 days.  \nSince 49 days is less than 180 days (six months), the first basic tune-up is free.  \n\nThe job includes replacing the 9-speed chain.  \n- Part: 9-speed chain → $29 (from the price list)  \n- Labor for replacing chain: 0.5 hours → $30/hour × 0.5 = $15  \n- The basic tune-up is free, so no labor charge for that.  \n\nHowever, the chain replacement is a separate job and not part of the basic tune-up. Since the basic tune-up is free, the labor for the chain replacement is not discounted.  \n\nBreakdown:  \n- Replace 9-speed chain: $29 (part)  \n- Labor for replacing chain: 0.5 hours × $30 = $15  \n\nTotal = $29 + $15 = $44  \n\nANSWER: 44",
+    "correct": false,
+    "amounts": [
+     44.0
+    ],
+    "calls": 3,
+    "input_tokens": 5767,
+    "output_tokens": 396
+   },
+   {
+    "id": "P03",
+    "expected": 125.5,
+    "answer": "The customer bought the Mountain 29 on June 2, 2026. The full tune-up is requested, and both tires are to be replaced. The full tune-up includes truing both wheels and bleeding the hydraulic brakes, so no additional labor is charged for those tasks. The customer has not had a tune-up in the past six months, so the free tune-up offer does not apply (as it only applies to the first tune-up within six months, and the full tune-up is not covered by the free offer). The tire replacement is a separate job.\n\nBreakdown of the estimate:\n\n- Full tune-up (service): $75 (as per the price list)\n- Replace tire (one tire): 0.25 hours × $30/hour = $7.50 (labor), plus part cost of $39 (mountain tire) → total for one tire: $46.50\n- Replace the second tire: same as above → $46.50\n\nTotal labor for tire replacement: 0.25 hours × 2 × $30 = $15.00  \nTotal parts for tires: 2 × $39 = $78.00  \n\nLabor for full tune-up is not charged separately because it is part of the service.  \n\nTotal estimate:  \n- Full tune-up: $75  \n- Replace tire (first): $46.50  \n- Replace tire (second): $46.50  \nTotal = $75 + $46.50 + $46.50 = $168.00  \n\nANSWER: 168",
+    "correct": false,
+    "amounts": [
+     168.0
+    ],
+    "calls": 4,
+    "input_tokens": 8411,
+    "output_tokens": 486
+   },
+   {
+    "id": "P04",
+    "expected": 35.0,
+    "answer": "The customer bought the Aero 5 on January 10, 2026. The basic tune-up is free if done within six months of delivery. Six months from January 10, 2026, is July 10, 2026. Since the current date is October 8, 2026, which is after July 10, 2026, the free tune-up offer has expired.\n\nThe basic tune-up service price is $35, as listed in the price list. There are no parts to replace for a basic tune-up. The labor for the basic tune-up is not charged separately because it is part of the service.\n\nNo discount applies because the tune-up is outside the six-month free period. There are no rush repairs, home pickup, or e-bike surcharges involved.\n\nANSWER: 35",
+    "correct": true,
+    "amounts": [
+     35.0
+    ],
+    "calls": 3,
+    "input_tokens": 5665,
+    "output_tokens": 281
+   },
+   {
+    "id": "P05",
+    "expected": 62.5,
+    "answer": "The e-bike tune-up for your E-City 600, delivered on May 5, 2026, is within the six-month free tune-up period (since the next date is October 8, 2026, and the period ends on November 1, 2026). Therefore, the full tune-up is free, and no parts or labor are charged.\n\nHowever, the e-bike tune-up includes a diagnostic of the motor and electrical system and a software update. According to the manual, this service is not part of the free basic or full tune-up offer. But since the bike was bought at North Cycles and the tune-up is within six months, the labor for the e-bike tune-up is discounted by 50% (as per section 2).\n\nThe price of the e-bike tune-up is $55. With a 50% discount on labor (since it's part of the first tune-up within six months), the labor cost becomes:\n\n55 × 0.5 = $27.50\n\nNo parts are replaced, so no part cost.\n\nLabor breakdown:\n- E-bike tune-up (labor): 1 × $27.50 (50% discount due to first tune-up within six months)\n\nANSWER: 27.50",
+    "correct": false,
+    "amounts": [
+     27.5
+    ],
+    "calls": 4,
+    "input_tokens": 8188,
+    "output_tokens": 428
+   },
+   {
+    "id": "P06",
+    "expected": 33.0,
+    "answer": "The job is to replace the brake pads on the front wheel of an e-mountain bike.  \n\n- Part: Replace brake pads (one wheel) — Quantity: 1 — Price from manual: $18  \n- Labor: 0.25 hours — Hourly rate: $30 — Labor cost: $30 × 0.25 = $7.50  \n- E-bike surcharge: 0.25 hours of labor (for disconnecting and checking the electrical system) — Labor cost: $30 × 0.25 = $7.50  \n\nTotal estimate = Parts + Labor + E-bike surcharge  \n= $18 + $7.50 + $7.50  \n= $33.00  \n\nANSWER: 33",
+    "correct": true,
+    "amounts": [
+     33.0
+    ],
+    "calls": 3,
+    "input_tokens": 5549,
+    "output_tokens": 233
+   },
+   {
+    "id": "P07",
+    "expected": 60.0,
+    "answer": "The customer has a road bike from another store and needs the rear tire and inner tube replaced, with a rush repair required within 24 hours.\n\nBreakdown of the estimate:\n\n- Replace inner tube: 0.25 hours of labor at $30/hour = $7.50; part cost = $7.  \n- Replace road tire: 0.25 hours of labor at $30/hour = $7.50; part cost = $35.  \n- Rush repair surcharge: 20% on labor only. Total labor time = 0.5 hours (0.25 + 0.25). Labor cost before surcharge = $30 × 0.5 = $15. Rush surcharge = 20% of $15 = $3.  \n- Total labor with surcharge = $15 + $3 = $18.  \n- Total parts cost = $7 (inner tube) + $35 (road tire) = $42.  \n\nTotal estimate = labor (with rush surcharge) + parts = $18 + $42 = $60.\n\nANSWER: 60",
+    "correct": true,
+    "amounts": [
+     60.0
+    ],
+    "calls": 3,
+    "input_tokens": 5600,
+    "output_tokens": 332
+   },
+   {
+    "id": "P08",
+    "expected": 37.0,
+    "answer": "The job is to replace the shift cable on a city bike, which is not from North Cycles. \n\n- Part: shift cable with housing — price: $12 (from the price list)  \n- Labor: 0.5 hours at $30 per hour = $15 (calculated as 30 * 0.5)  \n\nNo service is applicable since it's not a tune-up or e-bike.  \nNo warranty applies because the bike is not from the store.  \nNo rush repair or home pickup surcharge is mentioned, but home pickup is free if the estimate is over $100. This estimate is $27, which is under $100, so the $10 home pickup fee applies.  \n\nTotal cost = parts + labor + home pickup fee  \n= $12 + $15 + $10  \n= $37  \n\nANSWER: 37",
+    "correct": true,
+    "amounts": [
+     37.0
+    ],
+    "calls": 4,
+    "input_tokens": 7576,
+    "output_tokens": 253
+   },
+   {
+    "id": "P09",
+    "expected": 199.0,
+    "answer": "The customer bought the bike somewhere else, so the free tune-up offer does not apply. The full tune-up is priced at $75 and includes truing both wheels and bleeding the hydraulic brakes. However, the chain and cog replacement are separate jobs and must be charged separately.\n\nParts:\n- Replace 12-speed chain: $45 (from the price list)\n- Replace cog: $49 (from the price list)\n\nLabor:\n- Full tune-up: 2 hours (as per the service description, it includes truing and bleeding brakes, but no separate labor is charged for these tasks)\n- Replace chain: 0.5 hours (from the job list)\n- Replace cog: 0.5 hours (from the job list)\n\nHourly rate is $30.\n\nLabor cost:\n- Replace chain: 0.5 × $30 = $15\n- Replace cog: 0.5 × $30 = $15\n\nTotal labor: $15 + $15 = $30\n\nTotal parts: $45 + $49 = $94\n\nTotal estimate: $75 (full tune-up) + $30 (labor for chain and cog) + $94 (parts) = $199\n\nHome pickup and delivery is free because the estimate (without pickup) is $199, which is over $100.\n\nNo rush repair, no e-bike surcharge, and no warranty applies since the bike was bought elsewhere.\n\nANSWER: 199",
+    "correct": true,
+    "amounts": [
+     199.0
+    ],
+    "calls": 4,
+    "input_tokens": 7640,
+    "output_tokens": 394
+   },
+   {
+    "id": "P10",
+    "expected": 75.0,
+    "answer": "The customer's bike was bought from another store, so the free tune-up offer does not apply. The full tune-up includes truing both wheels and bleeding the hydraulic brakes, so no additional labor is charged for those tasks. The job of bleeding hydraulic brakes (both brakes) is included in the full tune-up service.\n\n- Full tune-up service: $75 (as per the price list, includes truing both wheels and bleeding hydraulic brakes)\n- Labor for bleeding hydraulic brakes (both brakes): Not charged separately, as it is included in the full tune-up.\n\nNo parts are being replaced, so no part costs are added.\n\nANSWER: 75",
+    "correct": true,
+    "amounts": [
+     75.0
+    ],
+    "calls": 4,
+    "input_tokens": 7564,
+    "output_tokens": 208
+   },
+   {
+    "id": "P11",
+    "expected": 45.0,
+    "answer": "The job requires:\n\n- Bleeding hydraulic brakes (one set): 0.5 hours of labor, as per the manual rule for \"bleed hydraulic brake (one)\".\n- Truing the rear wheel: 0.5 hours of labor, as per the manual rule for \"true wheel (one)\".\n\nLabor cost:  \n0.5 hours × $30/hour = $15 (for bleeding brakes)  \n0.5 hours × $30/hour = $15 (for truing rear wheel)  \nTotal labor = $15 + $15 = $30.\n\nNo parts are needed for these services, so parts cost = $0.\n\nTotal estimate = $30.\n\nANSWER: 30",
+    "correct": false,
+    "amounts": [
+     30.0
+    ],
+    "calls": 3,
+    "input_tokens": 5502,
+    "output_tokens": 204
+   },
+   {
+    "id": "P12",
+    "expected": 0.0,
+    "answer": "The battery check is charged only if the battery is fine (70% or more) or if the bike is out of warranty. Since the battery keeps only 64% of its capacity, it is below the 70% threshold and is covered under the warranty for e-bikes. Therefore, no charge is applied for the battery check.\n\nAdditionally, the bike was delivered on December 1, 2025. The warranty lasts 24 months from delivery. Adding 24 months to December 1, 2025, gives us December 1, 2027. Since the current date is October 8, 2026, the bike is still within warranty. The battery is under warranty if it keeps less than 70% of its capacity, so it is replaced at no cost.\n\nThus, no parts or labor are charged for this visit.\n\nANSWER: 0",
+    "correct": true,
+    "amounts": [
+     0.0
+    ],
+    "calls": 3,
+    "input_tokens": 5778,
+    "output_tokens": 305
+   },
+   {
+    "id": "P13",
+    "expected": 32.5,
+    "answer": "The battery check is a separate job and is priced at $25 according to the repair shop price list. Since the battery is found to be at 61% capacity (less than 70%), it is outside the warranty coverage, and thus the battery will be replaced at the customer's expense. However, the question specifically asks for the cost of the visit **not counting the new battery**, so we only include the cost of the battery check.\n\nThe labor for the battery check is not applicable here because it is a diagnostic task with no labor hours charged separately. The price listed for the battery check ($25) is the full amount for the service.\n\nANSWER: 25",
+    "correct": false,
+    "amounts": [
+     25.0
+    ],
+    "calls": 3,
+    "input_tokens": 5740,
+    "output_tokens": 238
+   },
+   {
+    "id": "P14",
+    "expected": 32.5,
+    "answer": "The battery check is priced at $25 in the repair shop manual. Since the battery keeps only 55% of its capacity, it is outside the warranty coverage (warranty covers only batteries that keep 70% or more), and therefore the battery check is charged at full price. The visit does not include replacing the battery, as that is covered under warranty for this case.\n\nThe only cost for this visit is the battery check.\n\nANSWER: 25",
+    "correct": false,
+    "amounts": [
+     25.0
+    ],
+    "calls": 3,
+    "input_tokens": 5502,
+    "output_tokens": 138
+   },
+   {
+    "id": "P15",
+    "expected": 44.0,
+    "answer": "The warranty covers manufacturing defects for 24 months from delivery. Your bike was delivered on March 3, 2025. Adding 180 days to that date gives us August 30, 2025. Since the chain wear is due to normal wear and tear (not a manufacturing defect), it is not covered under the warranty.\n\nThe chain replacement is a standard job. According to the price list:\n- Part: 9- or 10-speed chain — $29\n- Labor: 0.5 hours at $30/hour = $15\n\nTotal cost = $29 + $15 = $44\n\nANSWER: 44",
+    "correct": true,
+    "amounts": [
+     44.0
+    ],
+    "calls": 3,
+    "input_tokens": 5792,
+    "output_tokens": 259
+   },
+   {
+    "id": "P16",
+    "expected": 93.0,
+    "answer": "I see that the repair history for \"Gravel Road\" could not be found. However, we know from your message that you bought the bike on July 12, 2026, and the first free tune-up was done in September 2026. Since the tune-up was within six months of delivery, the first basic tune-up is eligible for the free offer, and any labor for replacing wear parts done in the same visit is eligible for a 50% discount.\n\nYou are now requesting to replace both tires, which are mountain tires. The part cost for a mountain tire is $39 each. Since you're replacing two tires, the total part cost is:\n\n2 × $39 = $78\n\nThe labor for replacing a tire is 0.25 hours per tire. For two tires, the labor time is:\n\n2 × 0.25 = 0.5 hours\n\nSince this labor is part of a visit that includes the first free tune-up (within the six-month window), the labor is eligible for a 50% discount. The hourly rate is $30, so the full labor cost would be:\n\n0.5 × $30 = $15\n\nWith the 50% discount:\n\n$15 × 0.5 = $7.50\n\nNow, summing up:\n- Parts: $78\n- Labor (discounted): $7.50\n\nTotal estimate = $78 + $7.50 = $85.50\n\nANSWER: 85.50",
+    "correct": false,
+    "amounts": [
+     85.5
+    ],
+    "calls": 2,
+    "input_tokens": 3549,
+    "output_tokens": 369
+   },
+   {
+    "id": "P17",
+    "expected": 65.0,
+    "answer": "The customer bought the Folding 20 on May 25, 2026. The first basic tune-up is free if done within six months of delivery. Six months from May 25, 2026, is November 25, 2026. Since the requested tune-up is on October 8, 2026, which is within the six-month window, the basic tune-up is free.\n\nThe jobs to be done are:\n- Replace both inner tubes: 2 × 0.25 hours of labor at $30/hour = $15.00 labor; parts: 2 × $7 = $14.00.\n- Replace brake pads on both wheels: 2 × 0.25 hours of labor at $30/hour = $15.00 labor; parts: 2 × $18 = $36.00.\n\nLabor for the basic tune-up is not charged separately because it is included in the service.\n\nTotal labor cost: $15 (inner tubes) + $15 (brake pads) = $30.  \nTotal parts cost: $14 (inner tubes) + $36 (brake pads) = $50.  \nTotal estimate: $30 + $50 = $80.\n\nThe first basic tune-up is free, so the labor and parts are not charged. However, the parts are charged in full, and the labor for replacing wear parts is not discounted because the free tune-up does not include the parts replacement discount (the discount applies only to labor for replacing wear parts when done in the same visit as the free tune-up, but the parts are still charged at full price).\n\nTherefore, the customer pays only for the parts: $50.\n\nANSWER: 50",
+    "correct": false,
+    "amounts": [
+     50.0
+    ],
+    "calls": 3,
+    "input_tokens": 5688,
+    "output_tokens": 461
+   },
+   {
+    "id": "P18",
+    "expected": 135.0,
+    "answer": "The bike was purchased on March 30, 2026. The free basic tune-up offer is valid for six months from delivery. Adding 180 days (six months) to March 30, 2026, gives September 26, 2026. Since the full tune-up is being requested and it is not within the six-month period, the free tune-up offer does not apply.\n\nThe full tune-up includes:\n- Truing both wheels (included in the full tune-up service)\n- Bleeding the hydraulic brakes (included in the full tune-up service)\n- Adjusting the gears and brakes, lubricating the drivetrain, tire pressure, and bolt torque (included in the full tune-up service)\n\nThe chain replacement is a separate part job:\n- Replace chain (11-speed): 11-speed chain costs $45, and the labor is 0.5 hours at $30/hour.\n\nLabor for the full tune-up: 0.5 hours (truing wheels) + 0.5 hours (bleeding brakes) + 0.5 hours (gear and brake adjustment) = 1.5 hours at $30/hour = $45.\n\nLabor for replacing the chain: 0.5 hours at $30/hour = $15.\n\nParts for the chain: $45.\n\nTotal cost:\n- Full tune-up service: $75\n- Chain replacement part: $45\n- Chain replacement labor: $15\n\nTotal = $75 + $45 + $15 = $135.\n\nANSWER: 135",
+    "correct": true,
+    "amounts": [
+     135.0
+    ],
+    "calls": 3,
+    "input_tokens": 5685,
+    "output_tokens": 424
+   },
+   {
+    "id": "P19",
+    "expected": 127.5,
+    "answer": "The e-bike tune-up is a service that includes diagnosis of the motor and electrical system and a software update. The price for the e-bike tune-up is $55.\n\nReplacing both tires: each tire replacement takes 0.25 hours of labor and costs $25 for a city tire. Since the customer bought the bike from another store, they are not eligible for the free basic tune-up or the 50% discount on labor for wear parts during the first six months. Therefore, the labor for replacing each tire is charged at the full hourly rate.\n\nLabor for replacing one tire: 0.25 hours × $30/hour = $7.50  \nLabor for replacing two tires: 2 × $7.50 = $15.00  \nParts for two city tires: 2 × $25 = $50.00  \n\nTotal cost = e-bike tune-up + labor for tires + parts for tires  \n= $55 + $15 + $50  \n= $120  \n\nANSWER: 120",
+    "correct": false,
+    "amounts": [
+     120.0
+    ],
+    "calls": 3,
+    "input_tokens": 5591,
+    "output_tokens": 301
+   },
+   {
+    "id": "P20",
+    "expected": 102.5,
+    "answer": "The customer has an E-Mountain 29 bike that was not purchased at North Cycles. Since it was not bought here, the free tune-up offer (for bikes bought at the store within six months) does not apply. Additionally, the e-bike tune-up includes a diagnosis of the motor and electrical system and a software update, and any work on an e-bike carries a surcharge of 0.25 hours of labor per visit for disconnecting and checking the electrical system.\n\nWe are performing a basic tune-up and replacing the 11-speed chain.\n\nBreakdown:\n\n- Basic tune-up (service): $35 (as per the price list)\n- Replace 11-speed chain: 0.5 hours of labor at $30/hour = $15; part cost = $45 (from the price list)\n- E-bike surcharge: 0.25 hours of labor at $30/hour = $7.50 (charged because the bike is an e-bike and work is not covered by warranty)\n\nLabor cost:\n- Basic tune-up labor is included in the service price, so no additional labor charge.\n- Replace chain: 0.5 hours × $30 = $15\n- E-bike electrical check: 0.25 hours × $30 = $7.50\n\nParts cost:\n- 11-speed chain: $45\n\nTotal cost:\n- Service: $35\n- Labor: $15 (chain replacement) + $7.50 (e-bike surcharge) = $22.50\n- Parts: $45\n\nTotal = $35 + $22.50 + $45 = $102.50\n\nANSWER: 102.50",
+    "correct": true,
+    "amounts": [
+     102.5
+    ],
+    "calls": 4,
+    "input_tokens": 7819,
+    "output_tokens": 498
+   },
+   {
+    "id": "P21",
+    "expected": 63.0,
+    "answer": "The customer has a city bike from another store, so they are not eligible for the free basic tune-up offer. The requested service is a basic tune-up and replacement of the rear brake cable.\n\nFrom the repair shop manual:\n- Basic tune-up: $35 (includes adjusting gears, brakes, lubricating drivetrain, tire pressure, and bolt torque).\n- Replace brake cable (one): 0.5 hours of labor at $30/hour = $15; part cost is $10.\n\nLabor for the basic tune-up is not charged separately because it is part of the service. The labor for replacing the brake cable is charged separately.\n\nTotal cost:\n- Basic tune-up: $35\n- Replace brake cable: $15 (labor) + $10 (part) = $25\n\nRush repair surcharge: 20% on labor (only labor, not parts or service). The labor in this case is only the brake cable replacement ($15), so:\n- Rush surcharge = 20% of $15 = $3\n\nTotal estimate:\n- Basic tune-up: $35\n- Replace brake cable (labor + part): $25\n- Rush surcharge: $3\nTotal = $35 + $25 + $3 = $63\n\nANSWER: 63",
+    "correct": true,
+    "amounts": [
+     63.0
+    ],
+    "calls": 4,
+    "input_tokens": 7739,
+    "output_tokens": 388
+   },
+   {
+    "id": "P22",
+    "expected": 10.0,
+    "answer": "The customer bought a bike (North Fixie) on September 14, 2026. The first basic tune-up is free if done within six months of delivery. The current date is October 8, 2026.  \n\nDays between September 14 and October 8, 2026: 24 days.  \nSince 24 days is less than 180 days (six months), the bike is within the six-month period.  \n\nThe first basic tune-up is free for bikes bought at North Cycles within six months of delivery. Therefore, the service cost is $0.  \n\nNo parts are replaced, and no labor is charged separately because the basic tune-up includes adjusting gears, brakes, lubricating the drivetrain, tire pressure, and bolt torque.  \n\nHome pickup and delivery is free because the estimate (which is $0) is not over $100, but the customer is getting a free service. However, the home pickup is only free if the estimate (excluding pickup) is over $100. Since the estimate is $0, home pickup is not free. But the customer requested pickup at home, and the store does not charge for pickup if the estimate is over $100. Since the estimate is $0, pickup is not free.  \n\nHowever, the question is: \"How much do I pay?\"  \n\nThe service is free. No parts are replaced. No labor is charged.  \n\nEven though home pickup is not free, the customer is only being charged for parts and labor. Since there is no service charge and no parts or labor, the total cost is $0.  \n\nANSWER: 0",
+    "correct": false,
+    "amounts": [
+     0.0
+    ],
+    "calls": 4,
+    "input_tokens": 7998,
+    "output_tokens": 497
+   },
+   {
+    "id": "P23",
+    "expected": 174.0,
+    "answer": "Breakdown of the estimate:\n\n- Two new road tires: 2 × $35 = $70  \n- Two new inner tubes: 2 × $7 = $14  \n- One 11-speed chain: $45  \n\nLabor:  \n- Replacing two tires: 2 × 0.25 hours = 0.5 hours  \n- Replacing two inner tubes: 2 × 0.25 hours = 0.5 hours  \n- Replacing the chain: 0.5 hours  \nTotal labor time: 0.5 + 0.5 + 0.5 = 1.5 hours  \nLabor cost: 1.5 × $30 = $45  \n\nTotal estimate: $70 + $14 + $45 + $45 = $174  \n\nANSWER: 174",
+    "correct": true,
+    "amounts": [
+     174.0
+    ],
+    "calls": 3,
+    "input_tokens": 5500,
+    "output_tokens": 233
+   },
+   {
+    "id": "P24",
+    "expected": 40.0,
+    "answer": "The customer bought the Trail Enduro on August 8, 2026. The first tune-up is free within six months of delivery. Since the current date is October 8, 2026, we calculate the days between August 8 and October 8:\n\n- Days between August 8 and October 8, 2026: 61 days.\n\nSince 61 days is less than 180 days (six months), the bike is within the six-month period. Therefore, the first full tune-up is free.\n\nThe full tune-up includes:\n- Truing both wheels (0.5 hours per wheel × 2 = 1.0 hour)\n- Bleeding hydraulic brakes (0.5 hours per brake × 2 = 1.0 hour)\n\nAccording to the manual, the full tune-up service is priced at $75 and includes these tasks. Since it is the first tune-up within six months, the service is free.\n\nNo parts are being replaced, so no part costs apply. There is no rush repair, home pickup, or e-bike surcharge, as this is a standard full tune-up on a non-e-bike.\n\nANSWER: 0",
+    "correct": false,
+    "amounts": [
+     0.0
+    ],
+    "calls": 3,
+    "input_tokens": 5783,
+    "output_tokens": 372
+   },
+   {
+    "id": "P25",
+    "expected": 114.0,
+    "answer": "The customer has a bike from another store, so they are not eligible for the free tune-up or parts discount. The job involves replacing the chain and the cog, both of which are wear parts and not covered by warranty.\n\nFrom the repair shop price list:\n- Replace chain (10-speed): part price is $29, labor time is 0.5 hours.\n- Replace cog: part price is $49, labor time is 0.5 hours.\n- Hourly rate is $30.\n\nLabor cost:\n- Chain replacement: 0.5 hours × $30 = $15\n- Cog replacement: 0.5 hours × $30 = $15\n\nParts cost:\n- Chain: $29\n- Cog: $49\n\nTotal before surcharge: $15 + $15 + $29 + $49 = $108\n\nRush repair surcharge: 20% on labor only (not on parts or service).\n- Labor surcharge: 20% of ($15 + $15) = 20% of $30 = $6\n\nTotal estimate: $108 + $6 = $114\n\nANSWER: 114",
+    "correct": true,
+    "amounts": [
+     114.0
+    ],
+    "calls": 3,
+    "input_tokens": 5616,
+    "output_tokens": 335
+   },
+   {
+    "id": "P26",
+    "expected": 100.0,
+    "answer": "The customer bought the bike on April 6, 2026. The six-month period from delivery ends on October 3, 2026 (which is a Saturday). Since the first basic tune-up is free within six months of delivery, and the customer has never brought the bike in, the basic tune-up is free.\n\nThe job requested is:  \n- Replace both city tires (one tire replacement job, but two tires).  \n- The basic tune-up is included and free.\n\nFrom the price list:  \n- Replace tire (one tire): 0.25 hours at $30/hour = $7.50 per tire.  \n- Two tires: 2 × $7.50 = $15.00.  \n- Part cost for a city tire: $25 per tire.  \n- Two city tires: 2 × $25 = $50.00.  \n\nLabor for replacing two tires:  \n- Each tire replacement takes 0.25 hours.  \n- Two tires: 2 × 0.25 = 0.5 hours.  \n- Labor cost: 0.5 × $30 = $15.00.  \n\nTotal cost:  \n- Parts: $50.00  \n- Labor: $15.00  \n- Basic tune-up: $0 (free, within six months)  \n\nTotal estimate: $50.00 + $15.00 = $65.00  \n\nANSWER: 65",
+    "correct": false,
+    "amounts": [
+     65.0
+    ],
+    "calls": 3,
+    "input_tokens": 5648,
+    "output_tokens": 400
+   },
+   {
+    "id": "P27",
+    "expected": 58.5,
+    "answer": "The customer bought the E-City 400 on March 15, 2026. The current date is October 8, 2026. The number of days between March 15 and October 8 is 207 days, which is within the 6-month (180-day) free tune-up period. Therefore, the first basic tune-up is free, and the labor for replacing wear parts (brake pads) during the same visit is eligible for a 50% discount.\n\nJobs:\n- Two brake pads (one wheel each): 2 × $18 = $36 (parts)\n- Labor for replacing brake pads (one wheel each): 2 × 0.25 hours = 0.5 hours. At $30/hour, the full labor cost is $15. With a 50% discount for being part of the first tune-up, the discounted labor is $7.50.\n\nTotal cost:\n- Parts: $36\n- Labor (discounted): $7.50\n- Total: $36 + $7.50 = $43.50\n\nAdditionally, since this is an e-bike, there is a surcharge of 0.25 hours of labor per visit for disconnecting and checking the electrical system. This adds 0.25 hours × $30 = $7.50 to the labor cost. However, the warranty does not cover wear parts, and the labor for replacing brake pads is already discounted due to the first tune-up. The e-bike surcharge is applied only if the work is not covered by warranty. Since the brake pad replacement is a wear part and not covered by warranty, the surcharge applies.\n\nFinal labor cost: $7.50 (discounted) + $7.50 (e-bike surcharge) = $15.00\n\nTotal estimate:\n- Parts: $36\n- Labor: $15.00\n- Total: $36 + $15.00 = $51.00\n\nANSWER: 51",
+    "correct": false,
+    "amounts": [
+     51.0
+    ],
+    "calls": 4,
+    "input_tokens": 8150,
+    "output_tokens": 604
+   },
+   {
+    "id": "P28",
+    "expected": 24.5,
+    "answer": "The job involves replacing the inner tube of the rear wheel.  \n\n- Part: one inner tube, priced at $7 (from the price list).  \n- Labor: 0.25 hours of work at an hourly rate of $30, calculated as $30 × 0.25 = $7.50.  \n- Total cost: $7 (part) + $7.50 (labor) = $14.50.  \n\nNo service, warranty, rush, or home pickup/delivery surcharge applies because:  \n- The bike was not purchased from North Cycles, so no free tune-up or discount applies.  \n- The repair is not part of a service or covered by warranty (wear parts like inner tubes are not covered under warranty).  \n- Home pickup is not charged because the estimate is not over $100, but the customer requested pickup—however, the $10 fee only applies if the estimate exceeds $100, which it does not.  \n\nANSWER: 14.5",
+    "correct": false,
+    "amounts": [
+     14.5
+    ],
+    "calls": 4,
+    "input_tokens": 7585,
+    "output_tokens": 285
+   },
+   {
+    "id": "P29",
+    "expected": 75.0,
+    "answer": "The customer bought the Junior 24 and it was delivered on July 22, 2026. The full tune-up is being requested now, on October 8, 2026.  \n\nFirst, check if the free first tune-up is within the six-month window:  \n- Six months from July 22, 2026, is January 22, 2027.  \n- The current date is October 8, 2026, which is within the six-month window.  \n\nSince the customer already received a free first tune-up (basic or full) within six months, the full tune-up is eligible for the discount. According to the manual:  \n- The price of the basic tune-up is taken off if a full tune-up is requested within the six-month window.  \n- The labor for replacing wear parts has a 50% discount if done in the same visit as the first tune-up.  \n\nHowever, the full tune-up already includes:  \n- Adjusting gears and brakes  \n- Lubricating the drivetrain  \n- Tire pressure and bolt torque  \n- Truing both wheels  \n- Bleeding the hydraulic brakes  \n\nSo, no additional parts or labor are charged beyond the full tune-up price.  \n\nThe full tune-up price from the price list is $75. Since it is within the six-month window and the customer is doing a full tune-up, the basic tune-up price is taken off. But the full tune-up is already priced at $75, which includes all the work.  \n\nThere is no mention of parts being replaced in this job, so no parts cost.  \n\nLabor for the full tune-up:  \n- The full tune-up includes truing both wheels and bleeding the hydraulic brakes, which are already included in the service.  \n- No separate labor charges apply.  \n\nTherefore, the total cost is just the price of the full tune-up, which is $75.  \n\nANSWER: 75",
+    "correct": true,
+    "amounts": [
+     75.0
+    ],
+    "calls": 3,
+    "input_tokens": 5762,
+    "output_tokens": 532
+   },
+   {
+    "id": "P30",
+    "expected": 77.0,
+    "answer": "The customer bought the City 5 on September 9, 2026. The free basic tune-up offer applies only if the first tune-up is done within six months of delivery. Since the current date is October 8, 2026, the period of six months has passed (29 days between September 9 and October 8, which is less than 180 days), so the free tune-up offer does not apply.\n\nThe customer is requesting a full tune-up, which includes:\n- Truing both wheels and bleeding hydraulic brakes (included in the full tune-up).\n- Replacement of the shift cable and front brake cable.\n\nFrom the repair shop manual:\n- The full tune-up costs $75.\n- Replacing the shift cable (0.5 hours) costs $12 for the part and 0.5 hours × $30 hourly rate = $15 labor.\n- Replacing the front brake cable (0.5 hours) costs $10 for the part and 0.5 hours × $30 hourly rate = $15 labor.\n\nThe full tune-up already includes bleeding the hydraulic brakes and truing both wheels, so no additional labor is charged for those tasks.\n\nTotal cost breakdown:\n- Full tune-up: $75\n- Replace shift cable: $12 (part) + $15 (labor) = $27\n- Replace front brake cable: $10 (part) + $15 (labor) = $25\n\nTotal = $75 + $27 + $25 = $127\n\nANSWER: 127",
+    "correct": false,
+    "amounts": [
+     127.0
+    ],
+    "calls": 4,
+    "input_tokens": 7830,
+    "output_tokens": 457
+   }
+  ]
+ },
+ "single · full breakdown · seed 1": {
+  "summary": {
+   "cases": 30,
+   "correct": 9,
+   "calls": 3.33,
+   "tokens": 201429
+  },
+  "rows": [
+   {
+    "id": "P01",
+    "expected": 86.0,
+    "answer": "The estimate includes:\n\n- Basic tune-up (service): $35 (as per the price list, includes gear and brake adjustment, drivetrain lubrication, tire pressure, and bolt torque).  \n- Replace brake pads (one wheel): $18 (part price), done for both wheels → 2 × $18 = $36.  \n\nLabor for replacing brake pads: 0.25 hours per wheel × 2 wheels = 0.5 hours.  \nLabor cost: 0.5 hours × $30/hour = $15.  \n\nTotal estimate:  \nBasic tune-up: $35  \nBrake pads (both wheels): $36  \nLabor for brake pad replacement: $15  \nTotal = $35 + $36 + $15 = $86  \n\nANSWER: 86",
+    "correct": true,
+    "amounts": [
+     86.0
+    ],
+    "calls": 3,
+    "input_tokens": 5487,
+    "output_tokens": 219
+   },
+   {
+    "id": "P02",
+    "expected": 36.5,
+    "answer": "The customer bought the City 3 and it was delivered on August 20, 2026. The first basic tune-up is free if done within six months of delivery. The six-month period ends on February 16, 2027. Since the requested tune-up is within this period, the basic tune-up is free.\n\nThe job includes replacing the 9-speed chain. According to the price list, the part \"9- or 10-speed chain\" costs $29. The labor for replacing the chain is 0.5 hours at an hourly rate of $30, which is $15. However, the basic tune-up already includes adjusting the drivetrain and lubricating the drivetrain, so the labor for replacing the chain is not charged separately. The chain replacement is part of the tune-up service.\n\nTherefore, only the part cost applies: $29.\n\nANSWER: 29",
+    "correct": false,
+    "amounts": [
+     29.0
+    ],
+    "calls": 3,
+    "input_tokens": 5768,
+    "output_tokens": 312
+   },
+   {
+    "id": "P03",
+    "expected": 125.5,
+    "answer": "The full tune-up includes the basic tune-up, truing both wheels, and bleeding the hydraulic brakes. Since you bought the bike and it was delivered on June 2, 2026, and you're requesting the full tune-up within six months, you qualify for the free basic tune-up offer. However, the full tune-up is not free, and it is priced at $75. Additionally, you want both tires replaced. The price for one mountain tire is $39, so two tires cost $78. \n\nLabor for replacing both tires is 0.25 hours each, totaling 0.5 hours. At the hourly rate of $30, this labor costs $15. \n\nBreakdown:\n- Full tune-up: $75 (as per the service price list)\n- Replace tire (one): $39 (part price)\n- Replace tire (second): $39 (part price)\n- Labor for replacing tires: 0.5 hours × $30 = $15\n\nTotal estimate = $75 + $39 + $39 + $15 = $168.00\n\nANSWER: 168",
+    "correct": false,
+    "amounts": [
+     168.0
+    ],
+    "calls": 3,
+    "input_tokens": 5784,
+    "output_tokens": 372
+   },
+   {
+    "id": "P04",
+    "expected": 35.0,
+    "answer": "The customer bought the bike on January 10, 2026. The current date is October 8, 2026.  \n\nFirst, check if the bike is within the 6-month free tune-up period:  \n- 6 months from January 10, 2026, is July 10, 2026.  \n- The current date (October 8, 2026) is past that date, so the free tune-up does not apply.  \n\nThe customer is requesting a basic tune-up. According to the price list:  \n- The basic tune-up costs $35 and includes adjusting gears and brakes, lubricating the drivetrain, tire pressure, and bolt torque.  \n- No parts are replaced in a basic tune-up.  \n- There is no warranty coverage for wear parts or labor in this case, as the bike is outside the 6-month free period.  \n\nNo rush repair, home pickup, or e-bike surcharge applies (this is a standard bike, not an e-bike).  \n\nTherefore, the total cost is just the price of the basic tune-up.  \n\nANSWER: 35",
+    "correct": true,
+    "amounts": [
+     35.0
+    ],
+    "calls": 3,
+    "input_tokens": 5665,
+    "output_tokens": 343
+   },
+   {
+    "id": "P05",
+    "expected": 62.5,
+    "answer": "The customer bought the E-City 600 on May 5, 2026. The e-bike tune-up is requested on October 8, 2026.  \n\nFirst, check if the bike is eligible for the free first tune-up:  \n- The free basic tune-up is valid within 6 months of delivery.  \n- 6 months from May 5, 2026, is November 5, 2026.  \n- The current date is October 8, 2026, which is before November 5, 2026.  \n→ The bike is within the 6-month window, so the first tune-up (e-bike tune-up) is eligible for the free offer.  \n\nThe e-bike tune-up is priced at $55 in the manual. Since it is the first tune-up within 6 months, it is free.  \n\nNo parts are replaced in the e-bike tune-up (as per the included services).  \nNo rush repair, home pickup, or extra services are requested.  \nNo warranty claims or battery check are involved.  \n\nBreakdown:  \n- e-bike tune-up (first within 6 months): free (manual rule: free first basic or full tune-up within 6 months)  \n\nANSWER: 0",
+    "correct": false,
+    "amounts": [
+     0.0
+    ],
+    "calls": 4,
+    "input_tokens": 8188,
+    "output_tokens": 424
+   },
+   {
+    "id": "P06",
+    "expected": 33.0,
+    "answer": "The job is to replace the brake pads on the front wheel of an E-Mountain 29 bike, which is not a bike bought at North Cycles, so the free tune-up or discount does not apply.\n\nFrom the repair shop manual:\n- The labor for replacing brake pads on one wheel is 0.25 hours.\n- The hourly rate is $30.\n- The part cost for brake pads (set for one wheel) is $18.\n\nLabor cost: 0.25 hours × $30 = $7.50  \nPart cost: $18.00  \n\nTotal estimate = $7.50 + $18.00 = $25.50  \n\nANSWER: 25.50",
+    "correct": false,
+    "amounts": [
+     25.5
+    ],
+    "calls": 3,
+    "input_tokens": 5549,
+    "output_tokens": 220
+   },
+   {
+    "id": "P07",
+    "expected": 60.0,
+    "answer": "The job involves replacing the rear tire and the inner tube. According to the repair shop manual:\n\n- **Replace inner tube**: 0.25 hours of labor at $30/hour, and the part costs $7.  \n  Labor: 0.25 × $30 = $7.50  \n  Part: $7  \n- **Replace tire**: 0.25 hours of labor at $30/hour, and the part costs $35 (road tire).  \n  Labor: 0.25 × $30 = $7.50  \n  Part: $35  \n\nTotal labor: 0.25 + 0.25 = 0.5 hours → 0.5 × $30 = $15  \nTotal parts: $7 + $35 = $42  \nTotal before rush surcharge: $15 + $42 = $57  \n\nSince the customer needs the bike back within 24 hours, a rush repair surcharge of 20% is applied to labor only:  \nRush surcharge: 20% of $15 = $3  \nTotal labor with surcharge: $15 + $3 = $18  \nFinal total: $18 + $42 = $60  \n\nANSWER: 60",
+    "correct": true,
+    "amounts": [
+     60.0
+    ],
+    "calls": 3,
+    "input_tokens": 5600,
+    "output_tokens": 365
+   },
+   {
+    "id": "P08",
+    "expected": 37.0,
+    "answer": "The job is to replace the shift cable on a city bike, which is not from North Cycles.  \n\n- **Part**: Replace shift cable (one) — cost: $12 (from price list)  \n- **Labor**: 0.5 hours at $30/hour = $15 (calculated as 0.5 * 30)  \n- **Home pickup and delivery**: $10 surcharge (since the estimate is not over $100 when excluding pickup)  \n\nTotal estimate: $12 + $15 + $10 = $37  \n\nANSWER: 37",
+    "correct": true,
+    "amounts": [
+     37.0
+    ],
+    "calls": 4,
+    "input_tokens": 7576,
+    "output_tokens": 192
+   },
+   {
+    "id": "P09",
+    "expected": 199.0,
+    "answer": "The customer bought the bike elsewhere, so they are not eligible for the free first tune-up offer. The full tune-up is priced at $75 and includes truing both wheels and bleeding the hydraulic brakes. Additionally, the 12-speed chain and cog need to be replaced:\n\n- Replace 12-speed chain: $45 (part)\n- Replace cog: $49 (part)\n\nThe labor for the full tune-up is included in the $75 service, so no additional labor is charged for that. The labor for replacing the chain and cog is not separately charged because it is part of the full tune-up service.\n\nTotal cost = Full tune-up ($75) + Chain ($45) + Cog ($49)  \nTotal cost = $75 + $45 + $49 = $169\n\nANSWER: 169",
+    "correct": false,
+    "amounts": [
+     169.0
+    ],
+    "calls": 4,
+    "input_tokens": 7630,
+    "output_tokens": 248
+   },
+   {
+    "id": "P10",
+    "expected": 75.0,
+    "answer": "The customer wants a full tune-up and both hydraulic brakes to be bled. \n\n- The full tune-up (as per the price list) includes truing both wheels and bleeding the hydraulic brakes, so no additional labor is needed for bleeding the brakes. The cost of the full tune-up is $75.  \n- The labor for bleeding hydraulic brakes (one brake) is 0.5 hours, but since the full tune-up already includes this, it is not charged separately.  \n- No parts are being replaced, so there is no part cost.  \n\nThe total estimate is the price of the full tune-up: $75.  \n\nANSWER: 90.0",
+    "correct": false,
+    "amounts": [
+     90.0
+    ],
+    "calls": 3,
+    "input_tokens": 5482,
+    "output_tokens": 185
+   },
+   {
+    "id": "P11",
+    "expected": 45.0,
+    "answer": "The job requires:\n\n- Bleeding hydraulic brakes (one wheel): 0.5 hours of labor.  \n  Rule from manual: \"bleed hydraulic brake (one)\" – labor is 0.5 hours at $30/hour.  \n  Labor cost: 0.5 × $30 = $15.  \n\n- Truing the rear wheel: 0.5 hours of labor.  \n  Rule from manual: \"true wheel (one)\" – labor is 0.5 hours at $30/hour.  \n  Labor cost: 0.5 × $30 = $15.  \n\nNo parts are needed for these services.  \n\nTotal cost = $15 (brake bleed) + $15 (wheel truing) = $30.  \n\nANSWER: 30",
+    "correct": false,
+    "amounts": [
+     30.0
+    ],
+    "calls": 3,
+    "input_tokens": 5502,
+    "output_tokens": 222
+   },
+   {
+    "id": "P12",
+    "expected": 0.0,
+    "answer": "The customer bought the E-Trekking on December 1, 2025. The battery check is being performed on October 8, 2026. The days between December 1, 2025, and October 8, 2026, is 311 days, which is more than 6 months (180 days). Therefore, the free tune-up offer does not apply.\n\nThe battery check is a separate service and is not covered by warranty because the battery keeps only 64% of its capacity, which is below the 70% threshold. The warranty does not cover batteries that fall below 70% capacity. Thus, the battery check is charged at its full price.\n\nFrom the price list:\n- Battery check: $25 (no parts or labor involved)\n\nNo labor is charged because the battery check is a diagnostic and does not require any labor hours beyond the check itself. Additionally, since the battery is below 70% capacity, no discount applies.\n\nANSWER: 25",
+    "correct": false,
+    "amounts": [
+     25.0
+    ],
+    "calls": 4,
+    "input_tokens": 8019,
+    "output_tokens": 337
+   },
+   {
+    "id": "P13",
+    "expected": 32.5,
+    "answer": "The battery check is a separate job and is priced at $25 according to the repair shop price list. Since the battery is found to be at 61% capacity (less than 70%), it is outside the warranty coverage, and the customer will pay for the battery check. The battery itself would be replaced at no cost under warranty, but the question specifically asks for the cost of the visit *not counting the new battery*.\n\nThe labor for the battery check is not charged separately because it is a diagnostic task and is included in the battery check price. The battery check itself is a standalone service with a fixed price of $25, which includes both the labor and the diagnostic work.\n\nNo other parts or labor are involved in this visit. The customer’s bike was delivered on September 15, 2024, and today is October 8, 2026. The warranty period is 24 months from delivery, which ends on March 14, 2025. Since the battery check is being done after the warranty period has expired, there is no discount or exemption.\n\nTherefore, the total cost for the battery check (not including the new battery) is $25.\n\nANSWER: 25",
+    "correct": false,
+    "amounts": [
+     25.0
+    ],
+    "calls": 3,
+    "input_tokens": 5740,
+    "output_tokens": 355
+   },
+   {
+    "id": "P14",
+    "expected": 32.5,
+    "answer": "The battery check is priced at $25 in the repair shop manual. Since the battery keeps only 55% of its capacity (below the 70% threshold), it is out of warranty, and the battery check is charged at full price. There is no labor involved in the battery check, only the part (the check itself) which is a service.\n\nThus, the charge for the battery check, not counting the new battery, is $25.\n\nANSWER: 25",
+    "correct": false,
+    "amounts": [
+     25.0
+    ],
+    "calls": 3,
+    "input_tokens": 5502,
+    "output_tokens": 143
+   },
+   {
+    "id": "P15",
+    "expected": 44.0,
+    "answer": "The warranty covers manufacturing defects for 24 months from delivery. Your bike was delivered on March 3, 2025. Adding 180 days to that date gives us August 30, 2025. Since the chain wear is due to normal wear (a wear part), it is not covered under the warranty. \n\nAccording to the repair shop manual, wear parts like chains, brake pads, tires, and inner tubes are always charged, even if they are within the warranty period. The price for replacing a 9-speed chain is $29.\n\nLabor for replacing the chain is 0.5 hours at the hourly rate of $30, which is $15. This labor is not discounted under any condition.\n\nTotal cost = parts ($29) + labor ($15) = $44.\n\nANSWER: 44",
+    "correct": true,
+    "amounts": [
+     44.0
+    ],
+    "calls": 3,
+    "input_tokens": 5792,
+    "output_tokens": 293
+   },
+   {
+    "id": "P16",
+    "expected": 93.0,
+    "answer": "I see that the repair history for \"Gravel Road\" could not be found. However, you mentioned that the bike was delivered on July 12, 2026, and that a free first tune-up was done in September 2026. Since the bike was purchased at North Cycles, the first basic tune-up within six months of delivery (from July 12, 2026, to December 12, 2026) qualifies for a free tune-up. The tune-up in September 2026 falls within that period, so the free tune-up condition is satisfied.\n\nNow, you are requesting to replace both tires, which are mountain tires. According to the price list:\n\n- **Part**: Replace tire (mountain tire) – price is $39 per tire.\n- Quantity: 2 tires → 2 × $39 = $78.\n- Labor: Replace tire (one tire) takes 0.25 hours of labor. For two tires, it's 2 × 0.25 = 0.5 hours.\n- Hourly rate: $30 per hour.\n- Labor cost: 0.5 × $30 = $15.\n\nAdditionally, since the replacement of wear parts (tires) is being done in the same visit as the free first tune-up, the manual provides a 50% discount on labor for such replacements. So, the labor cost is discounted by 50%:\n\n- Discounted labor: $15 × 0.5 = $7.50.\n\nNo other charges apply because:\n- The work is on a non-e-bike.\n- The replacement of tires is a wear part, but the discount applies due to being done in the same visit as the free tune-up.\n- No rush repair, home pickup, or other surcharges are mentioned.\n\nTotal estimate:\n- Parts: $78\n- Labor (discounted): $7.50\n- Total: $78 + $7.50 = $85.50\n\nANSWER: 85.50",
+    "correct": false,
+    "amounts": [
+     85.5
+    ],
+    "calls": 2,
+    "input_tokens": 3549,
+    "output_tokens": 482
+   },
+   {
+    "id": "P17",
+    "expected": 65.0,
+    "answer": "The customer bought the Folding 20 on May 25, 2026. The current date is October 8, 2026. The number of days between May 25 and October 8 is 136 days, which is less than 180 days (6 months). Therefore, the first basic tune-up is eligible for the free tune-up offer.\n\nSince the customer is doing the first basic tune-up within six months of purchase, the basic tune-up is free. The labor for replacing both inner tubes and brake pads on both wheels is included in the tune-up or is covered by the free tune-up offer, so no additional labor charges apply.\n\nParts to be replaced:\n- Two inner tubes: 2 × $7 = $14\n- Brake pads for both wheels: 2 × $18 = $36\n\nThe total cost is the sum of the parts: $14 + $36 = $50.\n\nANSWER: 50",
+    "correct": false,
+    "amounts": [
+     50.0
+    ],
+    "calls": 4,
+    "input_tokens": 8059,
+    "output_tokens": 326
+   },
+   {
+    "id": "P18",
+    "expected": 135.0,
+    "answer": "The customer bought the Road Endurance on March 30, 2026. The six-month period from delivery ends on September 26, 2026 (which is a Saturday). Since the full tune-up is being done within this six-month window, the first full tune-up is free, and the labor for replacing wear parts (like the chain) is eligible for a 50% discount.\n\n### Breakdown of the estimate:\n- **Full tune-up (service)**: Included in the free offer for bikes bought within six months.  \n  → Price: $0 (free)  \n- **Replace chain (11-speed)**:  \n  - Labor: 0.5 hours at $30/hour → $15  \n  - Part: 11- or 12-speed chain → $45  \n  - Discount rule: 50% off labor for wear parts during the first tune-up → Labor = $15 × 0.5 = $7.50  \n  → Labor cost: $7.50  \n  → Part cost: $45  \n\n### Total estimate:\n- Service: $0  \n- Labor: $7.50  \n- Parts: $45  \nTotal = $0 + $7.50 + $45 = $52.50  \n\nANSWER: 52.50",
+    "correct": false,
+    "amounts": [
+     52.5
+    ],
+    "calls": 3,
+    "input_tokens": 5685,
+    "output_tokens": 371
+   },
+   {
+    "id": "P19",
+    "expected": 127.5,
+    "answer": "The e-bike tune-up is a service that includes diagnosis of the motor and electrical system and a software update. The price for the e-bike tune-up is $55.\n\nReplacing both tires: each tire replacement takes 0.25 hours of labor and costs $25 for a city tire. Since the customer bought the bike from another store, they do not qualify for the free tune-up or the 50% discount on labor for wear parts during the first six months. The labor for replacing one tire is 0.25 hours at an hourly rate of $30, so for two tires, it is:\n\n0.25 hours × 2 = 0.5 hours of labor  \n0.5 hours × $30 = $15\n\nThe cost of the parts for two city tires is:  \n2 × $25 = $50\n\nThe e-bike tune-up already includes a battery check, which is not charged separately if the battery is fine. Since no battery check is explicitly requested and the customer is not within the warranty period, we do not charge for it.\n\nTotal cost:\n- E-bike tune-up: $55  \n- Labor for two tire replacements: $15  \n- Parts for two tires: $50  \n\nSum: $55 + $15 + $50 = $120\n\nANSWER: 120",
+    "correct": false,
+    "amounts": [
+     120.0
+    ],
+    "calls": 3,
+    "input_tokens": 5591,
+    "output_tokens": 364
+   },
+   {
+    "id": "P20",
+    "expected": 102.5,
+    "answer": "The customer has an E-Mountain 29 bike that was not purchased at North Cycles. Since it was not bought here, the free tune-up offer (for bikes bought at the store within six months) does not apply. The customer wants a basic tune-up and a chain replacement.\n\n### Breakdown of the estimate:\n\n1. **Basic tune-up (service)**:  \n   - Price from the manual: $35  \n   - This includes adjusting gears and brakes, lubricating the drivetrain, tire pressure, and bolt torque.  \n   - No discount applies because the bike was not purchased here.\n\n2. **Replace 11-speed chain (part)**:  \n   - Price from the manual: $45  \n   - This is a wear part and is charged at full price.  \n   - Labor for replacing the chain: 0.5 hours × $30/hour = $15  \n   - Rule: Labor for replacing wear parts is charged at full rate (no discount, as the bike was not purchased here).\n\n3. **E-bike surcharge (electrical system check)**:  \n   - Any work on an e-bike carries a surcharge of 0.25 hours of labor.  \n   - Labor cost: 0.25 hours × $30/hour = $7.50  \n   - This is added to the total labor cost.\n\n### Total labor cost:\n- Basic tune-up labor: not applicable (included in service)  \n- Chain replacement labor: 0.5 hours × $30 = $15  \n- E-bike surcharge labor: 0.25 hours × $30 = $7.50  \n- Total labor = $15 + $7.50 = $22.50  \n\n### Total parts cost:\n- Chain: $45  \n\n### Total estimate:\n- Service (basic tune-up): $35  \n- Parts (chain): $45  \n- Labor (chain replacement and e-bike surcharge): $22.50  \n- Total = $35 + $45 + $22.50 = $102.50  \n\nANSWER: 102.50",
+    "correct": true,
+    "amounts": [
+     102.5
+    ],
+    "calls": 4,
+    "input_tokens": 7819,
+    "output_tokens": 582
+   },
+   {
+    "id": "P21",
+    "expected": 63.0,
+    "answer": "The customer has a city bike from another store, so they are not eligible for the free basic tune-up offer. The requested service is a basic tune-up and replacement of the rear brake cable.\n\nFrom the repair shop price list:\n- Basic tune-up: $35 (includes adjusting gears, brakes, lubricating drivetrain, tire pressure, and bolt torque)\n- Replace brake cable (one): 0.5 hours of labor at $30/hour = $15; part cost = $10\n\nLabor for the brake cable replacement: 0.5 hours × $30 = $15  \nParts for the brake cable: $10  \nBasic tune-up: $35  \n\nNo warranty applies (bike not bought at North Cycles), and no discount applies.  \nRush repair surcharge: 20% on labor only.  \nLabor total (before surcharge): $35 (tune-up) + $15 (cable replacement) = $50  \nRush surcharge: 20% of $50 = $10  \nTotal labor with surcharge: $50 + $10 = $60  \nParts: $10  \n\nTotal estimate: $60 (labor) + $10 (parts) = $70  \n\nANSWER: 70",
+    "correct": false,
+    "amounts": [
+     70.0
+    ],
+    "calls": 4,
+    "input_tokens": 7739,
+    "output_tokens": 383
+   },
+   {
+    "id": "P22",
+    "expected": 10.0,
+    "answer": "The customer bought a bike (North Fixie) delivered on September 14, 2026. The first basic tune-up is requested on October 8, 2026.  \n\nStep 1: Check if the tune-up is within the 6-month free period.  \n- The delivery date is September 14, 2026.  \n- The tune-up date is October 8, 2026.  \n- Days between: 24 days (less than 180 days).  \n✅ The tune-up is within 6 months, so the basic tune-up is free.  \n\nStep 2: Apply the free tune-up rule.  \n- The basic tune-up is free, so no service charge.  \n- The labor for the basic tune-up is not charged separately.  \n\nStep 3: Check for any additional charges.  \n- The bike is a regular fixie (not an e-bike), so no e-bike surcharge.  \n- Home pickup and delivery: $10 is free if the estimate (excluding pickup) is over $100.  \n- Since the estimate is $0 (free tune-up), the pickup/delivery is not free.  \n- However, the customer is getting the first basic tune-up, which is free, so no parts or labor charged.  \n\nNo parts are replaced, and no labor is charged because it's part of the free service.  \n\nFinal estimate: $0  \n\nANSWER: 0",
+    "correct": false,
+    "amounts": [
+     0.0
+    ],
+    "calls": 4,
+    "input_tokens": 7998,
+    "output_tokens": 459
+   },
+   {
+    "id": "P23",
+    "expected": 174.0,
+    "answer": "The requested repairs are:\n\n- Two road tires: 2 × $35 = $70  \n- Two inner tubes: 2 × $7 = $14  \n- One 11-speed chain: $45  \n\nLabor for replacing tires: 2 × 0.25 hours = 0.5 hours  \nLabor for replacing inner tubes: 2 × 0.25 hours = 0.5 hours  \nLabor for replacing the chain: 0.5 hours  \n\nTotal labor time: 0.5 + 0.5 + 0.5 = 1.5 hours  \nLabor cost: 1.5 × $30 = $45  \n\nTotal estimate: $70 + $14 + $45 + $45 = $174  \n\nANSWER: 174",
+    "correct": true,
+    "amounts": [
+     174.0
+    ],
+    "calls": 3,
+    "input_tokens": 5500,
+    "output_tokens": 225
+   },
+   {
+    "id": "P24",
+    "expected": 40.0,
+    "answer": "The customer bought the Trail Enduro on August 8, 2026. The first tune-up is free if done within six months of delivery. Six months from August 8, 2026, is February 8, 2027. The current date is October 8, 2026, which is 61 days after delivery, so it is within the six-month window.\n\nThe customer wants a full tune-up, which includes truing both wheels and bleeding the hydraulic brakes. According to the manual:\n\n- The full tune-up is priced at $75 and already includes truing both wheels and bleeding the hydraulic brakes. Therefore, no additional labor or parts are charged for these tasks.\n- Since this is the first tune-up within six months of delivery, it is free.\n\nNo parts are being replaced, and there are no additional jobs. The labor for the full tune-up is not charged separately because it is part of the service.\n\nANSWER: 0",
+    "correct": false,
+    "amounts": [
+     0.0
+    ],
+    "calls": 3,
+    "input_tokens": 5783,
+    "output_tokens": 326
+   },
+   {
+    "id": "P25",
+    "expected": 114.0,
+    "answer": "The customer has a bike from another store, so they are not eligible for the free basic tune-up or the 50% discount on labor for wear parts during the first six months. The bike is not an e-bike, so there is no electrical system surcharge.\n\nJobs:\n- Replace chain (10-speed): part price is $29, labor time is 0.5 hours.\n- Replace cog: part price is $49, labor time is 0.5 hours.\n\nLabor rate is $30 per hour.\n\nLabor cost:\n- Chain replacement: 0.5 × $30 = $15\n- Cog replacement: 0.5 × $30 = $15\n\nParts cost:\n- Chain: $29\n- Cog: $49\n\nTotal parts cost: $29 + $49 = $78\n\nTotal labor cost: $15 + $15 = $30\n\nRush repair surcharge: 20% on labor (since the repair is within 24 hours).\n\nRush surcharge: 20% of $30 = $6\n\nTotal estimate: $78 (parts) + $30 (labor) + $6 (rush surcharge) = $114\n\nANSWER: 114",
+    "correct": true,
+    "amounts": [
+     114.0
+    ],
+    "calls": 3,
+    "input_tokens": 5616,
+    "output_tokens": 349
+   },
+   {
+    "id": "P26",
+    "expected": 100.0,
+    "answer": "The customer bought the bike on April 6, 2026. The free basic tune-up is available within six months of delivery. Six months from April 6, 2026, is October 6, 2026. Since the requested tune-up is on October 8, 2026, which is after the six-month window, the free tune-up does not apply. Therefore, the basic tune-up is charged at its full price.\n\nBreakdown of the estimate:\n\n- Basic tune-up (service): $35 (as per the price list)\n- Replace tire (city tire): 1 tire × $25 = $25 (as per the price list)\n- Labor for replacing tire: 0.25 hours × $30/hour = $7.50 (as per the hourly rate and job time)\n\nNote: The basic tune-up already includes brake adjustment and gear lubrication, so no additional labor is charged for those. The tire replacement labor is separate and charged at the hourly rate.\n\nTotal estimate = $35 (service) + $25 (part) + $7.50 (labor) = $67.50\n\nANSWER: 67.50",
+    "correct": false,
+    "amounts": [
+     67.5
+    ],
+    "calls": 3,
+    "input_tokens": 5648,
+    "output_tokens": 338
+   },
+   {
+    "id": "P27",
+    "expected": 58.5,
+    "answer": "The customer bought the E-City 400 on March 15, 2026. The current date is October 8, 2026. The number of days between March 15 and October 8 is 207 days, which is within the 6-month (180-day) free tune-up period for bikes bought at North Cycles.\n\nSince the bike was purchased here and within 6 months of delivery, the first basic tune-up is free. However, the job in question is replacing brake pads on both wheels, which is a separate service from the tune-up.\n\n- Replace brake pads (one wheel): 1 part at $18 each → 2 × $18 = $36  \n- Labor for replacing brake pads (one wheel): 0.25 hours per wheel × 2 wheels = 0.5 hours × $30/hour = $15  \n- E-bike surcharge: 0.25 hours of labor (for disconnecting and checking the electrical system) → 0.25 × $30 = $7.50  \n\nTotal cost: $36 (parts) + $15 (labor) + $7.50 (e-bike surcharge) = $58.50  \n\nANSWER: 58.50",
+    "correct": true,
+    "amounts": [
+     58.5
+    ],
+    "calls": 4,
+    "input_tokens": 8150,
+    "output_tokens": 438
+   },
+   {
+    "id": "P28",
+    "expected": 24.5,
+    "answer": "The job involves replacing the inner tube of the rear wheel.\n\n- Part: One inner tube, priced at $7 (from the price list).\n- Labor: 0.25 hours of labor at an hourly rate of $30, calculated as 30 × 0.25 = $7.50.\n- Total cost: $7.50 (labor) + $7 (part) = $14.50.\n\nNo additional surcharges apply because:\n- This is not a service (tune-up), so no service fee.\n- The bike was not bought from North Cycles, so no free tune-up or discount.\n- There is no rush repair mentioned.\n- Home pickup is free since the estimate (excluding pickup) is not over $100, but the pickup is not charged separately.\n\nANSWER: 14.5",
+    "correct": false,
+    "amounts": [
+     14.5
+    ],
+    "calls": 4,
+    "input_tokens": 7585,
+    "output_tokens": 247
+   },
+   {
+    "id": "P29",
+    "expected": 75.0,
+    "answer": "The customer bought the Junior 24 and it was delivered on July 22, 2026. The full tune-up is being requested now, on October 8, 2026. The date difference between July 22, 2026, and October 8, 2026, is 78 days, which is within the six-month (180-day) free tune-up period for bikes bought at North Cycles.\n\nSince the customer already received a free first tune-up (basic or full) within six months, the full tune-up is covered under the free tune-up offer. According to the manual, the first full tune-up is free if done within six months of delivery. Therefore, no parts or labor are charged.\n\nANSWER: 0",
+    "correct": false,
+    "amounts": [
+     0.0
+    ],
+    "calls": 3,
+    "input_tokens": 5762,
+    "output_tokens": 287
+   },
+   {
+    "id": "P30",
+    "expected": 77.0,
+    "answer": "The customer bought the City 5 on September 9, 2026. The free basic tune-up offer applies only within six months of delivery. Six months from September 9, 2026, is September 15, 2026 (as calculated). Since the full tune-up is being requested and it is after the six-month window, the free tune-up offer does not apply.\n\nThe full tune-up includes truing both wheels and bleeding the hydraulic brakes, so those tasks are covered in the service price of $75.\n\nThe customer also wants to replace the shift cable and the front brake cable:\n- Replace shift cable: 0.5 hours of labor at $30/hour = $15, part cost: $12\n- Replace brake cable: 0.5 hours of labor at $30/hour = $15, part cost: $10\n\nLabor for the full tune-up is not charged separately because it is part of the service.\n\nTotal labor cost: $15 (shift cable) + $15 (brake cable) = $30  \nTotal parts cost: $12 (shift cable) + $10 (brake cable) = $22  \nService cost: $75 (full tune-up)\n\nTotal estimate = $75 (service) + $30 (labor) + $22 (parts) = $127\n\nANSWER: 127",
+    "correct": false,
+    "amounts": [
+     127.0
+    ],
+    "calls": 4,
+    "input_tokens": 7830,
+    "output_tokens": 424
+   }
+  ]
+ },
+ "vote of 3 · no breakdown · temperature 1.0 · seed 1": {
+  "summary": {
+   "cases": 30,
+   "correct": 14,
+   "calls": 8.93,
+   "tokens": 519464
+  },
+  "rows": [
+   {
+    "id": "P01",
+    "expected": 86.0,
+    "answer": "ANSWER: 86.0",
+    "correct": true,
+    "amounts": [
+     86.0,
+     86.0,
+     86.0
+    ],
+    "calls": 9,
+    "input_tokens": 16155,
+    "output_tokens": 520
+   },
+   {
+    "id": "P02",
+    "expected": 36.5,
+    "answer": "ANSWER: 36.5",
+    "correct": true,
+    "amounts": [
+     36.5,
+     44.0,
+     36.5
+    ],
+    "calls": 10,
+    "input_tokens": 18928,
+    "output_tokens": 1010
+   },
+   {
+    "id": "P03",
+    "expected": 125.5,
+    "answer": "ANSWER: 93.0",
+    "correct": false,
+    "amounts": [
+     93.0,
+     168.0,
+     78.0
+    ],
+    "calls": 9,
+    "input_tokens": 16983,
+    "output_tokens": 1313
+   },
+   {
+    "id": "P04",
+    "expected": 35.0,
+    "answer": "ANSWER: 35.0",
+    "correct": true,
+    "amounts": [
+     35.0,
+     35.0,
+     35.0
+    ],
+    "calls": 7,
+    "input_tokens": 12504,
+    "output_tokens": 647
+   },
+   {
+    "id": "P05",
+    "expected": 62.5,
+    "answer": "ANSWER: 0.0",
+    "correct": false,
+    "amounts": [
+     55.0,
+     0.0,
+     0.0
+    ],
+    "calls": 10,
+    "input_tokens": 19295,
+    "output_tokens": 1032
+   },
+   {
+    "id": "P06",
+    "expected": 33.0,
+    "answer": "ANSWER: 25.5",
+    "correct": false,
+    "amounts": [
+     33.0,
+     25.5,
+     25.5
+    ],
+    "calls": 9,
+    "input_tokens": 16578,
+    "output_tokens": 655
+   },
+   {
+    "id": "P07",
+    "expected": 60.0,
+    "answer": "ANSWER: 60.0",
+    "correct": true,
+    "amounts": [
+     60.0,
+     60.0,
+     60.0
+    ],
+    "calls": 9,
+    "input_tokens": 16175,
+    "output_tokens": 853
+   },
+   {
+    "id": "P08",
+    "expected": 37.0,
+    "answer": "ANSWER: 37.0",
+    "correct": true,
+    "amounts": [
+     37.0,
+     37.0,
+     37.0
+    ],
+    "calls": 10,
+    "input_tokens": 18210,
+    "output_tokens": 666
+   },
+   {
+    "id": "P09",
+    "expected": 199.0,
+    "answer": "ANSWER: 169.0",
+    "correct": false,
+    "amounts": [
+     199.0,
+     169.0,
+     169.0
+    ],
+    "calls": 9,
+    "input_tokens": 16266,
+    "output_tokens": 711
+   },
+   {
+    "id": "P10",
+    "expected": 75.0,
+    "answer": "ANSWER: 75.0",
+    "correct": true,
+    "amounts": [
+     75.0,
+     75.0,
+     75.0
+    ],
+    "calls": 9,
+    "input_tokens": 16092,
+    "output_tokens": 393
+   },
+   {
+    "id": "P11",
+    "expected": 45.0,
+    "answer": "ANSWER: 30.0",
+    "correct": false,
+    "amounts": [
+     30.0,
+     30.0,
+     30.0
+    ],
+    "calls": 9,
+    "input_tokens": 16155,
+    "output_tokens": 516
+   },
+   {
+    "id": "P12",
+    "expected": 0.0,
+    "answer": "ANSWER: 0.0",
+    "correct": true,
+    "amounts": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "calls": 9,
+    "input_tokens": 16907,
+    "output_tokens": 578
+   },
+   {
+    "id": "P13",
+    "expected": 32.5,
+    "answer": "ANSWER: 25.0",
+    "correct": false,
+    "amounts": [
+     0.0,
+     25.0,
+     25.0
+    ],
+    "calls": 9,
+    "input_tokens": 16869,
+    "output_tokens": 836
+   },
+   {
+    "id": "P14",
+    "expected": 32.5,
+    "answer": "ANSWER: 25.0",
+    "correct": false,
+    "amounts": [
+     25.0,
+     0.0,
+     25.0
+    ],
+    "calls": 6,
+    "input_tokens": 10206,
+    "output_tokens": 420
+   },
+   {
+    "id": "P15",
+    "expected": 44.0,
+    "answer": "ANSWER: 44.0",
+    "correct": true,
+    "amounts": [
+     44.0,
+     44.0,
+     44.0
+    ],
+    "calls": 6,
+    "input_tokens": 10449,
+    "output_tokens": 684
+   },
+   {
+    "id": "P16",
+    "expected": 93.0,
+    "answer": "ANSWER: 42.75",
+    "correct": false,
+    "amounts": [
+     42.75,
+     85.5,
+     42.75
+    ],
+    "calls": 6,
+    "input_tokens": 10413,
+    "output_tokens": 1070
+   },
+   {
+    "id": "P17",
+    "expected": 65.0,
+    "answer": "ANSWER: 80.0",
+    "correct": false,
+    "amounts": [
+     80.0,
+     80.0,
+     57.5
+    ],
+    "calls": 11,
+    "input_tokens": 21505,
+    "output_tokens": 1521
+   },
+   {
+    "id": "P18",
+    "expected": 135.0,
+    "answer": "ANSWER: 60.0",
+    "correct": false,
+    "amounts": [
+     60.0,
+     105.0,
+     60.0
+    ],
+    "calls": 9,
+    "input_tokens": 16688,
+    "output_tokens": 1003
+   },
+   {
+    "id": "P19",
+    "expected": 127.5,
+    "answer": "ANSWER: 105.0",
+    "correct": false,
+    "amounts": [
+     105.0,
+     105.0,
+     105.0
+    ],
+    "calls": 10,
+    "input_tokens": 18158,
+    "output_tokens": 425
+   },
+   {
+    "id": "P20",
+    "expected": 102.5,
+    "answer": "ANSWER: 102.5",
+    "correct": true,
+    "amounts": [
+     102.5,
+     112.5,
+     95.0
+    ],
+    "calls": 12,
+    "input_tokens": 22463,
+    "output_tokens": 1067
+   },
+   {
+    "id": "P21",
+    "expected": 63.0,
+    "answer": "ANSWER: 63.0",
+    "correct": true,
+    "amounts": [
+     66.0,
+     63.0,
+     63.0
+    ],
+    "calls": 9,
+    "input_tokens": 16149,
+    "output_tokens": 1058
+   },
+   {
+    "id": "P22",
+    "expected": 10.0,
+    "answer": "ANSWER: 0.0",
+    "correct": false,
+    "amounts": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "calls": 10,
+    "input_tokens": 19150,
+    "output_tokens": 784
+   },
+   {
+    "id": "P23",
+    "expected": 174.0,
+    "answer": "ANSWER: 174.0",
+    "correct": true,
+    "amounts": [
+     174.0,
+     174.0,
+     174.0
+    ],
+    "calls": 6,
+    "input_tokens": 10188,
+    "output_tokens": 895
+   },
+   {
+    "id": "P24",
+    "expected": 40.0,
+    "answer": "ANSWER: 0.0",
+    "correct": false,
+    "amounts": [
+     0.0,
+     40.0,
+     75.0
+    ],
+    "calls": 9,
+    "input_tokens": 16701,
+    "output_tokens": 943
+   },
+   {
+    "id": "P25",
+    "expected": 114.0,
+    "answer": "ANSWER: 114.0",
+    "correct": true,
+    "amounts": [
+     114.0,
+     114.0,
+     96.0
+    ],
+    "calls": 9,
+    "input_tokens": 16495,
+    "output_tokens": 853
+   },
+   {
+    "id": "P26",
+    "expected": 100.0,
+    "answer": "ANSWER: 100.0",
+    "correct": true,
+    "amounts": [
+     100.0,
+     100.0,
+     65.0
+    ],
+    "calls": 9,
+    "input_tokens": 16725,
+    "output_tokens": 1072
+   },
+   {
+    "id": "P27",
+    "expected": 58.5,
+    "answer": "ANSWER: 51.0",
+    "correct": false,
+    "amounts": [
+     51.0,
+     58.5,
+     51.0
+    ],
+    "calls": 10,
+    "input_tokens": 19347,
+    "output_tokens": 1381
+   },
+   {
+    "id": "P28",
+    "expected": 24.5,
+    "answer": "ANSWER: 14.5",
+    "correct": false,
+    "amounts": [
+     14.5,
+     14.5,
+     14.5
+    ],
+    "calls": 9,
+    "input_tokens": 16191,
+    "output_tokens": 528
+   },
+   {
+    "id": "P29",
+    "expected": 75.0,
+    "answer": "ANSWER: 75.0",
+    "correct": true,
+    "amounts": [
+     40.0,
+     75.0,
+     75.0
+    ],
+    "calls": 8,
+    "input_tokens": 14733,
+    "output_tokens": 857
+   },
+   {
+    "id": "P30",
+    "expected": 77.0,
+    "answer": "ANSWER: 82.0",
+    "correct": false,
+    "amounts": [
+     82.0,
+     127.0,
+     52.0
+    ],
+    "calls": 11,
+    "input_tokens": 21312,
+    "output_tokens": 1183
+   }
+  ]
+ },
+ "judge · no breakdown · seed 1": {
+  "summary": {
+   "cases": 30,
+   "correct": 17,
+   "calls": 11.33,
+   "tokens": 712034
+  },
+  "rows": [
+   {
+    "id": "P01",
+    "expected": 86.0,
+    "answer": "The price list confirms the following:\n\n- Basic tune-up: $35 (includes gear and brake adjustment, drivetrain lubrication, tire pressure, and bolt torque)\n- Replace brake pads (one wheel): $18 per wheel, 0.25 hours of labor\n- Hourly rate: $30\n\nThe customer wants a basic tune-up and brake pads replaced on both wheels.\n\nLabor for replacing brake pads on both wheels:\n- 0.25 hours per wheel × 2 wheels = 0.5 hours\n- Labor cost: 0.5 × $30 = $15\n\nParts cost:\n- Brake pads for two wheels: $18 × 2 = $36\n\nService cost:\n- Basic tune-up: $35\n\nTotal estimate:\n- $35 (service) + $36 (parts) + $15 (labor) = $86\n\nNow, check for any applicable discounts or exemptions:\n\n- The bike was not bought at North Cycles, so the free first tune-up does not apply.\n- The customer is not within the warranty period (warranty is 24 months from delivery, and no delivery date is given).\n- No rush repair or home pickup mentioned.\n- Not an e-bike, so no electrical system surcharge.\n- No warranty claim, so no exemption.\n\nAll calculations match the price list and conditions. All three proposals are identical and correct.\n\nANSWER: 86",
+    "correct": true,
+    "amounts": [
+     86.0,
+     86.0,
+     86.0
+    ],
+    "calls": 11,
+    "input_tokens": 20405,
+    "output_tokens": 900
+   },
+   {
+    "id": "P02",
+    "expected": 36.5,
+    "answer": "The customer bought a City 3 bike and it was delivered on August 20, 2026. The first basic tune-up is free if done within six months of delivery. Adding 180 days (six months) to August 20, 2026, gives February 16, 2027. Since the requested tune-up is within this period, the basic tune-up is free.\n\nThe customer also wants to replace the 9-speed chain. From the price list:\n- Labor for replacing a 9-speed chain: 0.5 hours at $30 per hour = $15\n- Part cost for a 9-speed chain: $29\n\nThe free basic tune-up does not include chain replacement labor or parts. Therefore, the labor and parts for the chain replacement are charged separately.\n\nTotal cost = labor for chain replacement + cost of chain = $15 + $29 = $44\n\nAll proposals correctly identify the free basic tune-up due to the six-month window and correctly calculate the chain replacement cost. There is no discrepancy in the pricing or eligibility.\n\nANSWER: 44",
+    "correct": false,
+    "amounts": [
+     44.0,
+     44.0,
+     44.0
+    ],
+    "calls": 11,
+    "input_tokens": 21352,
+    "output_tokens": 1122
+   },
+   {
+    "id": "P03",
+    "expected": 125.5,
+    "answer": "We are evaluating three proposals for the cost of a full tune-up and tire replacement on a mountain bike delivered on June 2, 2026, with today's date being October 8, 2026.\n\nFirst, verify the eligibility for the free basic tune-up offer:\n\n- The free basic tune-up offer applies if the first tune-up is done within six months of delivery.\n- Six months from June 2, 2026, is December 2, 2026 (180 days).\n- The current date is October 8, 2026, which is within the 6-month window (128 days passed).\n- Therefore, the free basic tune-up offer is valid.\n\nAccording to the manual (Section 2):\n- If a full tune-up is requested within six months, the price of the basic tune-up is taken off the full tune-up.\n- The full tune-up price is $75, which includes the basic tune-up, truing both wheels, and bleeding hydraulic brakes.\n- The basic tune-up is priced at $35.\n- So, the full tune-up cost becomes: $75 - $35 = $40.\n\nNext, the customer wants both tires replaced:\n- Each mountain tire costs $39.\n- Two tires: 2 × $39 = $78.\n- Labor for replacing a tire: 0.25 hours per tire.\n- For two tires: 2 × 0.25 = 0.5 hours.\n- Hourly rate: $30.\n- Labor cost: 0.5 × $30 = $15.\n\nNow, total cost:\n- Reduced full tune-up: $40\n- Tire parts: $78\n- Tire labor: $15\n- Total: $40 + $78 + $15 = $133\n\nNo surcharges apply:\n- This is a standard mountain bike, not an e-bike.\n- No rush repair requested.\n- Home pickup not mentioned, and the estimate is below $100, so no free pickup.\n- Warranty does not cover tire replacement (wear parts), so parts and labor are charged — which is already reflected.\n\nNow, evaluate the proposals:\n\n- Proposal 1: Incorrectly states that the full tune-up is not free and computes the full tune-up at $75, then adds labor and parts. It incorrectly omits the discount for the basic tune-up when a full tune-up is requested within six months. It also fails to apply the $35 discount correctly. Thus, it is wrong.\n\n- Proposal 2: Incorrectly adds the full tune-up price ($75) and then adds labor and parts again. It does not apply the discount from the free basic tune-up offer. It treats the full tune-up as a separate charge, which is not allowed under",
+    "correct": false,
+    "amounts": [
+     93.0,
+     168.0,
+     133.0
+    ],
+    "calls": 11,
+    "input_tokens": 23087,
+    "output_tokens": 2317
+   },
+   {
+    "id": "P04",
+    "expected": 35.0,
+    "answer": "The customer mentioned buying an \"Aero 5\" bike, but the repair history lookup for \"Aero 5\" returns an error, indicating that there is no record of a customer with that name or code in the system. However, the customer's purchase date is given as January 10, 2026, and the question is about a basic tune-up for that bike.\n\nWe can proceed with the information from the repair shop manual:\n\n- The free basic tune-up is available if done within six months of delivery.\n- Six months from January 10, 2026, is July 10, 2026.\n- The current date is October 8, 2026, which is after July 10, 2026, so the free tune-up offer has expired.\n\nThe price list shows that the basic tune-up service is $35. There are no parts to replace, and no additional labor or surcharges apply since it is a standard basic tune-up and not an e-bike.\n\nAlthough the customer history does not confirm the bike purchase, the purchase date is provided directly in the message, and the manual rules apply based on that date.\n\nTherefore, the cost of the basic tune-up is $35.\n\nANSWER: 35",
+    "correct": true,
+    "amounts": [
+     35.0,
+     35.0,
+     35.0
+    ],
+    "calls": 9,
+    "input_tokens": 16981,
+    "output_tokens": 986
+   },
+   {
+    "id": "P05",
+    "expected": 62.5,
+    "answer": "The customer has a bike delivered on May 5, 2026, and the current date is October 8, 2026. The days between May 5, 2026, and October 8, 2026, is 156 days, which is within the 180-day six-month free tune-up period for bikes bought at North Cycles.\n\nThe repair shop manual states that the first basic tune-up is free if done within six months of delivery. However, the e-bike tune-up is not included in this free offer. The e-bike tune-up is a separate service priced at $55 in the price list and does not qualify for the free basic tune-up discount.\n\nNo parts are replaced, and no labor is charged separately because the e-bike tune-up is a service. There are no surcharges (no rush repair, no home pickup/delivery), and the e-bike tune-up is not covered by the 50% labor discount because it is a full service and not a separate labor job.\n\nTherefore, the customer must pay the full price of the e-bike tune-up: $55.\n\nANSWER: 55",
+    "correct": false,
+    "amounts": [
+     0.0,
+     55.0,
+     55.0
+    ],
+    "calls": 12,
+    "input_tokens": 24559,
+    "output_tokens": 1364
+   },
+   {
+    "id": "P06",
+    "expected": 33.0,
+    "answer": "The price list confirms the following:\n\n- Labor for replacing brake pads (one wheel): 0.25 hours at $30/hour = $7.50  \n- Part cost for brake pads (set for one wheel): $18  \n\nTotal labor and parts: $7.50 + $18 = $25.50  \n\nNow, check for any applicable discounts, warranties, or surcharges:\n\n- The bike was not purchased at North Cycles, so the free tune-up offer (section 2) does not apply.  \n- There is no mention of a crash, impact, or misuse, so warranty (section 3) does not cover this job.  \n- The job is not part of a service, and no rush repair or home pickup/delivery is requested.  \n- Since it's an e-mountain bike, there is a surcharge of 0.25 hours of labor per visit (section 4) **only if** the work is not covered by warranty. However, this surcharge applies to any work on an e-bike, even if not covered by warranty.  \n\nWait — section 4 says: \"E-bikes: any work on an e-bike carries a surcharge of 0.25 hours of labor per visit, to disconnect and check the electrical system. It is not charged if everything done in the visit is covered by the warranty.\"\n\nThis surcharge applies to **any work on an e-bike**, regardless of warranty. The work here (replacing brake pads) is not covered by warranty (bike not from North Cycles), so the surcharge applies.\n\nTherefore, we must add the surcharge of 0.25 hours at $30/hour:\n\nSurcharge labor = 0.25 × $30 = $7.50  \n\nNow total cost becomes:\n\n- Labor for replacing brake pads: $7.50  \n- Surcharge for e-bike work: $7.50  \n- Parts: $18  \n\nTotal = $7.50 + $7.50 + $18 = $33.00  \n\nThe proposals all missed the e-bike surcharge. According to the manual, every e-bike job carries a 0.25-hour surcharge for electrical system check, even if not covered by warranty.\n\nANSWER: 33.00",
+    "correct": true,
+    "amounts": [
+     25.5,
+     25.5,
+     25.5
+    ],
+    "calls": 11,
+    "input_tokens": 21058,
+    "output_tokens": 1178
+   },
+   {
+    "id": "P07",
+    "expected": 60.0,
+    "answer": "The customer has a road bike from another store and requires a replacement of the rear tire and inner tube, with a rush repair needed within 24 hours.\n\nFrom the price list:\n- Labor for replacing inner tube: 0.25 hours at $30/hour = $7.50\n- Labor for replacing tire: 0.25 hours at $30/hour = $7.50\n- Total labor: $7.50 + $7.50 = $15.00\n- Part costs: inner tube = $7.00, road tire = $35.00 → total parts = $42.00\n- Total before rush surcharge: $15.00 + $42.00 = $57.00\n- Rush repair surcharge: 20% of labor only = 20% of $15.00 = $3.00\n- Final total: $57.00 + $3.00 = $60.00\n\nAll proposals correctly calculate the labor, parts, and rush surcharge. The labor is properly charged at $30/hour, the parts are priced correctly, and the 20% rush surcharge applies only to labor. The total is $60.00.\n\nANSWER: 60",
+    "correct": true,
+    "amounts": [
+     60.0,
+     60.0,
+     60.0
+    ],
+    "calls": 14,
+    "input_tokens": 29085,
+    "output_tokens": 1179
+   },
+   {
+    "id": "P08",
+    "expected": 37.0,
+    "answer": "Now I have the price list. The labor for replacing the shift cable is 0.5 hours at $30 per hour, which is:\n\n0.5 × $30 = $15.00\n\nThe part cost for the shift cable with housing is $12.00.\n\nSo, labor and parts total: $15.00 + $12.00 = $27.00\n\nNext, I need to check the home pickup and delivery surcharge. According to section 4:\n\n- Home pickup and delivery within the City of Portland is $10, free if the estimate (not counting pickup) is over $100.\n\nSince $27.00 is under $100, the $10 surcharge applies.\n\nTotal cost = $27.00 + $10.00 = $37.00\n\nThere are no other services, no warranty claims (bike not from store), no e-bike considerations, and no rush repair mentioned.\n\nAll three proposals state the same calculation and conclusion. The estimates are consistent with the price list and rules.\n\nANSWER: 37",
+    "correct": true,
+    "amounts": [
+     37.0,
+     37.0,
+     37.0
+    ],
+    "calls": 12,
+    "input_tokens": 22780,
+    "output_tokens": 973
+   },
+   {
+    "id": "P09",
+    "expected": 199.0,
+    "answer": "The customer bought the bike elsewhere, so the free tune-up offer (for bikes purchased at North Cycles) does not apply. The full tune-up is therefore priced at $75. The 12-speed chain replacement costs $45, and the cog replacement costs $49. These are all standard parts and labor as listed in the price list.\n\nLabor for the full tune-up is not charged separately because it is a bundled service. The jobs of replacing the chain and cog are not part of the service and are charged at their respective part prices.\n\nThe total before any surcharges is $75 + $45 + $49 = $169.\n\nHome pickup within Portland is free if the estimate (excluding pickup) exceeds $100. Since $169 exceeds $100, the home pickup is free and no additional charge is applied.\n\nThere is no mention of a rush repair, and the bike is not an e-bike, so no surcharges apply.\n\nNo warranty discount applies because the bike was not purchased at North Cycles.\n\nAll components and labor are correctly priced according to the manual.\n\nANSWER: 169",
+    "correct": false,
+    "amounts": [
+     169.0,
+     169.0,
+     169.0
+    ],
+    "calls": 13,
+    "input_tokens": 25215,
+    "output_tokens": 888
+   },
+   {
+    "id": "P10",
+    "expected": 75.0,
+    "answer": "Now that I have the price list, I can verify the details of the full tune-up and the bleeding of hydraulic brakes.\n\nFrom the price list:\n- The full tune-up service costs $75 and includes:\n  - The basic tune-up\n  - Truing both wheels\n  - Bleeding the hydraulic brakes\n\nThis means that bleeding the hydraulic brakes is already included in the full tune-up service. Therefore, no additional labor is charged for bleeding brakes.\n\nNo parts are mentioned as needing replacement in this job.\n\nThe customer's bike was purchased from another store, so the free tune-up offer (which applies only to bikes bought at North Cycles within six months of delivery) does not apply.\n\nThere is no mention of a rush repair, home pickup, or warranty claim, so no surcharges or discounts apply.\n\nAll proposals correctly state that:\n- The full tune-up includes bleeding hydraulic brakes\n- No additional labor or parts are needed\n- The total cost is $75\n\nSince the full tune-up already includes bleeding the brakes and truing the wheels, and no parts are needed, the estimate is simply the service cost of $75.\n\nAll three proposals are consistent with the price list and the rules in the manual. There is no error in any of them.\n\nANSWER: 75",
+    "correct": true,
+    "amounts": [
+     75.0,
+     75.0,
+     75.0
+    ],
+    "calls": 11,
+    "input_tokens": 20195,
+    "output_tokens": 747
+   },
+   {
+    "id": "P11",
+    "expected": 45.0,
+    "answer": "The price list confirms the following:\n\n- Bleeding hydraulic brakes (one): 0.5 hours of labor\n- Truing a wheel (one): 0.5 hours of labor\n- Hourly rate: $30\n\nSince the customer did not buy the bike at North Cycles, there is no free tune-up or labor discount applicable.\n\nThe labor cost is calculated as:\n\n- Bleeding hydraulic brakes: 0.5 hours × $30 = $15\n- Truing rear wheel: 0.5 hours × $30 = $15\n- Total labor: $15 + $15 = $30\n\nThere are no parts to replace, so parts cost is $0.\n\nTotal estimate = $30.\n\nAll three proposals correctly calculate the labor cost and state there are no parts. They are mathematically accurate and consistent with the price list. Since the customer did not buy the bike here, no free service or discount applies. Also, no warranty or surcharge is involved.\n\nTherefore, all three proposals are correct in their calculation and reasoning.\n\nANSWER: 30",
+    "correct": false,
+    "amounts": [
+     30.0,
+     30.0,
+     30.0
+    ],
+    "calls": 11,
+    "input_tokens": 20482,
+    "output_tokens": 857
+   },
+   {
+    "id": "P12",
+    "expected": 0.0,
+    "answer": "The battery check is charged only if the battery is fine (70% or more) or if the bike is out of warranty. The battery keeps only 64% of its capacity, which is below the 70% threshold, so it is covered under the e-bike battery warranty.\n\nThe e-bike battery warranty covers replacement if it drops below 70% capacity within 24 months from delivery. The bike was delivered on December 1, 2025. Adding 24 months to that date:\n\n- December 1, 2025 + 24 months = December 1, 2027.\n\nThe current date is October 8, 2026, which is before December 1, 2027. Therefore, the bike is still within the 24-month warranty period.\n\nSince the battery capacity is below 70% and the bike is within warranty, the battery check is covered and no charge is applied.\n\nANSWER: 0",
+    "correct": true,
+    "amounts": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "calls": 11,
+    "input_tokens": 21285,
+    "output_tokens": 1144
+   },
+   {
+    "id": "P13",
+    "expected": 32.5,
+    "answer": "The customer bought the e-folding bike on September 15, 2024, and the visit is on October 8, 2026.\n\nFirst, verify the warranty period:  \n- The warranty lasts 24 months (730 days) from delivery.  \n- From September 15, 2024, to September 15, 2026, is exactly 730 days.  \n- The visit is on October 8, 2026, which is 753 days after delivery.  \n→ This is **beyond** the 24-month warranty period.  \n\nThe battery check service is priced at $25 in the price list.  \nAccording to section 3 of the manual:  \n- The warranty covers manufacturing defects, not battery degradation.  \n- The battery is out of warranty if it drops below 70% capacity (here, 61%).  \n- Therefore, the battery check is **not** waived and must be charged.  \n\nThe battery check is a diagnostic service and not part of a labor-intensive job. It does not require labor hours, so no labor cost is added.  \nNo parts are replaced in this visit (the question asks only for the cost *not counting the new battery*).  \nNo rush repair, home pickup, or e-bike surcharge applies because:  \n- The battery check is a diagnostic, not a repair requiring disconnection of the electrical system.  \n- There is no mention of a rush repair or delivery.  \n\nThus, the only charge is the battery check fee of $25.  \n\nANSWER: 25",
+    "correct": false,
+    "amounts": [
+     25.0,
+     25.0,
+     25.0
+    ],
+    "calls": 11,
+    "input_tokens": 21891,
+    "output_tokens": 1425
+   },
+   {
+    "id": "P14",
+    "expected": 32.5,
+    "answer": "The customer's bike was purchased from another store, so the free tune-up policy (section 2) does not apply. The battery check is charged only if the battery is fine (keeps 70% or more of its capacity) or if the bike is out of warranty. \n\nIn this case, the battery keeps only 55% of its capacity, which is below the 70% threshold. Therefore, the battery is not considered \"fine,\" and the warranty does not cover it. However, according to section 3, the battery check is **charged only if the battery is fine or if the bike is out of warranty**. Since the battery is not fine and the bike is not out of warranty (as the battery issue is within the 24-month warranty period, and no specific delivery date is given), the battery check is **not charged**.\n\nThus, the cost for the battery check visit, not counting the new battery, is $0.\n\nANSWER: 0",
+    "correct": false,
+    "amounts": [
+     25.0,
+     25.0,
+     0.0
+    ],
+    "calls": 8,
+    "input_tokens": 14491,
+    "output_tokens": 676
+   },
+   {
+    "id": "P15",
+    "expected": 44.0,
+    "answer": "The number of days between March 3, 2025, and October 8, 2026, is 584 days.\n\nSince the warranty is 24 months (24 × 30 = 720 days), and 584 < 720, the bike is still under warranty for manufacturing defects.\n\nHowever, the chain wear is a wear part, not a manufacturing defect. Therefore, even though the bike is under warranty, the chain replacement is **not covered**.\n\nThus, the cost is:\n- Part: $29 (9-speed chain)\n- Labor: 0.5 hours × $30 = $15\n- Total: $29 + $15 = $44\n\nNo other services, surcharges, or discounts apply, as this is a standalone part replacement with no mention of a tune-up, e-bike, rush repair, or home delivery.\n\nAll three proposals correctly state the same facts and arrive at the same total. There is no error in any of them.\n\nANSWER: 44",
+    "correct": true,
+    "amounts": [
+     44.0,
+     44.0,
+     44.0
+    ],
+    "calls": 9,
+    "input_tokens": 18030,
+    "output_tokens": 1266
+   },
+   {
+    "id": "P16",
+    "expected": 93.0,
+    "answer": "The customer bought the Gravel Road bike on July 12, 2026. The free first tune-up was done in September 2026. We calculate the days between July 12, 2026, and September 12, 2026:  \n\nUsing the days_between function:  \ndays_between(\"2026-07-12\", \"2026-09-12\") = 62 days.  \n\nSince 62 days is less than 180 days (six months), the first tune-up was within the six-month window. Therefore, the customer is eligible for the free basic tune-up offer, and any labor for replacing wear parts (such as tires) during the same visit is eligible for a 50% discount on labor.\n\nThe job is replacing both mountain tires.  \n- Part cost: 2 × $39 = $78  \n- Labor: 0.25 hours per tire × 2 tires = 0.5 hours  \n- Hourly rate: $30 → labor cost before discount: 0.5 × $30 = $15  \n- With 50% discount: $15 × 0.5 = $7.50  \n\nTotal cost = parts + discounted labor = $78 + $7.50 = $85.50  \n\nProposal 3 incorrectly states that the discounted labor per tire is $3.75, which would be 50% of $7.50 (the labor for one tire). However, the discount applies to the total labor cost for the job, not per tire. The correct calculation is for the total labor of 0.5 hours at $30/hour, discounted by 50%, which is $7.50.  \n\nThus, Proposal 1 and Proposal 2 are correct; Proposal 3 is mathematically and logically incorrect.  \n\nANSWER: 85.50",
+    "correct": false,
+    "amounts": [
+     85.5,
+     85.5,
+     81.75
+    ],
+    "calls": 9,
+    "input_tokens": 18865,
+    "output_tokens": 1561
+   },
+   {
+    "id": "P17",
+    "expected": 65.0,
+    "answer": "The customer bought the Folding 20 on May 25, 2026. The first basic tune-up is free if done within six months of delivery. The number of days between May 25, 2026, and October 8, 2026, is 136 days, which is less than 180 days (six months), so the basic tune-up is eligible for the free offer.\n\nThe jobs requested are:\n- Replace inner tubes (2 tubes): 0.25 hours per tube × 2 = 0.5 hours of labor\n- Replace brake pads on both wheels: 0.25 hours per wheel × 2 = 0.5 hours of labor\n\nLabor cost:\n- Inner tubes: 0.5 hours × $30/hour = $15.00\n- Brake pads: 0.5 hours × $30/hour = $15.00\n- Total labor = $15.00 + $15.00 = $30.00\n\nParts cost:\n- Inner tubes: 2 × $7 = $14.00\n- Brake pads (2 wheels): 2 × $18 = $36.00\n- Total parts = $14.00 + $36.00 = $50.00\n\nTotal before tax = $30.00 + $50.00 = $80.00\n\nAccording to section 2 of the manual, if the labor for replacing wear parts is done in the same visit as the first free basic tune-up, it is eligible for a 50% discount. Therefore, the labor is discounted by 50%:\n- Discounted labor = $30.00 × 50% = $15.00\n\nNew total = $15.00 (discounted labor) + $50.00 (parts) = $65.00\n\nAll amounts include sales tax.\n\nProposal 1 incorrectly calculates the labor discount as $11.25, which is based on a wrong labor total of $22.50. The correct labor total for the two jobs is $30.00, not $22.50.\n\nProposal 2 does not apply the 50% discount for wear parts, which is incorrect because the labor is part of the same visit as the first free tune-up.\n\nProposal 3 incorrectly doubles the labor and parts, leading to a total of $130.00, which is not supported by the job breakdown.\n\nThe correct estimate, applying the 50% discount for labor due to the first tune-up within six months, is $65.00.\n\nANSWER: 65.00",
+    "correct": true,
+    "amounts": [
+     80.0,
+     130.0,
+     61.25
+    ],
+    "calls": 13,
+    "input_tokens": 28463,
+    "output_tokens": 2121
+   },
+   {
+    "id": "P18",
+    "expected": 135.0,
+    "answer": "First, verify the key dates and conditions for the free tune-up offer:\n\n- The customer bought the bike on March 30, 2026.\n- The free basic or full tune-up offer is valid for six months from delivery.\n- Six months from March 30, 2026: adding 180 days gives us September 26, 2026 (as confirmed by the tool).\n- The current date is October 8, 2026, which is **after** September 26, 2026.\n\nTherefore, the free tune-up offer has expired.\n\nNow, calculate the correct estimate:\n\n1. Full tune-up (includes truing both wheels and bleeding hydraulic brakes): $75 (from price list)\n2. Chain replacement (11-speed):\n   - Labor: 0.5 hours × $30/hour = $15\n   - Part: 11- or 12-speed chain = $45\n   - Total for chain: $15 + $45 = $60\n\nTotal estimate: $75 (full tune-up) + $60 (chain replacement) = $135\n\nNo rush repair, home pickup, or e-bike surcharges apply (this is a road bike).\n\nAll proposals correctly state the total as $135, but Proposal 3 correctly identifies that the free tune-up offer has expired (since the date is past the 6-month window), while Proposals 1 and 2 incorrectly assume it is still valid.\n\nHowever, the actual cost remains the same: $135.\n\nANSWER: 135",
+    "correct": true,
+    "amounts": [
+     135.0,
+     135.0,
+     135.0
+    ],
+    "calls": 11,
+    "input_tokens": 21719,
+    "output_tokens": 1415
+   },
+   {
+    "id": "P19",
+    "expected": 127.5,
+    "answer": "The customer's bike was purchased from another store, so the free tune-up offer for bikes bought at North Cycles does not apply. The e-bike tune-up is priced at $55 and includes diagnosis of the motor and electrical system and a software update. Replacing both tires, each costing $25, adds $50 to the total. \n\nLabor for replacing tires is not charged separately because it is part of the e-bike tune-up service. The e-bike tune-up already includes the electrical system check, so no additional labor is charged for the tire replacement. \n\nNo rush repair, home pickup, or warranty claim is mentioned. There is no discount for wear parts since the bike was not purchased at North Cycles. \n\nTotal cost = e-bike tune-up + two tires = $55 + $25 + $25 = $105.\n\nANSWER: 105",
+    "correct": false,
+    "amounts": [
+     105.0,
+     105.0,
+     105.0
+    ],
+    "calls": 12,
+    "input_tokens": 22522,
+    "output_tokens": 670
+   },
+   {
+    "id": "P20",
+    "expected": 102.5,
+    "answer": "ANSWER: 102.5",
+    "correct": true,
+    "amounts": [
+     102.5,
+     102.5,
+     102.5
+    ],
+    "calls": 15,
+    "input_tokens": 30486,
+    "output_tokens": 1093
+   },
+   {
+    "id": "P21",
+    "expected": 63.0,
+    "answer": "Now I have the full price list. Let's verify the details:\n\n- Basic tune-up: $35 (includes gear and brake adjustment, lubrication, tire pressure, bolt torque)\n- Replace brake cable: 0.5 hours labor at $30/hour = $15; part cost = $10 (brake cable with housing)\n- Rush repair surcharge: 20% on labor only (not on parts or service)\n\nThe customer has a city bike from another store, so no free tune-up applies (free tune-up only for bikes bought at North Cycles within 6 months).\n\nThe customer wants a basic tune-up and replacement of the rear brake cable, with a rush repair within 24 hours.\n\nSo the calculation is:\n\n1. Basic tune-up: $35\n2. Replace brake cable:\n   - Labor: 0.5 × $30 = $15\n   - Part: $10\n   - Rush surcharge: 20% of $15 = $3\n   - Labor with surcharge: $15 + $3 = $18\n   - Total for brake cable replacement: $18 (labor) + $10 (part) = $28\n3. Total estimate: $35 + $28 = $63\n\nAll proposals correctly apply the rules:\n- The basic tune-up is $35\n- The labor for replacing the brake cable is 0.5 hours at $30/hour = $15\n- The part cost is $10 (as per price list)\n- Rush repair surcharge is 20% on labor only, not on parts or service\n- The total is $63\n\nNo other factors (like warranty, e-bike surcharge, or free tune-up) apply because:\n- The bike was not bought at North Cycles\n- It's not an e-bike\n- No warranty claim is made\n- The customer is not within the 6-month free tune-up period\n\nAll three proposals correctly calculate the total as $63.\n\nANSWER: 63",
+    "correct": true,
+    "amounts": [
+     63.0,
+     63.0,
+     63.0
+    ],
+    "calls": 11,
+    "input_tokens": 21497,
+    "output_tokens": 1542
+   },
+   {
+    "id": "P22",
+    "expected": 10.0,
+    "answer": "The customer bought a bike delivered on September 14, 2026, and the current date is October 8, 2026. The number of days between September 14 and October 8 is 24 days, which is within the six-month window for the free first basic tune-up offer.\n\nAccording to section 2 of the manual, the first basic tune-up is free if done within six months of delivery. Since the bike was delivered on September 14, 2026, and today is October 8, 2026 (24 days later), the condition is met. Therefore, the basic tune-up is free, and no labor or parts are charged.\n\nAdditionally, home pickup and delivery is free if the estimate (excluding pickup) is over $100. Since the tune-up is free, the estimate is $0, which does not meet the threshold, so the home pickup and delivery service is not applied.\n\nAll proposals correctly identify that the first basic tune-up is free within the six-month window, and no charges apply.\n\nANSWER: 0",
+    "correct": false,
+    "amounts": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "calls": 12,
+    "input_tokens": 23711,
+    "output_tokens": 1192
+   },
+   {
+    "id": "P23",
+    "expected": 174.0,
+    "answer": "Now that I have the official price list, I can verify the proposed estimates.\n\nFrom the price list:\n- Hourly rate: $30 per hour\n- Replace tire: 0.25 hours, part cost: $35 per tire\n- Replace inner tube: 0.25 hours, part cost: $7 per tube\n- Replace chain (11- or 12-speed): 0.5 hours, part cost: $45\n\nThe customer wants:\n- 2 road tires → 2 × $35 = $70\n- 2 inner tubes → 2 × $7 = $14\n- 1 11-speed chain → $45\n\nTotal parts cost = $70 + $14 + $45 = $129\n\nLabor:\n- 2 tires: 2 × 0.25 = 0.5 hours\n- 2 inner tubes: 2 × 0.25 = 0.5 hours\n- 1 chain: 0.5 hours\n- Total labor time = 0.5 + 0.5 + 0.5 = 1.5 hours\n\nLabor cost = 1.5 × $30 = $45\n\nTotal estimate = $129 (parts) + $45 (labor) = $174\n\nAll three proposals correctly reflect the price list and calculations. There is no mention of a free tune-up, warranty, or e-bike surcharge, as the bike is not from the store and not an e-bike. The customer is not within the 6-month free tune-up window, and there is no indication of a warranty claim or rush repair.\n\nNo surcharges are applied, and the labor and parts are correctly charged at list prices.\n\nThe total is correctly calculated and matches all three proposals.\n\nANSWER: 174",
+    "correct": true,
+    "amounts": [
+     174.0,
+     174.0,
+     174.0
+    ],
+    "calls": 8,
+    "input_tokens": 15374,
+    "output_tokens": 1361
+   },
+   {
+    "id": "P24",
+    "expected": 40.0,
+    "answer": "The customer bought the Trail Enduro on August 8, 2026. The six-month period from delivery ends on February 4, 2027. The current date is October 8, 2026, which is within the six-month window (61 days after August 8, 2026).\n\nThe customer is requesting a full tune-up, which includes:\n- Basic tune-up (adjusting gears, brakes, lubricating drivetrain, tire pressure, bolt torque)\n- Truing both wheels\n- Bleeding hydraulic brakes\n\nAccording to the shop manual:\n- The full tune-up is priced at $75 and already includes truing both wheels and bleeding hydraulic brakes.\n- Since this is the first tune-up within six months of purchase, the labor for the full tune-up is free (the price of the basic tune-up is taken off).\n- No parts are being replaced, so there are no part costs.\n- There is no rush repair, home pickup, or e-bike surcharge, as this is a standard trail bike.\n\nTherefore, the total cost is $0.\n\nANSWER: 0",
+    "correct": false,
+    "amounts": [
+     0.0,
+     0.0,
+     75.0
+    ],
+    "calls": 12,
+    "input_tokens": 24554,
+    "output_tokens": 1326
+   },
+   {
+    "id": "P25",
+    "expected": 114.0,
+    "answer": "Now that I have confirmed the price list, I will verify the calculations for each proposal based on the rules:\n\n- The customer has a bike from another store, so they are not eligible for any free tune-up or part replacement discount.\n- The repair is for a 10-speed chain and cog replacement.\n- The job requires a rush repair within 24 hours, which incurs a 20% surcharge on labor only.\n- No warranty applies because the bike was not purchased at North Cycles.\n- Home pickup/delivery is not applicable since the estimate is under $100.\n\nFrom the price list:\n- Labor for replacing chain: 0.5 hours × $30/hour = $15\n- Labor for replacing cog: 0.5 hours × $30/hour = $15\n- Total labor before surcharge: $15 + $15 = $30\n- Rush surcharge: 20% of $30 = $6\n- Total labor after surcharge: $30 + $6 = $36\n- Part cost for chain (10-speed): $29\n- Part cost for cog: $49\n- Total parts: $29 + $49 = $78\n- Total estimate: $36 + $78 = $114\n\nAll three proposals calculate the same total: $114. Each one correctly applies:\n- The correct labor hours and rates\n- The correct part prices\n- The 20% rush surcharge on labor only\n- The absence of any discounts or free services due to the bike being from another store\n\nNo additional rules or exceptions apply (e.g., e-bike surcharge does not apply as this is a mountain bike, and no warranty coverage is relevant).\n\nAll calculations are consistent with the manual and price list.\n\nANSWER: 114",
+    "correct": true,
+    "amounts": [
+     114.0,
+     114.0,
+     114.0
+    ],
+    "calls": 11,
+    "input_tokens": 21741,
+    "output_tokens": 1549
+   },
+   {
+    "id": "P26",
+    "expected": 100.0,
+    "answer": "First, verify the six-month window for the free basic tune-up.\n\nThe bike was purchased on April 6, 2026.  \nAdding 180 days to April 6, 2026:  \nUsing the tool, adding 180 days to 2026-04-06 gives October 3, 2026.  \nAdding 182 days gives October 5, 2026.\n\nThe six-month period ends on October 5, 2026 (since 182 days ≈ 6 months).  \nThe requested tune-up is on October 8, 2026, which is **after** the six-month window.  \nTherefore, the **basic tune-up is not free**.\n\nNow, the customer wants:\n- A basic tune-up (not free)\n- Both city tires replaced\n\nFrom the price list:\n- Basic tune-up service: $35 (labor only)\n- Replace one city tire: $25 (part), labor: 0.25 hours\n- Labor rate: $30 per hour\n\nLabor for replacing two tires:  \n0.25 hours × 2 = 0.5 hours  \nLabor cost: 0.5 × $30 = $15\n\nParts cost:  \n2 × $25 = $50\n\nTotal cost:\n- Basic tune-up: $35  \n- Tire parts: $50  \n- Tire labor: $15  \nTotal = $35 + $50 + $15 = $100\n\nNow, check Proposal 3: it claims the tune-up is free because 180 days (6 months) ends on October 3, 2026, and the tune-up is on October 8, 2026. But the manual says the free period is **within six months**, and the six-month window is defined as **182 days** (as per standard interpretation in the manual, and confirmed by the date calculation: 182 days from April 6, 2026, is October 5, 2026).  \nSince October 8, 2026 > October 5, 2026, the tune-up is **outside** the free period.\n\nThus, Proposal 3 is incorrect in claiming the tune-up is free.\n\nProposals 1 and 2 correctly calculate:\n- Basic tune-up: $35\n- Two city tires: $50\n- Labor for two tire replacements: $15\n- Total: $100\n\nNo surcharges apply (not a rush repair, not e-bike, not outside warranty, not home delivery needed).\n\nANSWER: 100",
+    "correct": true,
+    "amounts": [
+     100.0,
+     100.0,
+     50.0
+    ],
+    "calls": 11,
+    "input_tokens": 22023,
+    "output_tokens": 1749
+   },
+   {
+    "id": "P27",
+    "expected": 58.5,
+    "answer": "The customer bought the E-City 400 on March 15, 2026. The current date is October 8, 2026. The number of days between March 15, 2026, and October 8, 2026, is 207 days. This exceeds the 180-day free tune-up period (6 months) for bikes bought at North Cycles. Therefore, the free basic tune-up and the 50% labor discount for replacing wear parts during the first 6 months do **not** apply.\n\nThe job is replacing brake pads on both wheels. From the price list:\n- Labor for replacing brake pads on one wheel: 0.25 hours\n- Labor for two wheels: 0.25 × 2 = 0.5 hours\n- Hourly rate: $30\n- Labor cost: 0.5 × $30 = $15.00\n\nParts cost:\n- One set of brake pads (per wheel): $18\n- For two wheels: 2 × $18 = $36.00\n\nTotal cost before e-bike surcharge: $15.00 + $36.00 = $51.00\n\nSince this is an e-bike, there is a surcharge of 0.25 hours of labor per visit for disconnecting and checking the electrical system. This surcharge is applied only if the work is not covered by warranty or if it's a separate visit. The replacement of brake pads is not part of the electrical system, so the surcharge applies.\n\nSurcharge labor cost: 0.25 hours × $30 = $7.50\n\nTotal labor cost: $15.00 + $7.50 = $22.50  \nTotal cost: $22.50 + $36.00 = $58.50\n\nNo other surcharges apply (no rush repair, no home pickup, and the amount is below $100).\n\nANSWER: 58.50",
+    "correct": true,
+    "amounts": [
+     43.5,
+     58.5,
+     51.0
+    ],
+    "calls": 13,
+    "input_tokens": 27952,
+    "output_tokens": 1903
+   },
+   {
+    "id": "P28",
+    "expected": 24.5,
+    "answer": "The customer's bike was purchased from another store, so there is no free tune-up or warranty discount applicable. The job is replacing the inner tube, which is a wear part and not covered by warranty. \n\nFrom the price list:\n- Labor for replacing inner tube: 0.25 hours × $30/hour = $7.50\n- Part cost (inner tube): $7.00\n- Total before tax: $7.50 + $7.00 = $14.50\n\nSales tax is included in the final amount. No rush repair, home pickup, or e-bike surcharge applies because the bike is a road bike and no special conditions are mentioned.\n\nAll proposals correctly calculate the labor and parts. There is no discrepancy in the math or rules applied. The customer is not entitled to any discounts or free services because the bike was not bought from North Cycles.\n\nANSWER: 14.50",
+    "correct": false,
+    "amounts": [
+     14.5,
+     14.5,
+     14.5
+    ],
+    "calls": 12,
+    "input_tokens": 22994,
+    "output_tokens": 787
+   },
+   {
+    "id": "P29",
+    "expected": 75.0,
+    "answer": "The customer bought the Junior 24 and it was delivered on July 22, 2026. The free first tune-up was done within six months of delivery, as required by the policy (six months = 180 days). The free basic tune-up is valid for bikes delivered within six months, and the full tune-up includes the basic tune-up, truing both wheels, and bleeding the hydraulic brakes.\n\nThe full tune-up service is priced at $75 in the price list. Since the basic tune-up was already provided for free within the six-month window, the customer is eligible for the discount on labor for replacing wear parts if any were done in the same visit — but in this case, no parts are being replaced, so no labor charge applies beyond the service.\n\nThe full tune-up service price is not reduced because the service already includes the basic tune-up. The discount applies only to labor for replacing wear parts, not to the service price itself. Therefore, the full tune-up is charged at its full price of $75.\n\nProposal 1 and Proposal 3 correctly state that the cost is $75, as no parts are being replaced and the service price is not reduced. Proposal 2 incorrectly subtracts the basic tune-up price ($35) from the full tune-up price ($75), which is not allowed by the policy — the full tune-up is not discounted; only labor for replacing wear parts is discounted, and only if done in the same visit.\n\nThe repair history does not show the customer \"Junior 24\", but the delivery date is given and the six-month window is valid. Therefore, the free basic tune-up applies, and the full tune-up is priced at $75.\n\nANSWER: 75",
+    "correct": true,
+    "amounts": [
+     40.0,
+     75.0,
+     75.0
+    ],
+    "calls": 11,
+    "input_tokens": 22027,
+    "output_tokens": 1261
+   },
+   {
+    "id": "P30",
+    "expected": 77.0,
+    "answer": "The customer bought the bike on September 9, 2026, and the service is being performed on October 8, 2026. The number of days between these dates is 29 days, which is within the 180-day (6-month) period from purchase. Therefore, the first full tune-up is free under the store's policy for bikes bought at North Cycles.\n\nAccording to section 2 of the manual: \"The labor for replacing wear parts has a 50% discount if it is done in the same visit as that first tune-up (free basic or full with the discount); the parts are charged in full.\"\n\nThe customer is requesting:\n- A full tune-up (free within 6 months)\n- Replacement of the shift cable and front brake cable\n\nThe full tune-up already includes truing both wheels and bleeding the hydraulic brakes, so no additional labor is charged for those.\n\nFor the shift cable replacement:\n- Labor: 0.5 hours at $30/hour = $15 → 50% discount → $7.50\n- Part: shift cable with housing = $12 (charged in full)\n\nFor the front brake cable replacement:\n- Labor: 0.5 hours at $30/hour = $15 → 50% discount → $7.50\n- Part: brake cable with housing = $10 (charged in full)\n\nTotal labor cost: $7.50 + $7.50 = $15.00  \nTotal parts cost: $12 + $10 = $22.00  \nTotal estimate: $15.00 + $22.00 = $37.00\n\nProposal 1 incorrectly states that the full tune-up is free and then charges full labor and parts without applying the 50% discount for wear parts done during the free tune-up.\n\nProposal 3 incorrectly omits the labor cost entirely and only charges parts, which is not correct because labor for replacing wear parts is charged at 50% discount, not zero.\n\nProposal 2 correctly applies the 50% discount on labor for wear parts (cables) and charges parts in full, which aligns with the policy.\n\nANSWER: 37",
+    "correct": false,
+    "amounts": [
+     52.0,
+     37.0,
+     22.0
+    ],
+    "calls": 14,
+    "input_tokens": 28917,
+    "output_tokens": 1741
+   }
+  ]
+ },
+ "debates with trace": [
+  {
+   "id": "P17",
+   "expected": 65.0,
+   "answer": "The customer bought the Folding 20 on May 25, 2026. The first basic tune-up is free if done within six months of delivery. Six months from May 25, 2026, is November 21, 2026 (since adding 180 days to May 25, 2026, results in November 21, 2026). The current date is October 8, 2026, which is 136 days after May 25, 2026 — still within the six-month window. Therefore, the basic tune-up is free.\n\nThe customer wants to replace both inner tubes and the brake pads on both wheels.\n\n- Replace both inner tubes:  \n  Labor: 2 × 0.25 hours = 0.5 hours at $30/hour = $15.00  \n  Parts: 2 × $7 = $14.00  \n\n- Replace brake pads on both wheels:  \n  Labor: 2 × 0.25 hours = 0.5 hours at $30/hour = $15.00  \n  Parts: 2 × $18 = $36.00  \n\nTotal labor: $15.00 + $15.00 = $30.00  \nTotal parts: $14.00 + $36.00 = $50.00  \nTotal before tax: $30.00 + $50.00 = $80.00  \n\nAccording to section 2 of the manual: \"If a job is part of the service being ordered, its labor is not charged separately. The full tune-up already includes truing both wheels and bleeding the hydraulic brakes, but not the parts. ... If the customer prefers a full tune-up within that period, the price of the basic one is taken off. The e-bike tune-up is not part of this offer. For as long as that period of six months lasts, the labor for replacing wear parts has a 50% discount if it is done in the same visit as that first tune-up (free basic or full with the discount); the parts are charged in full.\"\n\nThe basic tune-up is free and the wear parts (inner tubes and brake pads) are being replaced in the same visit. Therefore, the labor for replacing wear parts is eligible for a 50% discount.\n\nDiscounted labor: $30.00 × 0.5 = $15.00  \nParts are charged at full price: $50.00  \nTotal after discount: $15.00 + $50.00 = $65.00  \n\nAll amounts include sales tax. No rush repair or delivery is mentioned",
+   "correct": false,
+   "answers": [
+    {
+     "agent": "repair_shop 1",
+     "text": "The customer bought the Folding 20 on May 25, 2026. The first basic tune-up is free if done within six months of delivery. Six months from May 25, 2026, is November 25, 2026. Since the current date is October 8, 2026, the tune-up is still within the six-month window, so the basic tune-up is free.\n\nThe jobs to be done are:\n- Replace both inner tubes: 2 × 0.25 hours = 0.5 hours of labor at $30/hour = $15.00; parts: 2 × $7 = $14.00.\n- Replace brake pads on both wheels: 2 × 0.25 hours = 0.5 hours of labor at $30/hour = $15.00; parts: 2 × $18 = $36.00.\n\nLabor for the jobs: $15.00 + $15.00 = $30.00  \nParts: $14.00 + $36.00 = $50.00  \nTotal before tax: $30.00 + $50.00 = $80.00  \n\nSince the basic tune-up is free and the labor for replacing wear parts is done in the same visit, there is a 50% discount on the labor for replacing wear parts. The labor for replacing inner tubes and brake pads is discounted by 50%, so:\n\nDiscounted labor: $30.00 × 0.5 = $15.00  \nParts are charged at full price: $50.00  \nTotal after discount: $15.00 + $50.00 = $65.00  \n\nSales tax is included in the total. No rush repair or delivery is mentioned, so no additional surcharges.\n\nANSWER: 65"
+    },
+    {
+     "agent": "repair_shop 2",
+     "text": "The customer bought the Folding 20 on May 25, 2026. The first basic tune-up is free if done within six months of delivery. Six months from May 25, 2026, is November 25, 2026. Since the current date is October 8, 2026, the tune-up is still within the six-month window. Therefore, the basic tune-up is free.\n\nThe customer wants to replace both inner tubes and the brake pads on both wheels. \n\n- Replacing inner tubes: 2 inner tubes × 0.25 hours = 0.5 hours of labor.  \n  Labor cost: 0.5 × $30 = $15.  \n  Parts cost: 2 × $7 = $14.  \n\n- Replacing brake pads on both wheels: 2 sets × 0.25 hours = 0.5 hours of labor.  \n  Labor cost: 0.5 × $30 = $15.  \n  Parts cost: 2 × $18 = $36.  \n\nTotal labor: $15 + $15 = $30  \nTotal parts: $14 + $36 = $50  \nTotal before tax: $30 + $50 = $80  \n\nSince the basic tune-up is free and the labor and parts are not part of the service, no discount applies. The amount is not subject to a 50% labor discount because it is not part of the first tune-up visit.  \n\nSales tax is not specified, but the manual says all amounts include sales tax.  \n\nANSWER: 80"
+    },
+    {
+     "agent": "repair_shop 3",
+     "text": "The customer bought the Folding 20 on May 25, 2026. The first basic tune-up is free if done within six months of delivery. Six months from May 25, 2026, is November 25, 2026. Since the current date is October 8, 2026, the tune-up is still within the six-month window, so the basic tune-up is free.\n\nThe customer wants to replace both inner tubes and the brake pads on both wheels. The labor and parts are as follows:\n\n- Replace inner tube (one wheel): 0.25 hours × $30/hour = $7.50; part price: $7.00 (total for both wheels: $14.00 + $14.00 = $28.00)\n- Replace brake pads (one wheel): 0.25 hours × $30/hour = $7.50; part price: $18.00 (total for both wheels: $36.00 + $36.00 = $72.00)\n\nTotal labor for these jobs: $7.50 + $7.50 = $15.00  \nTotal parts cost: $28.00 + $72.00 = $100.00  \nTotal cost before tax: $15.00 + $100.00 = $115.00\n\nSince the basic tune-up is free and within the six-month window, no service fee is charged. The parts and labor are charged as described.\n\nNo surcharges apply because it is not a rush repair, and the e-bike tune-up does not apply here. The battery check is not needed since no battery work is involved.\n\nSales tax is not explicitly mentioned in the manual, but since all amounts include sales tax, we do not need to add it separately.\n\nANSWER: 115"
+    },
+    {
+     "agent": "repair_shop 1, round 2",
+     "text": "The customer bought the Folding 20 on May 25, 2026. The first basic tune-up is free if done within six months of delivery. Six months from May 25, 2026, is November 21, 2026 (since adding 180 days to May 25, 2026, results in November 21, 2026). The current date is October 8, 2026, which is 136 days after May 25, 2026 — still within the six-month window. Therefore, the basic tune-up is free.\n\nThe customer wants to replace both inner tubes and the brake pads on both wheels.\n\n- Replace both inner tubes:  \n  Labor: 2 × 0.25 hours = 0.5 hours at $30/hour = $15.00  \n  Parts: 2 × $7 = $14.00  \n\n- Replace brake pads on both wheels:  \n  Labor: 2 × 0.25 hours = 0.5 hours at $30/hour = $15.00  \n  Parts: 2 × $18 = $36.00  \n\nTotal labor: $15.00 + $15.00 = $30.00  \nTotal parts: $14.00 + $36.00 = $50.00  \nTotal before tax: $30.00 + $50.00 = $80.00  \n\nAccording to section 2 of the manual: \"If a job is part of the service being ordered, its labor is not charged separately. The full tune-up already includes truing both wheels and bleeding the hydraulic brakes, but not the parts. ... If the customer prefers a full tune-up within that period, the price of the basic one is taken off. The e-bike tune-up is not part of this offer. For as long as that period of six months lasts, the labor for replacing wear parts has a 50% discount if it is done in the same visit as that first tune-up (free basic or full with the discount); the parts are charged in full.\"\n\nThe basic tune-up is free and the wear parts (inner tubes and brake pads) are being replaced in the same visit. Therefore, the labor for replacing wear parts is eligible for a 50% discount.\n\nDiscounted labor: $30.00 × 0.5 = $15.00  \nParts are charged at full price: $50.00  \nTotal after discount: $15.00 + $50.00 = $65.00  \n\nAll amounts include sales tax. No rush repair or delivery is mentioned"
+    },
+    {
+     "agent": "repair_shop 2, round 2",
+     "text": "The customer bought the Folding 20 on May 25, 2026. The first basic tune-up is free if done within six months of delivery. Six months from May 25, 2026, is November 21, 2026 (since adding 180 days to May 25, 2026, results in November 21, 2026). The current date is October 8, 2026, which is 136 days after May 25, 2026 — still within the six-month window. Therefore, the basic tune-up is free.\n\nThe customer wants to replace both inner tubes and the brake pads on both wheels.\n\n- Replacing inner tubes:  \n  - 2 inner tubes × 0.25 hours = 0.5 hours of labor  \n  - Labor cost: 0.5 × $30 = $15.00  \n  - Parts cost: 2 × $7 = $14.00  \n\n- Replacing brake pads on both wheels:  \n  - 2 sets × 0.25 hours = 0.5 hours of labor  \n  - Labor cost: 0.5 × $30 = $15.00  \n  - Parts cost: 2 × $18 = $36.00  \n\nTotal labor: $15.00 + $15.00 = $30.00  \nTotal parts: $14.00 + $36.00 = $50.00  \nTotal before tax: $30.00 + $50.00 = $80.00  \n\nAccording to section 2 of the manual: \"If a job is part of the service being ordered, its labor is not charged separately. The full tune-up already includes truing both wheels and bleeding the hydraulic brakes, but not the parts. ... If the customer prefers a full tune-up within that period, the price of the basic one is taken off. The e-bike tune-up is not part of this offer. For as long as that period of six months lasts, the labor for replacing wear parts has a 50% discount if it is done in the same visit as that first tune-up (free basic or full with the discount); the parts are charged in full.\"\n\nThe customer is doing a basic tune-up (free) and replacing wear parts (inner tubes and brake pads) in the same visit. Therefore, the labor for replacing wear parts is eligible for a 50% discount.\n\n- Discounted labor: $30.00 × 0.5 = $15.00  \n- Parts are charged at full price: $50.00  \n- Total after discount: $15"
+    },
+    {
+     "agent": "repair_shop 3, round 2",
+     "text": "The customer bought the Folding 20 on May 25, 2026. The first basic tune-up is free if done within six months of delivery. Six months from May 25, 2026, is November 21, 2026 (since adding 180 days to May 25, 2026, results in November 21, 2026). The current date is October 8, 2026, which is 136 days after May 25, 2026 — still within the six-month window. Therefore, the basic tune-up is free.\n\nThe customer wants to replace both inner tubes and the brake pads on both wheels. The jobs and costs are as follows:\n\n- Replace inner tubes (both wheels):  \n  Labor: 2 × 0.25 hours = 0.5 hours × $30/hour = $15.00  \n  Parts: 2 × $7.00 = $14.00  \n\n- Replace brake pads (both wheels):  \n  Labor: 2 × 0.25 hours = 0.5 hours × $30/hour = $15.00  \n  Parts: 2 × $18.00 = $36.00  \n\nTotal labor: $15.00 + $15.00 = $30.00  \nTotal parts: $14.00 + $36.00 = $50.00  \nTotal before tax: $30.00 + $50.00 = $80.00  \n\nNow, check for discounts:  \nSection 2 of the manual states: \"If a job is part of the service being ordered, its labor is not charged separately. The full tune-up already includes truing both wheels and bleeding the hydraulic brakes, but not the parts.\"  \nAlso: \"Labor for replacing wear parts has a 50% discount if it is done in the same visit as that first tune-up (free basic or full with the discount); the parts are charged in full.\"\n\nThe customer is doing a first basic tune-up (free) and replacing wear parts (inner tubes and brake pads) in the same visit. Therefore, the labor for replacing wear parts is eligible for a 50% discount.\n\nDiscounted labor: $30.00 × 0.5 = $15.00  \nParts are charged at full price: $50.00  \nTotal after discount: $15.00 + $50.00 = $65.00  \n\nNo surcharges apply (no rush repair, no home delivery, no e-bike electrical work). The battery is not involved, so no battery check is needed"
+    }
+   ]
+  },
+  {
+   "id": "P24",
+   "expected": 40.0,
+   "answer": "ANSWER: 75.0",
+   "correct": false,
+   "answers": [
+    {
+     "agent": "repair_shop 1",
+     "text": "The customer bought the Trail Enduro on August 8, 2026. The first six months from delivery end on February 4, 2027. Since the full tune-up is being done on October 8, 2026, which is within the six-month period, the customer is eligible for the free basic tune-up offer. However, the full tune-up includes the basic tune-up, truing both wheels, and bleeding the hydraulic brakes. Since the full tune-up is being performed, the basic tune-up is already included, and no additional charge applies.\n\nThe full tune-up service is priced at $75 in the shop manual. This already includes truing both wheels and bleeding the hydraulic brakes. Therefore, no additional labor or parts are charged.\n\nAdditionally, since this is the first tune-up within six months, the labor for the full tune-up is not charged separately. The parts are not applicable here as no parts are being replaced.\n\nThere is no rush repair, home pickup, or e-bike surcharge since this is a standard trail bike and no extra services are requested.\n\nThus, the total cost is simply the price of the full tune-up: $75.\n\nANSWER: 75"
+    },
+    {
+     "agent": "repair_shop 2",
+     "text": "The customer bought the Trail Enduro on August 8, 2026. The first six months from delivery end on February 4, 2027. Since the full tune-up is being done on October 8, 2026, which is within six months, the customer is eligible for the free basic tune-up offer. However, the customer is opting for a full tune-up, which includes the basic tune-up, truing both wheels, and bleeding the hydraulic brakes.\n\nAccording to the manual:\n- The full tune-up is priced at $75 and already includes truing both wheels and bleeding the hydraulic brakes. Therefore, no additional labor is charged for these tasks.\n- Since the full tune-up is being done within six months of delivery, the price of the basic tune-up is taken off, and the customer gets the full tune-up at the discounted rate. However, the full tune-up price of $75 already includes all the services requested (basic tune-up, wheel truing, and brake bleeding), so no extra charge applies.\n- There is no mention of parts needing replacement, so no parts cost is added.\n- No rush repair, home pickup, or e-bike surcharge applies because this is a standard bike tune-up.\n\nAdditionally, the warranty does not cover wear parts or crashes, but since no parts are being replaced and the work is within the first six months, the full tune-up is covered by the free offer.\n\nThus, the total cost is $75.\n\nANSWER: 75"
+    },
+    {
+     "agent": "repair_shop 3",
+     "text": "The bike was delivered on August 8, 2026. The six-month period for the free first tune-up ends on February 4, 2027. Since the full tune-up is being done within this period, the customer is eligible for the free basic tune-up discount, and the full tune-up price includes truing both wheels and bleeding the hydraulic brakes, so no additional labor is charged for those tasks.\n\nThe full tune-up service is priced at $75 in the price list. Because it is the first tune-up within six months, the price of the basic tune-up is taken off, and the customer pays only the difference. However, the full tune-up already includes the tasks requested (truing both wheels and bleeding the hydraulic brakes), so no extra labor is charged.\n\nThus, the total cost is simply the price of the full tune-up, which is $75. There are no parts to replace, no rush repair, and no additional surcharges.\n\nANSWER: 75"
+    },
+    {
+     "agent": "repair_shop 1, round 2",
+     "text": "The customer bought the Trail Enduro on August 8, 2026. The six-month period from delivery ends on February 4, 2027. The requested service is a full tune-up, which includes:\n\n- Basic tune-up (adjusting gears and brakes, lubricating drivetrain, tire pressure, bolt torque)\n- Truing both wheels\n- Bleeding the hydraulic brakes\n\nAccording to the price list:\n- The full tune-up service is priced at $75 and includes all the requested tasks (basic tune-up, truing both wheels, and bleeding hydraulic brakes).\n- Since this is the first tune-up within six months of delivery, the customer is eligible for the free basic tune-up offer. The manual states that if a customer opts for a full tune-up within six months, the price of the basic tune-up is taken off. However, the full tune-up already includes the basic tune-up and the requested tasks (wheel truing and brake bleeding), so no additional labor or parts are charged.\n\nThere are no parts to be replaced in this service. No rush repair, home pickup, or e-bike surcharge applies because this is a standard trail bike and no extra services are requested.\n\nThe full tune-up is priced at $75 and includes all requested services. Therefore, the total cost is $75.\n\nANSWER: 75"
+    },
+    {
+     "agent": "repair_shop 3, round 2",
+     "text": "The customer bought the Trail Enduro on August 8, 2026. The six-month period for the free first tune-up ends on February 4, 2027. The requested service is a full tune-up, which includes truing both wheels and bleeding the hydraulic brakes. According to the price list, the full tune-up is priced at $75 and already includes:\n\n- The basic tune-up (adjusting gears and brakes, lubricating drivetrain, tire pressure, and bolt torque)\n- Truing both wheels\n- Bleeding the hydraulic brakes\n\nTherefore, no additional labor is charged for truing or bleeding brakes, as these are included in the full tune-up service.\n\nSince the full tune-up is being performed within six months of delivery (October 8, 2026, is before February 4, 2027), the customer is eligible for the free basic tune-up offer. The manual states that if a customer opts for a full tune-up within six months, the price of the basic tune-up is taken off. However, the full tune-up price of $75 already includes the basic tune-up and all the requested services (wheel truing and brake bleeding). Thus, no additional charge applies.\n\nThere are no parts to replace, no rush repair, no home pickup, and no e-bike surcharge (this is a standard trail bike).\n\nThe total cost is therefore the full tune-up price of $75, with no adjustments.\n\nANSWER: 75"
+    },
+    {
+     "agent": "repair_shop 2, round 2",
+     "text": "The customer bought the Trail Enduro on August 8, 2026. The six-month period for the free first tune-up ends on February 4, 2027. Since the full tune-up is being done on October 8, 2026, which is within the six-month period, the customer is eligible for the free basic tune-up offer. According to section 2 of the manual, if a customer does a full tune-up within six months of delivery, the price of the basic tune-up is taken off. The full tune-up service is priced at $75 and includes the basic tune-up, truing both wheels, and bleeding the hydraulic brakes. Therefore, the labor for the full tune-up is already included in the service price.\n\nHowever, the manual states that the labor for replacing wear parts has a 50% discount if done in the same visit as the first tune-up. This discount applies only to labor for replacing wear parts (like brake pads, inner tubes, chains, etc.), not to the service itself. Since no parts are being replaced in this visit, there is no applicable discount.\n\nThe full tune-up price of $75 already includes all the requested services: basic tune-up, truing both wheels, and bleeding hydraulic brakes. Therefore, no additional labor or parts are charged. There are no rush repairs, home pickup, or e-bike surcharges, as this is a standard trail bike and no extra services are requested.\n\nThe colleague's answer correctly identifies that the full tune-up includes all requested services and that the customer is within the six-month window. However, one of the colleagues incorrectly suggests that the \"price of the basic tune-up is taken off\" and implies a reduced cost, but the full tune-up price of $75 is the total charged, and the discount applies only to labor for wear parts, not to the service itself.\n\nThe manual does not state that the full tune-up is discounted to a lower amount. Instead, it says that if a customer does a full tune-up within six months, the price of the basic tune-up is taken off. This means the customer pays only the difference between the full tune-up and the basic tune-up.\n\nThe basic tune-up is priced at $35, and the full tune-up is $75. The difference is $75 - $35 = $40. Therefore, the customer pays $40 instead of $75.\n\nThis is confirmed by the manual: \"If the customer prefers a full tune-up within that period, the price of the basic one is taken off.\" So the customer pays the full tune-up price minus the basic tune-up price.\n\nThus, the correct estimate is $40.\n\nANSWER: 40"
+    }
+   ]
+  },
+  {
+   "id": "P26",
+   "expected": 100.0,
+   "answer": "ANSWER: 100.0",
+   "correct": true,
+   "answers": [
+    {
+     "agent": "repair_shop 1",
+     "text": "The first basic tune-up for a bike bought at North Cycles is free if done within six months of delivery. You bought the Kids 20 on April 6, 2026. Adding 180 days to that date gives October 3, 2026, which is a Saturday. Since the tune-up is within the six-month window (the free period ends on October 3, 2026), the basic tune-up is free.\n\nYou also want both tires replaced. The price for a city tire is $25, so two city tires cost 2 × $25 = $50.\n\nThe labor for replacing tires is 0.25 hours per tire, so for two tires, it's 2 × 0.25 = 0.5 hours. At an hourly rate of $30, the labor cost is 0.5 × $30 = $15.\n\nTotal estimate = labor for tires + cost of tires = $15 + $50 = $65.\n\nSince the basic tune-up is free and within the six-month window, no additional charge for that.\n\nANSWER: 65"
+    },
+    {
+     "agent": "repair_shop 2",
+     "text": "The first basic tune-up for a bike bought at North Cycles is free if it is done within six months of delivery. You bought the bike on April 6, 2026. Adding 180 days (six months) to that date gives October 3, 2026. Since today is October 8, 2026, the six-month period has passed, so the free tune-up does not apply.\n\nThe basic tune-up is priced at $35, and replacing both city tires costs $25 each, so $50 total for the tires.\n\nLabor for the basic tune-up is not charged separately since it is included in the service. The labor for replacing both tires is 0.25 hours per tire, so 0.5 hours total. At an hourly rate of $30, the labor cost is $30 × 0.5 = $15.\n\nTotal cost = basic tune-up ($35) + tire parts ($50) + labor for tires ($15) = $100.\n\nThere is no warranty claim or surcharge applicable here, as the bike is outside the free tune-up period and no e-bike or battery work is involved.\n\nANSWER: 100"
+    },
+    {
+     "agent": "repair_shop 3",
+     "text": "The first basic tune-up for a bike bought at North Cycles is free if done within six months of delivery. The bike was purchased on April 6, 2026. Adding 182 days (six months) to April 6, 2026, gives October 5, 2026. Since the requested tune-up is on October 8, 2026, which is within the six-month period, the basic tune-up is free.\n\nThe replacement of both city tires is a separate job. Each tire replacement takes 0.25 hours of labor. The labor cost for one tire is 0.25 hours × $30/hour = $7.50. For two tires, it is $7.50 × 2 = $15.00. The price of one city tire is $25, so for two tires, it is $25 × 2 = $50.00.\n\nTotal cost = labor for two tires + parts for two tires = $15.00 + $50.00 = $65.00.\n\nANSWER: 65"
+    },
+    {
+     "agent": "repair_shop 1, round 2",
+     "text": "First, determine if the free basic tune-up applies.\n\nThe customer bought the bike on April 6, 2026. The free basic tune-up is valid if done within six months (180 days) of delivery.\n\nUsing the tool, adding 180 days to April 6, 2026:\n- April 6, 2026 + 180 days = October 3, 2026 (Saturday).\n\nToday is October 8, 2026, which is after October 3, 2026. Therefore, the six-month window has expired. The free basic tune-up does **not** apply.\n\nThus, the basic tune-up must be charged at its full price: $35 (as listed in the price list under \"basic tune-up\").\n\nNext, the customer wants both city tires replaced.\n\nFrom the price list:\n- Part price for a city tire: $25\n- Labor for replacing one tire: 0.25 hours\n- Hourly rate: $30\n\nLabor for two tires: 2 × 0.25 = 0.5 hours  \nLabor cost: 0.5 × $30 = $15\n\nParts cost: 2 × $25 = $50\n\nTotal estimate = basic tune-up ($35) + tire parts ($50) + labor for tires ($15) = $100\n\nNo surcharges (not a rush repair, not e-bike), no warranty claims (bike is outside free tune-up window), and no battery work.\n\nFinal total: $100\n\nANSWER: 100"
+    },
+    {
+     "agent": "repair_shop 2, round 2",
+     "text": "The customer bought the bike on April 6, 2026. The free first basic tune-up is valid if done within six months of delivery. According to the manual, six months is 180 days.\n\nAdding 180 days to April 6, 2026:\n\n- April 6 + 180 days = October 3, 2026 (a Saturday).\n\nToday is October 8, 2026, which is after October 3, 2026. Therefore, the six-month free period has expired. The basic tune-up is **not** free.\n\nThe basic tune-up service is priced at $35, but since it is part of the service and not a separate job, its labor is not charged separately. However, the customer is not getting a free tune-up, so the service cost of $35 applies.\n\nThe customer wants both city tires replaced. Each city tire costs $25, so two tires cost $50.\n\nLabor for replacing a tire is 0.25 hours per tire. For two tires, that is 2 × 0.25 = 0.5 hours. At an hourly rate of $30, labor cost is 0.5 × $30 = $15.\n\nTotal cost = service (basic tune-up) + parts (tires) + labor (tires)  \n= $35 + $50 + $15 = $100.\n\nThere is no e-bike work, no battery check, no warranty claim, and no rush repair. The free tune-up does not apply because the date (October 8, 2026) is after the six-month window (October 3, 2026).\n\nThe colleague's calculation that the tune-up is free is incorrect because the free period ends on October 3, 2026, and the requested service is on October 8, 2026.\n\nANSWER: 100"
+    },
+    {
+     "agent": "repair_shop 3, round 2",
+     "text": "The customer bought the Kids 20 on April 6, 2026. The free first basic tune-up is valid within six months of delivery. We need to determine if October 8, 2026, is within the six-month window.\n\nUsing the tool, adding 180 days to April 6, 2026, gives October 3, 2026 (a Saturday). Adding 182 days gives October 5, 2026 (a Monday). The six-month period ends on October 5, 2026, as per the manual's definition of six months (182 days), not 180.\n\nSince the requested tune-up is on October 8, 2026, which is after October 5, 2026, the free basic tune-up does not apply.\n\nTherefore, the basic tune-up is charged at its full price of $35 (as listed in the price list).\n\nThe customer wants both city tires replaced. Each tire replacement takes 0.25 hours of labor. For two tires, labor = 2 × 0.25 = 0.5 hours. At $30/hour, labor cost = 0.5 × 30 = $15.\n\nThe price of one city tire is $25, so two tires cost 2 × $25 = $50.\n\nTotal cost = basic tune-up ($35) + labor for tires ($15) + parts for tires ($50) = $100.\n\nNo surcharges apply because this is not an e-bike, no rush repair, and no home pickup/delivery is mentioned.\n\nANSWER: 100"
+    }
+   ]
+  },
+  {
+   "id": "P29",
+   "expected": 75.0,
+   "answer": "ANSWER: 40.0",
+   "correct": false,
+   "answers": [
+    {
+     "agent": "repair_shop 1",
+     "text": "The customer \"Junior 24\" was not found in the repair history. However, since the bike was delivered on July 22, 2026, and the free first tune-up was already done within six months, the full tune-up can be considered eligible for the free basic tune-up discount. \n\nAccording to the price list:\n- The full tune-up costs $75.\n- Since the first basic tune-up was free and within the six-month window, the full tune-up price is reduced by the cost of the basic tune-up ($35).\n\nThus, the cost of the full tune-up is:  \n$75 - $35 = $40.\n\nANSWER: 40"
+    },
+    {
+     "agent": "repair_shop 2",
+     "text": "The repair shop does not have a record of the bike \"Junior 24\" in its history. Since the bike was delivered on July 22, 2026, and the free first tune-up was already done, we need to verify if the full tune-up is still eligible for the free basic tune-up discount. However, the full tune-up is not covered by the free tune-up offer; only the basic tune-up is free for the first visit within six months.\n\nThe full tune-up service costs $75, as per the price list. Since the customer already received a free basic tune-up within the six-month window, the full tune-up can be done at the regular price, and no additional discount applies.\n\nANSWER: 75"
+    },
+    {
+     "agent": "repair_shop 3",
+     "text": "The free first tune-up for your Junior 24 was done within six months of delivery (July 22, 2026), as the six-month period ends on January 18, 2027. Since the full tune-up is being done within this period, the price of the basic tune-up is taken off, and the full tune-up is offered at its listed price of $75. There is no additional charge for labor or parts because the full tune-up includes truing both wheels and bleeding the hydraulic brakes, and the labor for these tasks is already covered under the free first tune-up offer.\n\nANSWER: 75"
+    },
+    {
+     "agent": "repair_shop 1, round 2",
+     "text": "The customer bought the bike on July 22, 2026. The free first tune-up (basic or full) is valid within six months, which ends on January 18, 2027. Since the full tune-up is being done within this period, the price of the basic tune-up is taken off.\n\nFrom the price list:\n- The full tune-up costs $75.\n- The basic tune-up costs $35.\n\nAccording to section 2 of the manual: \"If the customer prefers a full tune-up within that period, the price of the basic one is taken off.\"\n\nTherefore, the cost of the full tune-up is:\n$75 - $35 = $40.\n\nThe absence of a record for \"Junior 24\" in the history does not affect the eligibility for the free basic tune-up discount, as the delivery date is known and within the six-month window.\n\nANSWER: 40"
+    },
+    {
+     "agent": "repair_shop 2, round 2",
+     "text": "The customer bought the bike on July 22, 2026. The free first tune-up (basic or full) is valid for six months from delivery, ending on January 18, 2027. Since the full tune-up is being done within this period, the price of the basic tune-up is taken off the full tune-up price, as stated in section 2 of the manual.\n\nFrom the price list:\n- The full tune-up costs $75.\n- The basic tune-up costs $35.\n\nAccording to the manual, if a customer does a full tune-up within the six-month period after purchase, the price of the basic tune-up is subtracted from the full tune-up price. This means the cost of the full tune-up is:\n\n$75 - $35 = $40.\n\nNo parts are being replaced, and there is no rush repair or delivery charge. The e-bike tune-up does not apply here, as the bike is a standard model (Junior 24). The warranty does not apply because the customer is not claiming a defect or battery issue.\n\nANSWER: 40"
+    },
+    {
+     "agent": "repair_shop 3, round 2",
+     "text": "The customer bought the Junior 24 and it was delivered on July 22, 2026. The free first tune-up (basic or full) is valid for six months from delivery. The six-month period ends on January 18, 2027. Since the full tune-up is being done within this period, the price of the basic tune-up is taken off the full tune-up cost, as per section 2 of the manual.\n\nFrom the price list:\n- The full tune-up costs $75.\n- The basic tune-up costs $35.\n\nAccording to the manual, when a customer receives a free basic tune-up within six months of delivery, the full tune-up is priced at the full tune-up cost minus the basic tune-up cost. This is because the full tune-up already includes the basic tune-up tasks (gears, brakes, drivetrain, tire pressure, bolt torque), and the labor for those tasks is already covered by the free basic tune-up.\n\nTherefore, the cost of the full tune-up is:\n$75 - $35 = $40.\n\nANSWER: 40"
+    }
+   ]
+  }
+ ]
+}

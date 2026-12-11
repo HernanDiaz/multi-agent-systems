@@ -1,0 +1,18 @@
+{
+ "fleet": {
+  "Rental City Bike": {"per_hour": 5, "per_day": 20, "per_week": 100, "units": 10, "electric": false},
+  "Rental Mountain Bike": {"per_hour": 7, "per_day": 28, "per_week": 140, "units": 6, "electric": false},
+  "Rental E-Bike": {"per_hour": 10, "per_day": 45, "per_week": 220, "units": 5, "electric": true},
+  "Rental Kids' Bike": {"per_hour": 3, "per_day": 12, "per_week": 60, "units": 4, "electric": false}
+ },
+ "rides": {
+  "Banks–Vernonia Trail": {"price": 35, "spots": 12, "miles": 25, "days": "Saturdays"},
+  "Cannon Beach Coast": {"price": 45, "spots": 10, "miles": 22, "days": "Sundays"},
+  "Mount Hood Lakes by E-Bike": {"price": 75, "spots": 8, "miles": 19, "days": "Saturdays", "note": "e-bike already included: no surcharge"}
+ },
+ "bookings": {
+  "2026-10-10": {"Banks–Vernonia Trail": 9, "Mount Hood Lakes by E-Bike": 8, "Rental E-Bike": 3},
+  "2026-10-11": {"Cannon Beach Coast": 2, "Rental E-Bike": 5},
+  "2026-10-17": {"Banks–Vernonia Trail": 2, "Mount Hood Lakes by E-Bike": 5}
+ }
+}

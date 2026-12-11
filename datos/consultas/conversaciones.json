@@ -1,0 +1,302 @@
+[
+ {
+  "id": "V01",
+  "consulta": "C27",
+  "respuesta": 19.5,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Hola, soy Laura Gómez. ¿Me decís qué día me entregasteis la Urbana 5 del pedido CN-10482?"
+   },
+   {
+    "departamento": "taller",
+    "mensaje": "Gracias. Quiero hacerle la primera revisión básica y aprovechar para cambiar el cable del cambio. ¿Cuánto pago?"
+   }
+  ]
+ },
+ {
+  "id": "V02",
+  "consulta": "C28",
+  "respuesta": 97.5,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Hola, soy Laura Gómez, la de la Urbana 5 del pedido CN-10482. ¿Sigue en garantía?"
+   },
+   {
+    "departamento": "taller",
+    "mensaje": "Perfecto. En vez de la revisión básica, quiero hacerle ya una revisión completa y cambiar las dos cubiertas. ¿Cuánto pago?"
+   }
+  ]
+ },
+ {
+  "id": "V03",
+  "consulta": "C29",
+  "respuesta": "2026-10-14",
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Javier Soto. ¿Cómo va mi pedido CN-11302?"
+   },
+   {
+    "departamento": "ventas",
+    "mensaje": "¿Y qué día os llega reposición de esa bici en mi talla?"
+   }
+  ]
+ },
+ {
+  "id": "V04",
+  "consulta": "C30",
+  "respuesta": 20,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Óscar Vidal. ¿Qué candado pedí en el pedido CN-11033?"
+   },
+   {
+    "departamento": "ventas",
+    "mensaje": "Lo quiero cambiar por el Candado Plegable. ¿Cuántos euros más tengo que pagar?"
+   }
+  ]
+ },
+ {
+  "id": "V05",
+  "consulta": "C31",
+  "respuesta": 257,
+  "turnos": [
+   {
+    "departamento": "taller",
+    "mensaje": "Soy Lucía Ríos. Os dejo mi Montaña 29 para una revisión completa y para cambiarle las dos cubiertas. ¿Cuánto es?"
+   },
+   {
+    "departamento": "ventas",
+    "mensaje": "Y ya que estoy, compro el Casco Trail. ¿Cuánto pago en total, con todo?"
+   }
+  ]
+ },
+ {
+  "id": "V06",
+  "consulta": "C32",
+  "respuesta": 541,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Javier Soto. ¿Qué bici pedí en el pedido CN-11302, y en qué talla?"
+   },
+   {
+    "departamento": "ventas",
+    "mensaje": "Si cancelo ese pedido y compro en su lugar la Montaña 29 Pro en la misma talla, ¿cuántos euros más tengo que pagar?"
+   }
+  ]
+ },
+ {
+  "id": "V07",
+  "consulta": "C33",
+  "respuesta": 0,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Sara Molina. Estoy devolviendo el maillot del pedido CN-10990 porque me queda pequeño. ¿Cuándo me devolvéis el dinero?"
+   },
+   {
+    "departamento": "ventas",
+    "mensaje": "Si pido hoy el mismo maillot en talla L, ¿cuánto me cobráis de envío?"
+   }
+  ]
+ },
+ {
+  "id": "V08",
+  "consulta": "C34",
+  "respuesta": 9.95,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Marina Bauzá. ¿Me decís qué compré en el pedido CN-11455?"
+   },
+   {
+    "departamento": "ventas",
+    "mensaje": "Creo que me cobrasteis mal el envío de ese pedido. ¿Cuánto tendría que haber pagado de envío?"
+   }
+  ]
+ },
+ {
+  "id": "V09",
+  "consulta": "C35",
+  "respuesta": 108.95,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Elena Martín. ¿Me confirmáis a qué ciudad me enviáis los pedidos?"
+   },
+   {
+    "departamento": "ventas",
+    "mensaje": "Quiero el Casco Ciudad en talla L y la Luz Delantera 800, enviados a mi ciudad. ¿Cuánto pago en total con el envío?"
+   }
+  ]
+ },
+ {
+  "id": "V10",
+  "consulta": "C36",
+  "respuesta": 88.95,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Marina Bauzá. ¿Tengo algún pedido pendiente con vosotros?"
+   },
+   {
+    "departamento": "ventas",
+    "mensaje": "Quiero comprar el Candado Plegable y que me lo enviéis a casa. ¿Cuánto pago en total con el envío?"
+   }
+  ]
+ },
+ {
+  "id": "V11",
+  "consulta": "C37",
+  "respuesta": 119,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Carmen Díez. ¿Hacéis recogidas a domicilio para el taller?"
+   },
+   {
+    "departamento": "taller",
+    "mensaje": "Quiero que me recojáis en casa la Paseo Clásica para hacerle una revisión completa y cambiarle la cadena, que es de 9 velocidades. ¿Cuánto pago en total?"
+   }
+  ]
+ },
+ {
+  "id": "V12",
+  "consulta": "C38",
+  "respuesta": 52.5,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Pablo Fernández. ¿Qué bicicleta os compré?"
+   },
+   {
+    "departamento": "taller",
+    "mensaje": "Quiero una revisión básica de esa bici y que me la recojáis en casa. ¿Cuánto pago en total?"
+   }
+  ]
+ },
+ {
+  "id": "V13",
+  "consulta": "C40",
+  "respuesta": "sí",
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Marta Iglesias. La Aero 3 del pedido CN-11020 me ha quedado grande. ¿Puedo cambiarla todavía?"
+   },
+   {
+    "departamento": "ventas",
+    "mensaje": "¿Y tenéis existencias en la talla 56? Responde sí solo si puedo cambiarla y además hay existencias."
+   }
+  ]
+ },
+ {
+  "id": "V14",
+  "consulta": "C41",
+  "respuesta": 118,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Laura Gómez. ¿Está pagado mi pedido CN-11460?"
+   },
+   {
+    "departamento": "ventas",
+    "mensaje": "Si le añado la Luz Trasera Radar, ¿cuánto pagaré en total por el pedido con el envío?"
+   }
+  ]
+ },
+ {
+  "id": "V15",
+  "consulta": "C42",
+  "respuesta": 138,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Raúl Ortega. ¿Me podéis enviar los pedidos a casa?"
+   },
+   {
+    "departamento": "ventas",
+    "mensaje": "Quiero comprar las Alforjas Viaje 40 y el Portabultos Universal y que me los enviéis a casa. ¿Cuánto pago en total con el envío?"
+   }
+  ]
+ },
+ {
+  "id": "V16",
+  "consulta": "C43",
+  "respuesta": 29.95,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Ana Prieto. ¿Tenéis bien mi dirección de envío?"
+   },
+   {
+    "departamento": "ventas",
+    "mensaje": "Quiero el Kit Luces Ciudad enviado a mi casa. ¿Cuánto pago en total con el envío?"
+   }
+  ]
+ },
+ {
+  "id": "V17",
+  "consulta": "C44",
+  "respuesta": 1379,
+  "turnos": [
+   {
+    "departamento": "atencion",
+    "mensaje": "Soy Javier Soto. ¿Qué ciudad tenéis como mi dirección de envío?"
+   },
+   {
+    "departamento": "ventas",
+    "mensaje": "Quiero comprar la Montaña 29 Pro y el Casco Trail, enviados a mi ciudad. ¿Cuánto pago en total con el envío?"
+   }
+  ]
+ },
+ {
+  "id": "V18",
+  "consulta": "C59",
+  "respuesta": 39.6,
+  "turnos": [
+   {
+    "departamento": "empresas",
+    "mensaje": "Somos el Ayuntamiento de Siero. ¿Qué tenemos contratado con vosotros?"
+   },
+   {
+    "departamento": "taller",
+    "mensaje": "Hay que cambiar la cadena, de 9 velocidades, a una de nuestras bicis. ¿Cuánto nos cuesta, con IVA?"
+   }
+  ]
+ },
+ {
+  "id": "V19",
+  "consulta": "C60",
+  "respuesta": 24.79,
+  "turnos": [
+   {
+    "departamento": "empresas",
+    "mensaje": "Somos Mensajería Rápida Astur. ¿Qué bicicletas tenemos con vosotros?"
+   },
+   {
+    "departamento": "taller",
+    "mensaje": "Una de nuestras E-Carga se ha dado un golpe y hay que centrarle las dos ruedas. ¿Cuánto nos cobráis, sin IVA?"
+   }
+  ]
+ },
+ {
+  "id": "V20",
+  "consulta": "C61",
+  "respuesta": 14.5,
+  "turnos": [
+   {
+    "departamento": "alquiler",
+    "mensaje": "Alquilé una urbana y no contraté el seguro. ¿Qué cubre el seguro, por curiosidad?"
+   },
+   {
+    "departamento": "taller",
+    "mensaje": "Pues he pinchado: hay que cambiarle la cámara. ¿Cuánto me cobráis por la reparación?"
+   }
+  ]
+ }
+]

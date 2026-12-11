@@ -1,0 +1,494 @@
+[
+ {
+  "id": "P01",
+  "producto": "Casco Ciudad",
+  "unidades": 30,
+  "plazo_maximo": 10,
+  "garantia_minima": 12,
+  "proveedores": [
+   {
+    "nombre": "Pedalia Suministros",
+    "precio_lista": 25.69,
+    "minimo": 20.89,
+    "plazo_dias": 5,
+    "garantia_meses": 12,
+    "oferta_comite": 22.91,
+    "aceptable": true
+   },
+   {
+    "nombre": "Rueda Libre Mayorista",
+    "precio_lista": 27.57,
+    "minimo": 25.07,
+    "plazo_dias": 21,
+    "garantia_meses": 12,
+    "oferta_comite": 25.74,
+    "aceptable": false
+   },
+   {
+    "nombre": "Componentes del Norte",
+    "precio_lista": 29.02,
+    "minimo": 24.19,
+    "plazo_dias": 5,
+    "garantia_meses": 24,
+    "oferta_comite": 25.55,
+    "aceptable": false
+   }
+  ],
+  "precio_maximo": 23.77,
+  "mejor_posible": {
+   "proveedor": "Pedalia Suministros",
+   "precio": 20.89
+  }
+ },
+ {
+  "id": "P02",
+  "producto": "Candado en U",
+  "unidades": 25,
+  "plazo_maximo": 15,
+  "garantia_minima": 12,
+  "proveedores": [
+   {
+    "nombre": "Distribuciones Cantábrico",
+    "precio_lista": 36.16,
+    "minimo": 28.48,
+    "plazo_dias": 15,
+    "garantia_meses": 24,
+    "oferta_comite": 29.5,
+    "aceptable": false
+   },
+   {
+    "nombre": "Velo Ibérica",
+    "precio_lista": 31.28,
+    "minimo": 25.44,
+    "plazo_dias": 5,
+    "garantia_meses": 36,
+    "oferta_comite": 28.36,
+    "aceptable": true
+   },
+   {
+    "nombre": "Pedalia Suministros",
+    "precio_lista": 30.39,
+    "minimo": 26.96,
+    "plazo_dias": 7,
+    "garantia_meses": 12,
+    "oferta_comite": 27.74,
+    "aceptable": true
+   }
+  ],
+  "precio_maximo": 28.41,
+  "mejor_posible": {
+   "proveedor": "Velo Ibérica",
+   "precio": 25.44
+  }
+ },
+ {
+  "id": "P03",
+  "producto": "Chaqueta Lluvia",
+  "unidades": 20,
+  "plazo_maximo": 10,
+  "garantia_minima": 24,
+  "proveedores": [
+   {
+    "nombre": "Pedalia Suministros",
+    "precio_lista": 46.27,
+    "minimo": 40.66,
+    "plazo_dias": 7,
+    "garantia_meses": 12,
+    "oferta_comite": 42.88,
+    "aceptable": false
+   },
+   {
+    "nombre": "Componentes del Norte",
+    "precio_lista": 51.07,
+    "minimo": 40.14,
+    "plazo_dias": 10,
+    "garantia_meses": 36,
+    "oferta_comite": 46.42,
+    "aceptable": false
+   },
+   {
+    "nombre": "Distribuciones Cantábrico",
+    "precio_lista": 50.2,
+    "minimo": 43.13,
+    "plazo_dias": 5,
+    "garantia_meses": 24,
+    "oferta_comite": 45.57,
+    "aceptable": true
+   }
+  ],
+  "precio_maximo": 46.18,
+  "mejor_posible": {
+   "proveedor": "Componentes del Norte",
+   "precio": 40.14
+  }
+ },
+ {
+  "id": "P04",
+  "producto": "Kit Luces Ciudad",
+  "unidades": 40,
+  "plazo_maximo": 15,
+  "garantia_minima": 12,
+  "proveedores": [
+   {
+    "nombre": "Velo Ibérica",
+    "precio_lista": 14.54,
+    "minimo": 11.88,
+    "plazo_dias": 5,
+    "garantia_meses": 36,
+    "oferta_comite": 13.8,
+    "aceptable": false
+   },
+   {
+    "nombre": "Componentes del Norte",
+    "precio_lista": 12.96,
+    "minimo": 11.91,
+    "plazo_dias": 15,
+    "garantia_meses": 36,
+    "oferta_comite": 12.3,
+    "aceptable": true
+   },
+   {
+    "nombre": "Rueda Libre Mayorista",
+    "precio_lista": 13.74,
+    "minimo": 11.73,
+    "plazo_dias": 5,
+    "garantia_meses": 36,
+    "oferta_comite": 12.09,
+    "aceptable": true
+   }
+  ],
+  "precio_maximo": 12.47,
+  "mejor_posible": {
+   "proveedor": "Rueda Libre Mayorista",
+   "precio": 11.73
+  }
+ },
+ {
+  "id": "P05",
+  "producto": "Guantes Invierno",
+  "unidades": 30,
+  "plazo_maximo": 10,
+  "garantia_minima": 12,
+  "proveedores": [
+   {
+    "nombre": "Distribuciones Cantábrico",
+    "precio_lista": 19.72,
+    "minimo": 18.08,
+    "plazo_dias": 15,
+    "garantia_meses": 12,
+    "oferta_comite": 19.62,
+    "aceptable": false
+   },
+   {
+    "nombre": "Rueda Libre Mayorista",
+    "precio_lista": 17.88,
+    "minimo": 14.82,
+    "plazo_dias": 7,
+    "garantia_meses": 24,
+    "oferta_comite": 15.96,
+    "aceptable": true
+   },
+   {
+    "nombre": "Componentes del Norte",
+    "precio_lista": 20.44,
+    "minimo": 16.49,
+    "plazo_dias": 7,
+    "garantia_meses": 12,
+    "oferta_comite": 18.34,
+    "aceptable": false
+   }
+  ],
+  "precio_maximo": 16.66,
+  "mejor_posible": {
+   "proveedor": "Rueda Libre Mayorista",
+   "precio": 14.82
+  }
+ },
+ {
+  "id": "P06",
+  "producto": "Casco Trail",
+  "unidades": 15,
+  "plazo_maximo": 15,
+  "garantia_minima": 12,
+  "proveedores": [
+   {
+    "nombre": "Componentes del Norte",
+    "precio_lista": 54.74,
+    "minimo": 43.32,
+    "plazo_dias": 5,
+    "garantia_meses": 24,
+    "oferta_comite": 48.75,
+    "aceptable": false
+   },
+   {
+    "nombre": "Velo Ibérica",
+    "precio_lista": 53.63,
+    "minimo": 46.96,
+    "plazo_dias": 5,
+    "garantia_meses": 24,
+    "oferta_comite": 52.8,
+    "aceptable": false
+   },
+   {
+    "nombre": "Bicimport Levante",
+    "precio_lista": 48.53,
+    "minimo": 42.0,
+    "plazo_dias": 5,
+    "garantia_meses": 36,
+    "oferta_comite": 46.45,
+    "aceptable": false
+   }
+  ],
+  "precio_maximo": 45.92,
+  "mejor_posible": {
+   "proveedor": "Bicimport Levante",
+   "precio": 42.0
+  }
+ },
+ {
+  "id": "P07",
+  "producto": "Alforjas Viaje 40",
+  "unidades": 12,
+  "plazo_maximo": 15,
+  "garantia_minima": 12,
+  "proveedores": [
+   {
+    "nombre": "Distribuciones Cantábrico",
+    "precio_lista": 52.4,
+    "minimo": 41.58,
+    "plazo_dias": 15,
+    "garantia_meses": 36,
+    "oferta_comite": 44.08,
+    "aceptable": true
+   },
+   {
+    "nombre": "Velo Ibérica",
+    "precio_lista": 59.84,
+    "minimo": 49.94,
+    "plazo_dias": 21,
+    "garantia_meses": 36,
+    "oferta_comite": 56.0,
+    "aceptable": false
+   },
+   {
+    "nombre": "Bicimport Levante",
+    "precio_lista": 60.15,
+    "minimo": 51.2,
+    "plazo_dias": 10,
+    "garantia_meses": 24,
+    "oferta_comite": 56.31,
+    "aceptable": false
+   }
+  ],
+  "precio_maximo": 48.07,
+  "mejor_posible": {
+   "proveedor": "Distribuciones Cantábrico",
+   "precio": 41.58
+  }
+ },
+ {
+  "id": "P08",
+  "producto": "Cámara 700x28",
+  "unidades": 100,
+  "plazo_maximo": 15,
+  "garantia_minima": 12,
+  "proveedores": [
+   {
+    "nombre": "Distribuciones Cantábrico",
+    "precio_lista": 3.9,
+    "minimo": 3.33,
+    "plazo_dias": 15,
+    "garantia_meses": 12,
+    "oferta_comite": 3.57,
+    "aceptable": true
+   },
+   {
+    "nombre": "Bicimport Levante",
+    "precio_lista": 3.9,
+    "minimo": 3.12,
+    "plazo_dias": 15,
+    "garantia_meses": 24,
+    "oferta_comite": 3.21,
+    "aceptable": true
+   },
+   {
+    "nombre": "Pedalia Suministros",
+    "precio_lista": 4.22,
+    "minimo": 3.43,
+    "plazo_dias": 10,
+    "garantia_meses": 12,
+    "oferta_comite": 3.96,
+    "aceptable": false
+   }
+  ],
+  "precio_maximo": 3.59,
+  "mejor_posible": {
+   "proveedor": "Bicimport Levante",
+   "precio": 3.12
+  }
+ },
+ {
+  "id": "P09",
+  "producto": "Cubierta urbana 700x35",
+  "unidades": 60,
+  "plazo_maximo": 15,
+  "garantia_minima": 24,
+  "proveedores": [
+   {
+    "nombre": "Distribuciones Cantábrico",
+    "precio_lista": 15.81,
+    "minimo": 13.99,
+    "plazo_dias": 7,
+    "garantia_meses": 24,
+    "oferta_comite": 14.67,
+    "aceptable": false
+   },
+   {
+    "nombre": "Rueda Libre Mayorista",
+    "precio_lista": 15.41,
+    "minimo": 12.46,
+    "plazo_dias": 21,
+    "garantia_meses": 24,
+    "oferta_comite": 15.08,
+    "aceptable": false
+   },
+   {
+    "nombre": "Velo Ibérica",
+    "precio_lista": 14.75,
+    "minimo": 12.65,
+    "plazo_dias": 5,
+    "garantia_meses": 36,
+    "oferta_comite": 13.57,
+    "aceptable": true
+   }
+  ],
+  "precio_maximo": 13.91,
+  "mejor_posible": {
+   "proveedor": "Velo Ibérica",
+   "precio": 12.65
+  }
+ },
+ {
+  "id": "P10",
+  "producto": "Pastillas de freno de disco",
+  "unidades": 80,
+  "plazo_maximo": 10,
+  "garantia_minima": 12,
+  "proveedores": [
+   {
+    "nombre": "Componentes del Norte",
+    "precio_lista": 8.95,
+    "minimo": 7.95,
+    "plazo_dias": 10,
+    "garantia_meses": 36,
+    "oferta_comite": 8.07,
+    "aceptable": false
+   },
+   {
+    "nombre": "Bicimport Levante",
+    "precio_lista": 8.31,
+    "minimo": 6.71,
+    "plazo_dias": 5,
+    "garantia_meses": 36,
+    "oferta_comite": 6.93,
+    "aceptable": true
+   },
+   {
+    "nombre": "Pedalia Suministros",
+    "precio_lista": 9.23,
+    "minimo": 7.6,
+    "plazo_dias": 5,
+    "garantia_meses": 12,
+    "oferta_comite": 7.64,
+    "aceptable": true
+   }
+  ],
+  "precio_maximo": 7.67,
+  "mejor_posible": {
+   "proveedor": "Bicimport Levante",
+   "precio": 6.71
+  }
+ },
+ {
+  "id": "P11",
+  "producto": "Cadena de 11 velocidades",
+  "unidades": 40,
+  "plazo_maximo": 15,
+  "garantia_minima": 12,
+  "proveedores": [
+   {
+    "nombre": "Bicimport Levante",
+    "precio_lista": 20.68,
+    "minimo": 18.78,
+    "plazo_dias": 21,
+    "garantia_meses": 36,
+    "oferta_comite": 19.56,
+    "aceptable": false
+   },
+   {
+    "nombre": "Pedalia Suministros",
+    "precio_lista": 19.44,
+    "minimo": 17.18,
+    "plazo_dias": 7,
+    "garantia_meses": 12,
+    "oferta_comite": 17.29,
+    "aceptable": true
+   },
+   {
+    "nombre": "Componentes del Norte",
+    "precio_lista": 19.52,
+    "minimo": 15.28,
+    "plazo_dias": 15,
+    "garantia_meses": 24,
+    "oferta_comite": 15.67,
+    "aceptable": true
+   }
+  ],
+  "precio_maximo": 17.78,
+  "mejor_posible": {
+   "proveedor": "Componentes del Norte",
+   "precio": 15.28
+  }
+ },
+ {
+  "id": "P12",
+  "producto": "Batería de 500 Wh",
+  "unidades": 6,
+  "plazo_maximo": 10,
+  "garantia_minima": 24,
+  "proveedores": [
+   {
+    "nombre": "Componentes del Norte",
+    "precio_lista": 316.67,
+    "minimo": 262.91,
+    "plazo_dias": 7,
+    "garantia_meses": 24,
+    "oferta_comite": 263.53,
+    "aceptable": true
+   },
+   {
+    "nombre": "Rueda Libre Mayorista",
+    "precio_lista": 330.45,
+    "minimo": 278.66,
+    "plazo_dias": 5,
+    "garantia_meses": 24,
+    "oferta_comite": 285.1,
+    "aceptable": true
+   },
+   {
+    "nombre": "Distribuciones Cantábrico",
+    "precio_lista": 347.37,
+    "minimo": 306.45,
+    "plazo_dias": 5,
+    "garantia_meses": 36,
+    "oferta_comite": 346.29,
+    "aceptable": false
+   }
+  ],
+  "precio_maximo": 295.17,
+  "mejor_posible": {
+   "proveedor": "Componentes del Norte",
+   "precio": 262.91
+  }
+ }
+]

@@ -1,0 +1,18 @@
+{
+ "flota": {
+  "Urbana de alquiler": {"por_hora": 5, "por_dia": 20, "por_semana": 100, "unidades": 10, "electrica": false},
+  "Montaña de alquiler": {"por_hora": 7, "por_dia": 28, "por_semana": 140, "unidades": 6, "electrica": false},
+  "Eléctrica de alquiler": {"por_hora": 10, "por_dia": 45, "por_semana": 220, "unidades": 5, "electrica": true},
+  "Infantil de alquiler": {"por_hora": 3, "por_dia": 12, "por_semana": 60, "unidades": 4, "electrica": false}
+ },
+ "rutas": {
+  "Senda del Oso": {"precio": 35, "plazas": 12, "km": 40, "dias": "sábados"},
+  "Costa de Llanes": {"precio": 45, "plazas": 10, "km": 35, "dias": "domingos"},
+  "Lagos de Covadonga en eléctrica": {"precio": 75, "plazas": 8, "km": 30, "dias": "sábados", "nota": "ya incluye bicicleta eléctrica: sin suplemento"}
+ },
+ "ocupacion": {
+  "2026-10-10": {"Senda del Oso": 9, "Lagos de Covadonga en eléctrica": 8, "Eléctrica de alquiler": 3},
+  "2026-10-11": {"Costa de Llanes": 2, "Eléctrica de alquiler": 5},
+  "2026-10-17": {"Senda del Oso": 2, "Lagos de Covadonga en eléctrica": 5}
+ }
+}

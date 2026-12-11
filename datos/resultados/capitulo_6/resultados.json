@@ -1,0 +1,4774 @@
+{
+ "de golpe": {
+  "forma": "de golpe",
+  "segundos": 12.7,
+  "informe": {
+   "quejas": {
+    "entrega": 30,
+    "montaje": 18,
+    "taller": 22,
+    "atencion": 15,
+    "precio": 12
+   },
+   "productos": [
+    "E-Urbana 600",
+    "Plegable 20",
+    "Montaña 29"
+   ]
+  },
+  "error_cuentas": 27,
+  "productos_bien": 2,
+  "etiquetas_bien": null,
+  "llamadas": 1,
+  "tokens_entrada": 11868,
+  "tokens_salida": 94,
+  "etiquetas": {}
+ },
+ "uno tras otro": {
+  "forma": "uno tras otro",
+  "segundos": 135.2,
+  "informe": {
+   "quejas": {
+    "entrega": 43,
+    "montaje": 22,
+    "taller": 17,
+    "atencion": 25,
+    "precio": 19
+   },
+   "productos": [
+    "E-Urbana 600",
+    "Plegable 20",
+    "E-Carga"
+   ]
+  },
+  "error_cuentas": 14,
+  "productos_bien": 3,
+  "etiquetas_bien": 158,
+  "llamadas": 20,
+  "tokens_entrada": 15445,
+  "tokens_salida": 1760,
+  "etiquetas": {
+   "R001": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R005": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R008": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R009": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R010": {
+    "producto": "Plegable 20",
+    "queja": "entrega"
+   },
+   "R011": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R012": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R013": {
+    "producto": "Aero 3",
+    "queja": "montaje"
+   },
+   "R014": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R016": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R019": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R020": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R021": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R025": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R026": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R029": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R030": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "precio"
+   },
+   "R031": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R032": {
+    "producto": "E-Carga",
+    "queja": "taller"
+   },
+   "R034": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R038": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R039": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R041": {
+    "producto": "Infantil 20",
+    "queja": "precio"
+   },
+   "R042": {
+    "producto": "Montaña 29",
+    "queja": "atencion"
+   },
+   "R045": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R047": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R051": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R052": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R053": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R055": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R056": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R059": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R060": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R061": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R064": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R068": {
+    "producto": "E-Urbana 600",
+    "queja": "precio"
+   },
+   "R069": {
+    "producto": "Plegable 20",
+    "queja": "calidad"
+   },
+   "R070": {
+    "producto": "Urbana 5",
+    "queja": "montaje"
+   },
+   "R074": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R075": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R076": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R078": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R073": {
+    "producto": "Candado",
+    "queja": "atencion"
+   },
+   "R081": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R082": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R083": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R084": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R085": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R086": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R088": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R090": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R091": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R092": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R093": {
+    "producto": "Casco Ciudad",
+    "queja": "embalaje"
+   },
+   "R094": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R095": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "atencion"
+   },
+   "R096": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R098": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R100": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R101": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R103": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R104": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R106": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R108": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R109": {
+    "producto": "Candado en U",
+    "queja": "precio"
+   },
+   "R110": {
+    "producto": "Candado en U",
+    "queja": "precio"
+   },
+   "R113": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R112": {
+    "producto": "E-Trekking",
+    "queja": "atencion"
+   },
+   "R116": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R117": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R119": {
+    "producto": "Candado",
+    "queja": "devolucion"
+   },
+   "R120": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R122": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R123": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R125": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R127": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R128": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R130": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R131": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R132": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R133": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R134": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R135": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R136": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R137": {
+    "producto": "Montaña 29",
+    "queja": "montaje"
+   },
+   "R138": {
+    "producto": "Infantil 20",
+    "queja": "atencion"
+   },
+   "R139": {
+    "producto": "Casco Ciudad",
+    "queja": "ninguna"
+   },
+   "R140": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R141": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R142": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R143": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R144": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R145": {
+    "producto": "Infantil 20",
+    "queja": "taller"
+   },
+   "R146": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R147": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R150": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R151": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R152": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R153": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R154": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R155": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R156": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R157": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R158": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R159": {
+    "producto": "Casco Ciudad",
+    "queja": "precio"
+   },
+   "R160": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R161": {
+    "producto": "E-Trekking",
+    "queja": "precio"
+   },
+   "R162": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R164": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R165": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R166": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R167": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R169": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R170": {
+    "producto": "E-Urbana 600",
+    "queja": "ninguna"
+   },
+   "R171": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R173": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R175": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R176": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R178": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R179": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R180": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R181": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R183": {
+    "producto": "Candado en U",
+    "queja": "taller"
+   },
+   "R185": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R188": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R189": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R190": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R192": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R193": {
+    "producto": "Urbana 5",
+    "queja": "seguimiento"
+   },
+   "R195": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R198": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R199": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R200": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   }
+  }
+ },
+ "enjambre": {
+  "forma": "enjambre",
+  "segundos": 33.8,
+  "informe": {
+   "quejas": {
+    "entrega": 43,
+    "montaje": 22,
+    "taller": 17,
+    "atencion": 25,
+    "precio": 19
+   },
+   "productos": [
+    "E-Urbana 600",
+    "Plegable 20",
+    "E-Carga"
+   ]
+  },
+  "error_cuentas": 14,
+  "productos_bien": 3,
+  "etiquetas_bien": 158,
+  "llamadas": 20,
+  "tokens_entrada": 15445,
+  "tokens_salida": 1760,
+  "etiquetas": {
+   "R001": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R005": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R008": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R009": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R010": {
+    "producto": "Plegable 20",
+    "queja": "entrega"
+   },
+   "R011": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R012": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R013": {
+    "producto": "Aero 3",
+    "queja": "montaje"
+   },
+   "R014": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R016": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R019": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R020": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R021": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R025": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R026": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R029": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R030": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "precio"
+   },
+   "R031": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R032": {
+    "producto": "E-Carga",
+    "queja": "taller"
+   },
+   "R034": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R038": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R039": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R041": {
+    "producto": "Infantil 20",
+    "queja": "precio"
+   },
+   "R042": {
+    "producto": "Montaña 29",
+    "queja": "atencion"
+   },
+   "R045": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R047": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R051": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R052": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R053": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R055": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R056": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R059": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R060": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R061": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R064": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R068": {
+    "producto": "E-Urbana 600",
+    "queja": "precio"
+   },
+   "R069": {
+    "producto": "Plegable 20",
+    "queja": "calidad"
+   },
+   "R070": {
+    "producto": "Urbana 5",
+    "queja": "montaje"
+   },
+   "R074": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R075": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R076": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R078": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R073": {
+    "producto": "Candado",
+    "queja": "atencion"
+   },
+   "R081": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R082": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R083": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R084": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R085": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R086": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R088": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R090": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R091": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R092": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R093": {
+    "producto": "Casco Ciudad",
+    "queja": "embalaje"
+   },
+   "R094": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R095": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "atencion"
+   },
+   "R096": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R098": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R100": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R101": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R103": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R104": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R106": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R108": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R109": {
+    "producto": "Candado en U",
+    "queja": "precio"
+   },
+   "R110": {
+    "producto": "Candado en U",
+    "queja": "precio"
+   },
+   "R113": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R112": {
+    "producto": "E-Trekking",
+    "queja": "atencion"
+   },
+   "R116": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R117": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R119": {
+    "producto": "Candado",
+    "queja": "devolucion"
+   },
+   "R120": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R122": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R123": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R125": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R127": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R128": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R130": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R131": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R132": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R133": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R134": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R135": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R136": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R137": {
+    "producto": "Montaña 29",
+    "queja": "montaje"
+   },
+   "R138": {
+    "producto": "Infantil 20",
+    "queja": "atencion"
+   },
+   "R139": {
+    "producto": "Casco Ciudad",
+    "queja": "ninguna"
+   },
+   "R140": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R141": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R142": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R143": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R144": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R145": {
+    "producto": "Infantil 20",
+    "queja": "taller"
+   },
+   "R146": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R147": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R150": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R151": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R152": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R153": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R154": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R155": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R156": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R157": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R158": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R159": {
+    "producto": "Casco Ciudad",
+    "queja": "precio"
+   },
+   "R160": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R161": {
+    "producto": "E-Trekking",
+    "queja": "precio"
+   },
+   "R162": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R164": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R165": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R166": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R167": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R169": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R170": {
+    "producto": "E-Urbana 600",
+    "queja": "ninguna"
+   },
+   "R171": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R173": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R175": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R176": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R178": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R179": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R180": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R181": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R183": {
+    "producto": "Candado en U",
+    "queja": "taller"
+   },
+   "R185": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R188": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R189": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R190": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R192": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R193": {
+    "producto": "Urbana 5",
+    "queja": "seguimiento"
+   },
+   "R195": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R198": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R199": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R200": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   }
+  }
+ },
+ "enjambre, reduce un agente": {
+  "forma": "enjambre, reduce un agente",
+  "segundos": 43.7,
+  "informe": {
+   "quejas": {
+    "entrega": 20,
+    "montaje": 14,
+    "taller": 12,
+    "atencion": 13,
+    "precio": 10
+   },
+   "productos": [
+    "Plegable 20",
+    "E-Urbana 600",
+    "Gravel Ruta"
+   ]
+  },
+  "error_cuentas": 49,
+  "productos_bien": 2,
+  "etiquetas_bien": 158,
+  "llamadas": 21,
+  "tokens_entrada": 17323,
+  "tokens_salida": 1849,
+  "etiquetas": {
+   "R001": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R005": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R008": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R009": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R010": {
+    "producto": "Plegable 20",
+    "queja": "entrega"
+   },
+   "R011": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R012": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R013": {
+    "producto": "Aero 3",
+    "queja": "montaje"
+   },
+   "R014": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R016": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R019": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R020": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R021": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R025": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R026": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R029": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R030": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "precio"
+   },
+   "R031": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R032": {
+    "producto": "E-Carga",
+    "queja": "taller"
+   },
+   "R034": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R038": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R039": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R041": {
+    "producto": "Infantil 20",
+    "queja": "precio"
+   },
+   "R042": {
+    "producto": "Montaña 29",
+    "queja": "atencion"
+   },
+   "R045": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R047": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R051": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R052": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R053": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R055": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R056": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R059": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R060": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R061": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R064": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R068": {
+    "producto": "E-Urbana 600",
+    "queja": "precio"
+   },
+   "R069": {
+    "producto": "Plegable 20",
+    "queja": "calidad"
+   },
+   "R070": {
+    "producto": "Urbana 5",
+    "queja": "montaje"
+   },
+   "R074": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R075": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R076": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R078": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R073": {
+    "producto": "Candado",
+    "queja": "atencion"
+   },
+   "R081": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R082": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R083": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R084": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R085": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R086": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R088": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R090": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R091": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R092": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R093": {
+    "producto": "Casco Ciudad",
+    "queja": "embalaje"
+   },
+   "R094": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R095": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "atencion"
+   },
+   "R096": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R098": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R100": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R101": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R103": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R104": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R106": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R108": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R109": {
+    "producto": "Candado en U",
+    "queja": "precio"
+   },
+   "R110": {
+    "producto": "Candado en U",
+    "queja": "precio"
+   },
+   "R113": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R112": {
+    "producto": "E-Trekking",
+    "queja": "atencion"
+   },
+   "R116": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R117": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R119": {
+    "producto": "Candado",
+    "queja": "devolucion"
+   },
+   "R120": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R122": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R123": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R125": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R127": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R128": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R130": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R131": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R132": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R133": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R134": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R135": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R136": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R137": {
+    "producto": "Montaña 29",
+    "queja": "montaje"
+   },
+   "R138": {
+    "producto": "Infantil 20",
+    "queja": "atencion"
+   },
+   "R139": {
+    "producto": "Casco Ciudad",
+    "queja": "ninguna"
+   },
+   "R140": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R141": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R142": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R143": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R144": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R145": {
+    "producto": "Infantil 20",
+    "queja": "taller"
+   },
+   "R146": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R147": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R150": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R151": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R152": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R153": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R154": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R155": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R156": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R157": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R158": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R159": {
+    "producto": "Casco Ciudad",
+    "queja": "precio"
+   },
+   "R160": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R161": {
+    "producto": "E-Trekking",
+    "queja": "precio"
+   },
+   "R162": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R164": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R165": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R166": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R167": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R169": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R170": {
+    "producto": "E-Urbana 600",
+    "queja": "ninguna"
+   },
+   "R171": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R173": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R175": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R176": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R178": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R179": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R180": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R181": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R183": {
+    "producto": "Candado en U",
+    "queja": "taller"
+   },
+   "R185": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R188": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R189": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R190": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R192": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R193": {
+    "producto": "Urbana 5",
+    "queja": "seguimiento"
+   },
+   "R195": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R198": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R199": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R200": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   }
+  }
+ },
+ "enjambre, trozos de 1": {
+  "forma": "enjambre, trozos de 1",
+  "segundos": 42.3,
+  "informe": {
+   "quejas": {
+    "entrega": 43,
+    "montaje": 17,
+    "taller": 11,
+    "atencion": 23,
+    "precio": 20
+   },
+   "productos": [
+    "E-Urbana 600",
+    "Plegable 20",
+    "E-Carga"
+   ]
+  },
+  "error_cuentas": 16,
+  "productos_bien": 3,
+  "etiquetas_bien": 183,
+  "llamadas": 200,
+  "tokens_entrada": 49645,
+  "tokens_salida": 2607,
+  "etiquetas": {
+   "R001": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R002": {
+    "producto": "E-Carga",
+    "queja": "ninguna"
+   },
+   "R003": {
+    "producto": "Montaña 29",
+    "queja": "ninguna"
+   },
+   "R004": {
+    "producto": "E-Trekking",
+    "queja": "ninguna"
+   },
+   "R005": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R006": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "ninguna"
+   },
+   "R007": {
+    "producto": "Infantil 20",
+    "queja": "ninguna"
+   },
+   "R008": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R009": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R010": {
+    "producto": "Plegable 20",
+    "queja": "entrega"
+   },
+   "R011": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R012": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R013": {
+    "producto": "Aero 3",
+    "queja": "montaje"
+   },
+   "R014": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R015": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "ninguna"
+   },
+   "R016": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R017": {
+    "producto": "Montaña 29",
+    "queja": "ninguna"
+   },
+   "R018": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "ninguna"
+   },
+   "R019": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R020": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R021": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R022": {
+    "producto": "Infantil 20",
+    "queja": "ninguna"
+   },
+   "R023": {
+    "producto": "Montaña 29",
+    "queja": "atencion"
+   },
+   "R024": {
+    "producto": "E-Urbana 600",
+    "queja": "ninguna"
+   },
+   "R025": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R026": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R027": {
+    "producto": "Montaña 29",
+    "queja": "ninguna"
+   },
+   "R028": {
+    "producto": "Montaña 29",
+    "queja": "devolucion"
+   },
+   "R029": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R030": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "precio"
+   },
+   "R031": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R032": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R033": {
+    "producto": "E-Trekking",
+    "queja": "ninguna"
+   },
+   "R034": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R035": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "ninguna"
+   },
+   "R036": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R037": {
+    "producto": "Plegable 20",
+    "queja": "ninguna"
+   },
+   "R038": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R039": {
+    "producto": "Infantil 20",
+    "queja": "taller"
+   },
+   "R040": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R041": {
+    "producto": "Infantil 20",
+    "queja": "precio"
+   },
+   "R042": {
+    "producto": "Montaña 29",
+    "queja": "atencion"
+   },
+   "R043": {
+    "producto": "E-Urbana 600",
+    "queja": "ninguna"
+   },
+   "R044": {
+    "producto": "Montaña 29",
+    "queja": "ninguna"
+   },
+   "R045": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R046": {
+    "producto": "Plegable 20",
+    "queja": "ninguna"
+   },
+   "R047": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R048": {
+    "producto": "Candado en U",
+    "queja": "ninguna"
+   },
+   "R049": {
+    "producto": "Candado en U",
+    "queja": "ninguna"
+   },
+   "R050": {
+    "producto": "E-Urbana 600",
+    "queja": "ninguna"
+   },
+   "R051": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R052": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R053": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R054": {
+    "producto": "Aero 3",
+    "queja": "ninguna"
+   },
+   "R055": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R056": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R057": {
+    "producto": "Infantil 20",
+    "queja": "ninguna"
+   },
+   "R058": {
+    "producto": "Casco Ciudad",
+    "queja": "ninguna"
+   },
+   "R059": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R060": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R061": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R062": {
+    "producto": "E-Carga",
+    "queja": "ninguna"
+   },
+   "R063": {
+    "producto": "Aero 3",
+    "queja": "ninguna"
+   },
+   "R064": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R065": {
+    "producto": "Casco Ciudad",
+    "queja": "ninguna"
+   },
+   "R066": {
+    "producto": "Montaña 29",
+    "queja": "ninguna"
+   },
+   "R067": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R068": {
+    "producto": "E-Urbana 600",
+    "queja": "precio"
+   },
+   "R069": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R070": {
+    "producto": "Urbana 5",
+    "queja": "ninguna"
+   },
+   "R071": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R072": {
+    "producto": "Candado en U",
+    "queja": "ninguna"
+   },
+   "R073": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R074": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R075": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R076": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R077": {
+    "producto": "Aero 3",
+    "queja": "ninguna"
+   },
+   "R078": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R079": {
+    "producto": "Plegable 20",
+    "queja": "ninguna"
+   },
+   "R080": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "ninguna"
+   },
+   "R081": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R082": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R083": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R084": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R085": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R086": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R087": {
+    "producto": "Infantil 20",
+    "queja": "ninguna"
+   },
+   "R088": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R089": {
+    "producto": "Aero 3",
+    "queja": "ninguna"
+   },
+   "R090": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R091": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R092": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R093": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R094": {
+    "producto": "E-Trekking",
+    "queja": "atencion"
+   },
+   "R095": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "atencion"
+   },
+   "R096": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R097": {
+    "producto": "Urbana 5",
+    "queja": "ninguna"
+   },
+   "R098": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R099": {
+    "producto": "Urbana 5",
+    "queja": "ninguna"
+   },
+   "R100": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R101": {
+    "producto": "E-Trekking",
+    "queja": "ninguna"
+   },
+   "R102": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "ninguna"
+   },
+   "R103": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R104": {
+    "producto": "Urbana 5",
+    "queja": "ninguna"
+   },
+   "R105": {
+    "producto": "Plegable 20",
+    "queja": "ninguna"
+   },
+   "R106": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R107": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "ninguna"
+   },
+   "R108": {
+    "producto": "Urbana 5",
+    "queja": "ninguna"
+   },
+   "R109": {
+    "producto": "Candado en U",
+    "queja": "ninguna"
+   },
+   "R110": {
+    "producto": "Candado en U",
+    "queja": "precio"
+   },
+   "R111": {
+    "producto": "Urbana 5",
+    "queja": "ninguna"
+   },
+   "R112": {
+    "producto": "E-Trekking",
+    "queja": "atencion"
+   },
+   "R113": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R114": {
+    "producto": "Infantil 20",
+    "queja": "ninguna"
+   },
+   "R115": {
+    "producto": "Aero 3",
+    "queja": "ninguna"
+   },
+   "R116": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R117": {
+    "producto": "Plegable 20",
+    "queja": "entrega"
+   },
+   "R118": {
+    "producto": "Casco Ciudad",
+    "queja": "ninguna"
+   },
+   "R119": {
+    "producto": "Candado en U",
+    "queja": "devolucion"
+   },
+   "R120": {
+    "producto": "E-Carga",
+    "queja": "ninguna"
+   },
+   "R121": {
+    "producto": "E-Carga",
+    "queja": "ninguna"
+   },
+   "R122": {
+    "producto": "E-Urbana 600",
+    "queja": "precio"
+   },
+   "R123": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R124": {
+    "producto": "Montaña 29",
+    "queja": "ninguna"
+   },
+   "R125": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R126": {
+    "producto": "Plegable 20",
+    "queja": "ninguna"
+   },
+   "R127": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R128": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R129": {
+    "producto": "Aero 3",
+    "queja": "ninguna"
+   },
+   "R130": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R131": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R132": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R133": {
+    "producto": "E-Trekking",
+    "queja": "ninguna"
+   },
+   "R134": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R135": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R136": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R137": {
+    "producto": "Montaña 29",
+    "queja": "ninguna"
+   },
+   "R138": {
+    "producto": "Infantil 20",
+    "queja": "atencion"
+   },
+   "R139": {
+    "producto": "Casco Ciudad",
+    "queja": "ninguna"
+   },
+   "R140": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R141": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R142": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R143": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R144": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R145": {
+    "producto": "Infantil 20",
+    "queja": "taller"
+   },
+   "R146": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R147": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R148": {
+    "producto": "Urbana 5",
+    "queja": "ninguna"
+   },
+   "R149": {
+    "producto": "E-Trekking",
+    "queja": "ninguna"
+   },
+   "R150": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R151": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R152": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R153": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R154": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R155": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R156": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R157": {
+    "producto": "E-Urbana 600",
+    "queja": "ninguna"
+   },
+   "R158": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R159": {
+    "producto": "Casco Ciudad",
+    "queja": "ninguna"
+   },
+   "R160": {
+    "producto": "E-Trekking",
+    "queja": "ninguna"
+   },
+   "R161": {
+    "producto": "E-Trekking",
+    "queja": "precio"
+   },
+   "R162": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R163": {
+    "producto": "Montaña 29",
+    "queja": "ninguna"
+   },
+   "R164": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R165": {
+    "producto": "E-Trekking",
+    "queja": "ninguna"
+   },
+   "R166": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R167": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R168": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R169": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R170": {
+    "producto": "E-Urbana 600",
+    "queja": "ninguna"
+   },
+   "R171": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R172": {
+    "producto": "Aero 3",
+    "queja": "ninguna"
+   },
+   "R173": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R174": {
+    "producto": "Montaña 29",
+    "queja": "ninguna"
+   },
+   "R175": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R176": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R177": {
+    "producto": "Urbana 5",
+    "queja": "ninguna"
+   },
+   "R178": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R179": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R180": {
+    "producto": "E-Carga",
+    "queja": "ninguna"
+   },
+   "R181": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R182": {
+    "producto": "Urbana 5",
+    "queja": "ninguna"
+   },
+   "R183": {
+    "producto": "Candado en U",
+    "queja": "ninguna"
+   },
+   "R184": {
+    "producto": "Montaña 29",
+    "queja": "ninguna"
+   },
+   "R185": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R186": {
+    "producto": "Casco Ciudad",
+    "queja": "ninguna"
+   },
+   "R187": {
+    "producto": "Casco Ciudad",
+    "queja": "precio"
+   },
+   "R188": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R189": {
+    "producto": "Montaña 29",
+    "queja": "ninguna"
+   },
+   "R190": {
+    "producto": "Casco Ciudad",
+    "queja": "ninguna"
+   },
+   "R191": {
+    "producto": "Gravel Ruta",
+    "queja": "atencion"
+   },
+   "R192": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R193": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R194": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R195": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R196": {
+    "producto": "Urbana 5",
+    "queja": "ninguna"
+   },
+   "R197": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "ninguna"
+   },
+   "R198": {
+    "producto": "Aero 3",
+    "queja": "ninguna"
+   },
+   "R199": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R200": {
+    "producto": "Plegable 20",
+    "queja": "ninguna"
+   }
+  }
+ },
+ "enjambre, trozos de 50": {
+  "forma": "enjambre, trozos de 50",
+  "segundos": 69.2,
+  "informe": {
+   "quejas": {
+    "entrega": 46,
+    "montaje": 20,
+    "taller": 16,
+    "atencion": 18,
+    "precio": 12
+   },
+   "productos": [
+    "E-Urbana 600",
+    "Montaña 29",
+    "Plegable 20"
+   ]
+  },
+  "error_cuentas": 14,
+  "productos_bien": 2,
+  "etiquetas_bien": 139,
+  "llamadas": 4,
+  "tokens_entrada": 12405,
+  "tokens_salida": 1586,
+  "etiquetas": {
+   "R001": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R005": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R010": {
+    "producto": "Plegable 20",
+    "queja": "entrega"
+   },
+   "R011": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R012": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R013": {
+    "producto": "Aero 3",
+    "queja": "montaje"
+   },
+   "R014": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R016": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R021": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R023": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R025": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R026": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R031": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R032": {
+    "producto": "E-Carga",
+    "queja": "taller"
+   },
+   "R034": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R038": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R039": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R042": {
+    "producto": "Montaña 29",
+    "queja": "atencion"
+   },
+   "R045": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R047": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R048": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R049": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R050": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R051": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R052": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R053": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R055": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R056": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R059": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R064": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R067": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R068": {
+    "producto": "E-Urbana 600",
+    "queja": "precio"
+   },
+   "R069": {
+    "producto": "Plegable 20",
+    "queja": "calidad"
+   },
+   "R070": {
+    "producto": "Urbana 5",
+    "queja": "taller"
+   },
+   "R073": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R074": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R075": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R076": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R078": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R080": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R081": {
+    "producto": "E-Urbana 600",
+    "queja": "devolucion"
+   },
+   "R082": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R083": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R084": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R085": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R086": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R088": {
+    "producto": "Plegable 20",
+    "queja": "accesorios"
+   },
+   "R091": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R092": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R093": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R094": {
+    "producto": "E-Trekking",
+    "queja": "atencion"
+   },
+   "R095": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "atencion"
+   },
+   "R096": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R098": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R100": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R101": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R112": {
+    "producto": "E-Trekking",
+    "queja": "atencion"
+   },
+   "R113": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R117": {
+    "producto": "Plegable 20",
+    "queja": "entrega"
+   },
+   "R122": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R127": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R128": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R130": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R134": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R135": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R140": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R141": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R142": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R145": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R146": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R147": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R148": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R150": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R151": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R152": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R153": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R154": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R155": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R156": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R157": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R158": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R159": {
+    "producto": "Casco Ciudad",
+    "queja": "precio"
+   },
+   "R160": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R161": {
+    "producto": "E-Trekking",
+    "queja": "precio"
+   },
+   "R162": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R163": {
+    "producto": "Montaña 29",
+    "queja": "ninguna"
+   },
+   "R164": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R165": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R166": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R167": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R168": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R169": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R170": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R171": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R172": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R173": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R174": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R175": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R176": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R177": {
+    "producto": "Urbana 5",
+    "queja": "ninguna"
+   },
+   "R178": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R179": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R180": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R181": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R182": {
+    "producto": "Urbana 5",
+    "queja": "ninguna"
+   },
+   "R183": {
+    "producto": "Candado en U",
+    "queja": "taller"
+   },
+   "R184": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R185": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R186": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R187": {
+    "producto": "Casco Ciudad",
+    "queja": "precio"
+   },
+   "R188": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R189": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R190": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R191": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R192": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R193": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R194": {
+    "producto": "Urbana 5",
+    "queja": "precio"
+   },
+   "R195": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R196": {
+    "producto": "Urbana 5",
+    "queja": "taller"
+   }
+  }
+ },
+ "de golpe · semilla 1": {
+  "forma": "de golpe",
+  "segundos": 13.0,
+  "informe": {
+   "quejas": {
+    "entrega": 28,
+    "montaje": 14,
+    "taller": 18,
+    "atencion": 15,
+    "precio": 12
+   },
+   "productos": [
+    "E-Urbana 600",
+    "Plegable 20",
+    "Montaña 29"
+   ]
+  },
+  "error_cuentas": 31,
+  "productos_bien": 2,
+  "etiquetas_bien": null,
+  "llamadas": 1,
+  "tokens_entrada": 11868,
+  "tokens_salida": 94,
+  "etiquetas": {}
+ },
+ "de golpe · semilla 2": {
+  "forma": "de golpe",
+  "segundos": 12.1,
+  "informe": {
+   "quejas": {
+    "entrega": 30,
+    "montaje": 15,
+    "taller": 20,
+    "atencion": 18,
+    "precio": 12
+   },
+   "productos": [
+    "E-Urbana 600",
+    "Plegable 20",
+    "Montaña 29"
+   ]
+  },
+  "error_cuentas": 25,
+  "productos_bien": 2,
+  "etiquetas_bien": null,
+  "llamadas": 1,
+  "tokens_entrada": 11868,
+  "tokens_salida": 94,
+  "etiquetas": {}
+ },
+ "de golpe · semilla 3": {
+  "forma": "de golpe",
+  "segundos": 12.1,
+  "informe": {
+   "quejas": {
+    "entrega": 32,
+    "montaje": 18,
+    "taller": 22,
+    "atencion": 15,
+    "precio": 14
+   },
+   "productos": [
+    "E-Urbana 600",
+    "Plegable 20",
+    "Montaña 29"
+   ]
+  },
+  "error_cuentas": 23,
+  "productos_bien": 2,
+  "etiquetas_bien": null,
+  "llamadas": 1,
+  "tokens_entrada": 11868,
+  "tokens_salida": 94,
+  "etiquetas": {}
+ },
+ "enjambre · semilla 1": {
+  "forma": "enjambre",
+  "segundos": 36.4,
+  "informe": {
+   "quejas": {
+    "entrega": 44,
+    "montaje": 22,
+    "taller": 17,
+    "atencion": 25,
+    "precio": 19
+   },
+   "productos": [
+    "E-Urbana 600",
+    "Plegable 20",
+    "E-Carga"
+   ]
+  },
+  "error_cuentas": 13,
+  "productos_bien": 3,
+  "etiquetas_bien": 158,
+  "llamadas": 20,
+  "tokens_entrada": 15445,
+  "tokens_salida": 1747,
+  "etiquetas": {
+   "R001": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R005": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R008": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R009": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R010": {
+    "producto": "Plegable 20",
+    "queja": "entrega"
+   },
+   "R011": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R012": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R013": {
+    "producto": "Aero 3",
+    "queja": "montaje"
+   },
+   "R014": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R016": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R019": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R020": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R021": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R025": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R026": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R029": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R030": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "precio"
+   },
+   "R031": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R032": {
+    "producto": "E-Carga",
+    "queja": "taller"
+   },
+   "R034": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R038": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R039": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R041": {
+    "producto": "Infantil 20",
+    "queja": "precio"
+   },
+   "R042": {
+    "producto": "Montaña 29",
+    "queja": "atencion"
+   },
+   "R045": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R047": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R051": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R052": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R053": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R055": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R056": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R059": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R060": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R061": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R064": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R068": {
+    "producto": "E-Urbana 600",
+    "queja": "precio"
+   },
+   "R069": {
+    "producto": "Plegable 20",
+    "queja": "calidad"
+   },
+   "R070": {
+    "producto": "Urbana 5",
+    "queja": "montaje"
+   },
+   "R074": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R075": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R076": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R078": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R073": {
+    "producto": "Candado",
+    "queja": "atencion"
+   },
+   "R081": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R082": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R083": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R084": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R085": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R086": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R088": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R090": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R091": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R092": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R093": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R094": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R095": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "atencion"
+   },
+   "R096": {
+    "producto": "E-Carga",
+    "queja": "taller"
+   },
+   "R098": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R100": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R101": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R103": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R104": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R106": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R108": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R109": {
+    "producto": "Candado en U",
+    "queja": "precio"
+   },
+   "R110": {
+    "producto": "Candado en U",
+    "queja": "precio"
+   },
+   "R113": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R112": {
+    "producto": "E-Trekking",
+    "queja": "atencion"
+   },
+   "R116": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R117": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R119": {
+    "producto": "Candado",
+    "queja": "devolucion"
+   },
+   "R120": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R122": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R123": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R125": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R127": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R128": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R130": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R131": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R132": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R133": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R134": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R135": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R136": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R137": {
+    "producto": "Montaña 29",
+    "queja": "montaje"
+   },
+   "R138": {
+    "producto": "Infantil 20",
+    "queja": "atencion"
+   },
+   "R139": {
+    "producto": "Casco Ciudad",
+    "queja": "ninguna"
+   },
+   "R140": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R141": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R142": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R143": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R144": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R145": {
+    "producto": "Infantil 20",
+    "queja": "taller"
+   },
+   "R146": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R147": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R150": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R151": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R152": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R153": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R154": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R155": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R156": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R157": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R158": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R159": {
+    "producto": "Casco Ciudad",
+    "queja": "precio"
+   },
+   "R160": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R161": {
+    "producto": "E-Trekking",
+    "queja": "precio"
+   },
+   "R162": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R164": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R165": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R166": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R167": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R169": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R170": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R171": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R173": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R175": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R176": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R178": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R179": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R180": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R181": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R183": {
+    "producto": "Candado en U",
+    "queja": "taller"
+   },
+   "R185": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R188": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R190": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R192": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R193": {
+    "producto": "Urbana 5",
+    "queja": "seguimiento"
+   },
+   "R195": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R198": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R199": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R200": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   }
+  }
+ },
+ "enjambre · semilla 2": {
+  "forma": "enjambre",
+  "segundos": 35.7,
+  "informe": {
+   "quejas": {
+    "entrega": 43,
+    "montaje": 22,
+    "taller": 18,
+    "atencion": 25,
+    "precio": 19
+   },
+   "productos": [
+    "E-Urbana 600",
+    "E-Carga",
+    "Plegable 20"
+   ]
+  },
+  "error_cuentas": 13,
+  "productos_bien": 3,
+  "etiquetas_bien": 158,
+  "llamadas": 20,
+  "tokens_entrada": 15445,
+  "tokens_salida": 1761,
+  "etiquetas": {
+   "R001": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R005": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R008": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R009": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R010": {
+    "producto": "Plegable 20",
+    "queja": "entrega"
+   },
+   "R011": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R012": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R013": {
+    "producto": "Aero 3",
+    "queja": "montaje"
+   },
+   "R014": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R016": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R019": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R020": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R021": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R025": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R026": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R029": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R030": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "precio"
+   },
+   "R031": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R032": {
+    "producto": "E-Carga",
+    "queja": "taller"
+   },
+   "R034": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R038": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R039": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R041": {
+    "producto": "Infantil 20",
+    "queja": "precio"
+   },
+   "R042": {
+    "producto": "Montaña 29",
+    "queja": "atencion"
+   },
+   "R045": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R047": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R051": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R052": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R053": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R055": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R056": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R059": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R060": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R061": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R064": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R068": {
+    "producto": "E-Urbana 600",
+    "queja": "precio"
+   },
+   "R069": {
+    "producto": "Plegable 20",
+    "queja": "calidad"
+   },
+   "R070": {
+    "producto": "Urbana 5",
+    "queja": "montaje"
+   },
+   "R073": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R074": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R075": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R076": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R078": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R081": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R082": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R083": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R084": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R085": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R086": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R088": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R090": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R091": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R092": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R093": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R094": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R095": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "atencion"
+   },
+   "R096": {
+    "producto": "E-Carga",
+    "queja": "taller"
+   },
+   "R098": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R100": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R101": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R103": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R104": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R106": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R108": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R109": {
+    "producto": "Candado en U",
+    "queja": "precio"
+   },
+   "R110": {
+    "producto": "Candado en U",
+    "queja": "precio"
+   },
+   "R113": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R112": {
+    "producto": "E-Trekking",
+    "queja": "atencion"
+   },
+   "R116": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R117": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R119": {
+    "producto": "Candado",
+    "queja": "devolucion"
+   },
+   "R120": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R122": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R123": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R125": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R127": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R128": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R130": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R131": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R132": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R133": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R134": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R135": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R136": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R137": {
+    "producto": "Montaña 29",
+    "queja": "montaje"
+   },
+   "R138": {
+    "producto": "Infantil 20",
+    "queja": "atencion"
+   },
+   "R139": {
+    "producto": "Casco Ciudad",
+    "queja": "ninguna"
+   },
+   "R140": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R141": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R142": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R143": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R144": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R145": {
+    "producto": "Infantil 20",
+    "queja": "taller"
+   },
+   "R146": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R147": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R150": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R151": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R152": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R153": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R154": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R155": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R156": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R157": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R158": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R159": {
+    "producto": "Casco Ciudad",
+    "queja": "precio"
+   },
+   "R160": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R161": {
+    "producto": "E-Trekking",
+    "queja": "precio"
+   },
+   "R162": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R164": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R165": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R166": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R167": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R169": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R170": {
+    "producto": "E-Urbana 600",
+    "queja": "ninguna"
+   },
+   "R171": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R173": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R175": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R176": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R178": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R179": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R180": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R181": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R183": {
+    "producto": "Candado en U",
+    "queja": "taller"
+   },
+   "R185": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R188": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R189": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R190": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R192": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R193": {
+    "producto": "Urbana 5",
+    "queja": "seguimiento"
+   },
+   "R195": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R198": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R199": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R200": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   }
+  }
+ },
+ "enjambre · semilla 3": {
+  "forma": "enjambre",
+  "segundos": 35.1,
+  "informe": {
+   "quejas": {
+    "entrega": 44,
+    "montaje": 22,
+    "taller": 18,
+    "atencion": 25,
+    "precio": 19
+   },
+   "productos": [
+    "E-Urbana 600",
+    "Plegable 20",
+    "E-Carga"
+   ]
+  },
+  "error_cuentas": 12,
+  "productos_bien": 3,
+  "etiquetas_bien": 157,
+  "llamadas": 20,
+  "tokens_entrada": 15445,
+  "tokens_salida": 1760,
+  "etiquetas": {
+   "R001": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R005": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R008": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R009": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R010": {
+    "producto": "Plegable 20",
+    "queja": "entrega"
+   },
+   "R011": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R012": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R013": {
+    "producto": "Aero 3",
+    "queja": "montaje"
+   },
+   "R014": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R016": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R019": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R020": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R021": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R025": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R026": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R029": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R030": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "precio"
+   },
+   "R031": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R032": {
+    "producto": "E-Carga",
+    "queja": "taller"
+   },
+   "R034": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R038": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R039": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R041": {
+    "producto": "Infantil 20",
+    "queja": "precio"
+   },
+   "R042": {
+    "producto": "Montaña 29",
+    "queja": "atencion"
+   },
+   "R045": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R047": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R051": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R052": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R053": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R055": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R056": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R059": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R060": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R061": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R064": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R068": {
+    "producto": "E-Urbana 600",
+    "queja": "precio"
+   },
+   "R069": {
+    "producto": "Plegable 20",
+    "queja": "calidad"
+   },
+   "R070": {
+    "producto": "Urbana 5",
+    "queja": "montaje"
+   },
+   "R074": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R075": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R076": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R078": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R073": {
+    "producto": "Candado",
+    "queja": "atencion"
+   },
+   "R081": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R082": {
+    "producto": "Casco Ciudad",
+    "queja": "atencion"
+   },
+   "R083": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R084": {
+    "producto": "Plegable 20",
+    "queja": "montaje"
+   },
+   "R085": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R086": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R088": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R090": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R091": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R092": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R093": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R094": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R095": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "atencion"
+   },
+   "R096": {
+    "producto": "E-Carga",
+    "queja": "taller"
+   },
+   "R098": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R100": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R101": {
+    "producto": "E-Trekking",
+    "queja": "montaje"
+   },
+   "R103": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R104": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R106": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R108": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R109": {
+    "producto": "Candado en U",
+    "queja": "precio"
+   },
+   "R110": {
+    "producto": "Candado en U",
+    "queja": "precio"
+   },
+   "R113": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R112": {
+    "producto": "E-Trekking",
+    "queja": "atencion"
+   },
+   "R116": {
+    "producto": "Chaqueta Lluvia",
+    "queja": "entrega"
+   },
+   "R117": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R119": {
+    "producto": "Candado",
+    "queja": "devolucion"
+   },
+   "R120": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R122": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R123": {
+    "producto": "Plegable 20",
+    "queja": "atencion"
+   },
+   "R125": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R127": {
+    "producto": "E-Carga",
+    "queja": "atencion"
+   },
+   "R128": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R130": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R131": {
+    "producto": "Gravel Ruta",
+    "queja": "ninguna"
+   },
+   "R132": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R133": {
+    "producto": "E-Trekking",
+    "queja": "taller"
+   },
+   "R134": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R135": {
+    "producto": "E-Carga",
+    "queja": "precio"
+   },
+   "R136": {
+    "producto": "Gravel Ruta",
+    "queja": "precio"
+   },
+   "R137": {
+    "producto": "Montaña 29",
+    "queja": "montaje"
+   },
+   "R138": {
+    "producto": "Infantil 20",
+    "queja": "atencion"
+   },
+   "R139": {
+    "producto": "Casco Ciudad",
+    "queja": "ninguna"
+   },
+   "R140": {
+    "producto": "E-Urbana 600",
+    "queja": "taller"
+   },
+   "R141": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R142": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R143": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R144": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R145": {
+    "producto": "Infantil 20",
+    "queja": "taller"
+   },
+   "R146": {
+    "producto": "Infantil 20",
+    "queja": "montaje"
+   },
+   "R147": {
+    "producto": "Gravel Ruta",
+    "queja": "montaje"
+   },
+   "R150": {
+    "producto": "Plegable 20",
+    "queja": "taller"
+   },
+   "R151": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R152": {
+    "producto": "Candado en U",
+    "queja": "entrega"
+   },
+   "R153": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R154": {
+    "producto": "Montaña 29",
+    "queja": "precio"
+   },
+   "R155": {
+    "producto": "Gravel Ruta",
+    "queja": "entrega"
+   },
+   "R156": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R157": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R158": {
+    "producto": "Gravel Ruta",
+    "queja": "taller"
+   },
+   "R159": {
+    "producto": "Casco Ciudad",
+    "queja": "precio"
+   },
+   "R160": {
+    "producto": "E-Trekking",
+    "queja": "entrega"
+   },
+   "R161": {
+    "producto": "E-Trekking",
+    "queja": "precio"
+   },
+   "R162": {
+    "producto": "Montaña 29",
+    "queja": "entrega"
+   },
+   "R164": {
+    "producto": "E-Urbana 600",
+    "queja": "atencion"
+   },
+   "R165": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R166": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R167": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R169": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R170": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R171": {
+    "producto": "Aero 3",
+    "queja": "entrega"
+   },
+   "R173": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R175": {
+    "producto": "E-Urbana 600",
+    "queja": "entrega"
+   },
+   "R176": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R178": {
+    "producto": "Candado en U",
+    "queja": "atencion"
+   },
+   "R179": {
+    "producto": "E-Carga",
+    "queja": "montaje"
+   },
+   "R180": {
+    "producto": "E-Carga",
+    "queja": "entrega"
+   },
+   "R181": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   },
+   "R183": {
+    "producto": "Candado en U",
+    "queja": "taller"
+   },
+   "R185": {
+    "producto": "Aero 3",
+    "queja": "taller"
+   },
+   "R188": {
+    "producto": "Urbana 5",
+    "queja": "atencion"
+   },
+   "R189": {
+    "producto": "Montaña 29",
+    "queja": "taller"
+   },
+   "R190": {
+    "producto": "Casco Ciudad",
+    "queja": "entrega"
+   },
+   "R192": {
+    "producto": "Infantil 20",
+    "queja": "entrega"
+   },
+   "R193": {
+    "producto": "Urbana 5",
+    "queja": "seguimiento"
+   },
+   "R195": {
+    "producto": "E-Urbana 600",
+    "queja": "montaje"
+   },
+   "R198": {
+    "producto": "Aero 3",
+    "queja": "precio"
+   },
+   "R199": {
+    "producto": "Urbana 5",
+    "queja": "entrega"
+   },
+   "R200": {
+    "producto": "Plegable 20",
+    "queja": "precio"
+   }
+  }
+ }
+}

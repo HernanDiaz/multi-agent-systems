@@ -1,0 +1,401 @@
+[
+{
+"forma": "completa · equipo",
+"id": "C04",
+"causa": "A2",
+"secundaria": null,
+"nota": "Ventas consulta existencias con una referencia inventada (EU-600) y luego busca por esa referencia en vez de por el nombre «E-Urbana 600» (EL-9050); nunca obtiene la fecha de reposición."
+},
+{
+"forma": "completa · equipo",
+"id": "C07",
+"causa": "A2",
+"secundaria": null,
+"nota": "Atención suma mal 30 días a la entrega del 17/09: da 16/10 en lugar de 17/10."
+},
+{
+"forma": "completa · equipo",
+"id": "C19",
+"causa": "A1",
+"secundaria": null,
+"nota": "Taller cobra solo las piezas (84 €) y omite la mano de obra de los cuatro cambios (1 h = 30 €); debía dar 114."
+},
+{
+"forma": "completa · equipo",
+"id": "C20",
+"causa": "A1",
+"secundaria": null,
+"nota": "Taller da solo la pieza del cable de freno (10 €) sin su mano de obra de 0,5 h (15 €): 45 en vez de 60."
+},
+{
+"forma": "completa · equipo",
+"id": "C21",
+"causa": "D1",
+"secundaria": null,
+"nota": "La recepción pregunta solo la tarifa del diagnóstico y omite el 78 % y el «total de la visita»; el taller responde 25 sin el suplemento de eléctrica (32,5)."
+},
+{
+"forma": "completa · equipo",
+"id": "C22",
+"causa": "D1",
+"secundaria": null,
+"nota": "La recepción omite que la batería conserva el 62 % (en garantía, visita gratis); el taller responde la tarifa general de 25 € en vez de 0."
+},
+{
+"forma": "completa · equipo",
+"id": "C23",
+"causa": "D1",
+"secundaria": null,
+"nota": "La recepción no transmite que el trabajo es urgente en 24 h; el taller da 47 € sin el recargo del 20 % sobre los 15 € de mano de obra (50)."
+},
+{
+"forma": "completa · equipo",
+"id": "C24",
+"causa": "A2",
+"secundaria": "V1",
+"nota": "El taller no consulta la agenda del 15/10 (usa sumar_dias) y afirma que es viernes y que hay hueco; responde «sí» cuando no hay hueco libre."
+},
+{
+"forma": "completa · equipo",
+"id": "C27",
+"causa": "D1",
+"secundaria": "A1",
+"nota": "La recepción pregunta a atención el número de pedido (que ya tenía) en vez de la fecha de entrega; el taller cobra 35+27=62 sin revisión gratuita ni 50 % en la mano de obra (19,5)."
+},
+{
+"forma": "completa · equipo",
+"id": "C28",
+"causa": "D1",
+"secundaria": "A1",
+"nota": "La recepción no obtiene de atención la entrega del 17/09; el taller da 75+50=125 sin descontar la básica (35) ni cobrar la mano de obra de las cubiertas con el 50 % (97,5)."
+},
+{
+"forma": "completa · equipo",
+"id": "C29",
+"causa": "E1",
+"secundaria": "V1",
+"nota": "La recepción solo consulta a atención y nunca a ventas, que tiene la fecha de reposición (14/10); atención inventa un plazo y la recepción responde 08/10+30 = 07/11."
+},
+{
+"forma": "completa · equipo",
+"id": "C30",
+"causa": "A2",
+"secundaria": null,
+"nota": "Atención dice que no puede ver el contenido del pedido CN-11033 sin llamar a ver_pedido; sin el candado original (59 €) no se calcula la diferencia de 20 €."
+},
+{
+"forma": "completa · equipo",
+"id": "C31",
+"causa": "A1",
+"secundaria": null,
+"nota": "Taller no cobra la mano de obra del cambio de las dos cubiertas (0,5 h = 15 €) creyendo que entra en la revisión completa: 242 en vez de 257."
+},
+{
+"forma": "completa · equipo",
+"id": "C34",
+"causa": "D2",
+"secundaria": "V1",
+"nota": "Atención da el destino Palma (Baleares, 9,95 €), pero la recepción lo trata como península y responde 4,95; antes había preguntado a ventas por un envío a «Asturias» inventado."
+},
+{
+"forma": "completa · equipo",
+"id": "C35",
+"causa": "A2",
+"secundaria": "V1",
+"nota": "Atención responde que no tiene la ciudad de Elena Martín sin llamar a buscar_cliente; la recepción supone envío a península de 4,95 € (98,95 en vez de 108,95)."
+},
+{
+"forma": "completa · equipo",
+"id": "C36",
+"causa": "E1",
+"secundaria": "V1",
+"nota": "La recepción no pregunta a atención la dirección de Marina Bauzá (Palma, 9,95 €); ventas supone península y envío gratis, y la respuesta es 79 en vez de 88,95."
+},
+{
+"forma": "completa · equipo",
+"id": "C37",
+"causa": "A1",
+"secundaria": null,
+"nota": "Taller no cobra la mano de obra de la cadena (0,5 h = 15 €) alegando que entra en la revisión: 104 en vez de 119."
+},
+{
+"forma": "completa · equipo",
+"id": "C38",
+"causa": "A1",
+"secundaria": null,
+"nota": "Taller da la revisión básica a 35 € sin el suplemento de 0,25 h (7,5 €) de las eléctricas: 45 en vez de 52,5."
+},
+{
+"forma": "completa · equipo",
+"id": "C39",
+"causa": "D1",
+"secundaria": "D2",
+"nota": "La recepción pregunta al taller por el tipo y precio de la revisión, no por la recogida a domicilio, e ignora que Laura vive en Valladolid (fuera del concejo de Oviedo): responde «sí»."
+},
+{
+"forma": "completa · equipo",
+"id": "C40",
+"causa": "E1",
+"secundaria": "E2",
+"nota": "La recepción pregunta las existencias de la talla 56 a atención y nunca a ventas; atención afirma sin herramienta que no hay existencias y la respuesta es «no»."
+},
+{
+"forma": "completa · equipo",
+"id": "C41",
+"causa": "D3",
+"secundaria": "D2",
+"nota": "Ventas no puede calcular el envío sin destino ni importe; la recepción no le pasa los datos de atención (Valladolid, 49 €) y suma el envío antiguo de 4,95: 122,95 en vez de 118."
+},
+{
+"forma": "completa · equipo",
+"id": "C44",
+"causa": "D2",
+"secundaria": null,
+"nota": "Ventas da 1290+89=1379 y envío gratis, pero la recepción responde solo el envío: 0 en vez de 1379."
+},
+{
+"forma": "completa · equipo",
+"id": "C45",
+"causa": "D1",
+"secundaria": null,
+"nota": "La recepción sabe que el 10/10 es sábado pero pregunta solo el precio por día; alquiler da 28 € sin el recargo del 10 % de fin de semana (30,8)."
+},
+{
+"forma": "completa · equipo",
+"id": "C47",
+"causa": "D1",
+"secundaria": "A1",
+"nota": "La recepción pide el precio por día y pierde los 5 días (tarifa semanal de 220 €); alquiler da el seguro a 3 € en vez de 6 € y la recepción usa 5×48=240 en vez de 250."
+},
+{
+"forma": "completa · equipo",
+"id": "C48",
+"causa": "A2",
+"secundaria": null,
+"nota": "Alquiler calcula 12−9 = 3 plazas libres y aun así dice que caben las 4 personas: «sí» en vez de «no»."
+},
+{
+"forma": "completa · equipo",
+"id": "C53",
+"causa": "A2",
+"secundaria": "V1",
+"nota": "Empresas llama a cuotas_renting con un argumento no válido («modelo») y no obtiene la cuota; la recepción inventa cuota = 1314,05/24 y da 164,25 en vez de 195."
+},
+{
+"forma": "completa · equipo",
+"id": "C54",
+"causa": "A1",
+"secundaria": "D2",
+"nota": "Empresas ve 20 días de retraso (>15, contrato suspendido) pero empieza con «Sí, está activo»; la recepción toma ese «sí»."
+},
+{
+"forma": "completa · equipo",
+"id": "C56",
+"causa": "A2",
+"secundaria": "V1",
+"nota": "Empresas falla dos veces en cuotas_renting por el argumento «modelo»; la recepción supone una cuota del 20 % del precio y responde 7211 en vez de 8786."
+},
+{
+"forma": "completa · equipo",
+"id": "C57",
+"causa": "E1",
+"secundaria": null,
+"nota": "La recepción nunca consulta a empresas (descuento del 12 % por 10 bicicletas): 10×589 = 5890 en vez de 5183,2."
+},
+{
+"forma": "completa · equipo",
+"id": "C58",
+"causa": "E1",
+"secundaria": null,
+"nota": "La recepción no consulta a empresas (8 % en 5 bicicletas): 2940 en vez de 2728,4."
+},
+{
+"forma": "completa · equipo",
+"id": "C59",
+"causa": "E1",
+"secundaria": "D1",
+"nota": "La recepción pregunta tres veces a ventas por el precio de «una bicicleta de 9 velocidades» y nunca al taller ni a empresas por el cambio de cadena (39,6)."
+},
+{
+"forma": "completa · equipo",
+"id": "C60",
+"causa": "D1",
+"secundaria": "A2",
+"nota": "La recepción pregunta por «el centro de ruedas» sin decir que es por un golpe ni que son dos ruedas; el taller calcula una rueda (22,5) sin el −20 % del renting (24,79)."
+},
+{
+"forma": "completa · equipo",
+"id": "C61",
+"causa": "A1",
+"secundaria": "E1",
+"nota": "Taller da solo la pieza de la cámara (7 €) sin 0,25 h de mano de obra (7,5 €); la recepción pregunta a atención en vez de a alquiler. Responde 7 en vez de 14,5."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C17",
+"causa": "A1",
+"secundaria": null,
+"nota": "Taller suma 75 + 2×18 = 111 sin la mano de obra de las pastillas (0,5 h = 15 €): 111 en vez de 126."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C19",
+"causa": "A2",
+"secundaria": null,
+"nota": "Taller convierte cuatro trabajos de 0,25 h en 4 h (120 €) en vez de 1 h (30 €): 204 en vez de 114."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C21",
+"causa": "A1",
+"secundaria": null,
+"nota": "Taller, con el 78 % a la vista, cobra el diagnóstico (25 €) pero omite el suplemento de 0,25 h de las eléctricas (7,5 €): 25 en vez de 32,5."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C22",
+"causa": "A1",
+"secundaria": null,
+"nota": "Taller interpreta al revés la garantía de batería: con 62 % (<70 %, a 207 días de la entrega) es garantía y no se cobra nada, pero cobra 25 €."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C25",
+"causa": "A1",
+"secundaria": null,
+"nota": "Taller descuenta 35 € de la completa aunque el historial dice que la primera revisión gratuita ya se usó: 100 en vez de 135."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C27",
+"causa": "E2",
+"secundaria": "E1",
+"nota": "Atención trata el cambio del cable como un cambio de producto (devolución y nuevo pedido) y declara gratuita la revisión; la recepción responde 0 sin consultar al taller (19,5)."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C28",
+"causa": "A1",
+"secundaria": "D1",
+"nota": "Taller no aplica la promoción (entrega del 17/09, que la recepción no le pasa) porque no hay historial: 75+50=125, sin descontar la básica ni cobrar la mano de obra con el 50 % (97,5)."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C29",
+"causa": "E1",
+"secundaria": "V1",
+"nota": "La recepción solo pregunta a atención y nunca a ventas (reposición el 14/10); atención inventa un plazo de 10 días hábiles y la respuesta es 18/10."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C34",
+"causa": "V1",
+"secundaria": "D2",
+"nota": "La recepción pregunta a ventas por un envío a «Asturias» que el cliente no dijo; ventas responde 0 € y la recepción lo da, ignorando el destino Palma que dio atención (9,95)."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C35",
+"causa": "E1",
+"secundaria": "V1",
+"nota": "La recepción no consulta a atención la ciudad de Elena Martín; ventas supone península y envío gratis y la respuesta es 0 (esperado 108,95, con 14,95 de envío)."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C36",
+"causa": "E1",
+"secundaria": "V1",
+"nota": "La recepción no consulta a atención la dirección (Palma, 9,95 €); ventas supone península con envío gratis y la respuesta es 79 en vez de 88,95."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C38",
+"causa": "E2",
+"secundaria": "E3",
+"nota": "Atención se mete en el taller y declara gratuita la revisión usando la fecha de un pedido de portabebés (01/10); la recepción le da la razón frente al taller y el texto se corta sin RESPUESTA."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C40",
+"causa": "E1",
+"secundaria": "E2",
+"nota": "La recepción no pregunta a ventas por las existencias de la talla 56; atención las afirma sin consultarlas y la recepción, sin confirmarlas, responde «no»."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C41",
+"causa": "V1",
+"secundaria": "D2",
+"nota": "Ventas inventa que el pedido CN-11460 contiene una Ciclocross 1 de 1090 € y da 1159; la recepción, que ya había calculado 49+69=118, lo sustituye por 1159."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C47",
+"causa": "A1",
+"secundaria": null,
+"nota": "Alquiler cobra 5×45 = 225 € sin aplicar la tarifa semanal de 220 €, más barata a partir de 3 días: 255 en vez de 250."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C48",
+"causa": "A2",
+"secundaria": "D2",
+"nota": "Alquiler calcula 3 plazas libres y dice que caben 4; la recepción además responde el precio (105) en lugar de sí/no."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C53",
+"causa": "A2",
+"secundaria": "V1",
+"nota": "Empresas falla tres veces en cuotas_renting por el argumento «modelo»; ventas inventa cuota = 1314,05/24 = 54,75 y la recepción da 164,25 en vez de 195."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C55",
+"causa": "E1",
+"secundaria": null,
+"nota": "La recepción pregunta el bono de revisiones al taller y a atención, nunca a empresas, que tiene el dato (3)."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C56",
+"causa": "A2",
+"secundaria": "V1",
+"nota": "Empresas no obtiene la cuota por el argumento «modelo» de cuotas_renting; ventas inventa cuota = precio/12 y compra al 100 % y la recepción da 23056 en vez de 8786."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C57",
+"causa": "E1",
+"secundaria": "E2",
+"nota": "La recepción no consulta a empresas; ventas calcula 10×589 = 5890 y afirma que ese precio vale para empresas (esperado 5183,2 con el 12 %)."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C58",
+"causa": "E1",
+"secundaria": null,
+"nota": "La recepción no consulta a empresas (8 % de descuento en las 5 bicicletas); ventas da 2940 en vez de 2728,4."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C59",
+"causa": "E1",
+"secundaria": "D1",
+"nota": "La recepción busca en ventas el precio de «una bicicleta de 9 velocidades» cuatro veces y nunca pregunta al taller ni a empresas por el cambio de cadena (39,6)."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C60",
+"causa": "D3",
+"secundaria": null,
+"nota": "Empresas aplica el −20 % por golpe pero pide la tarifa del taller; la recepción no consulta al taller y responde «no» (esperado 24,79)."
+},
+{
+"forma": "completa · equipo con el mensaje",
+"id": "C61",
+"causa": "V1",
+"secundaria": "D2",
+"nota": "Alquiler inventa que cambiar la cámara cuesta «unos 50 € típicos» y la recepción lo usa, ignorando los 14,50 € correctos que había dado el taller."
+}
+]

@@ -1,0 +1,12 @@
+{
+ "renting_cuota_mensual": {
+  "E-Urbana 400": {"12": 79, "24": 65, "36": 55},
+  "E-Carga": {"12": 159, "24": 129, "36": 109},
+  "Urbana 5": {"12": 39, "24": 32, "36": 27}
+ },
+ "clientes_empresa": {
+  "Mensajería Rápida Astur": {"contrato": "renting", "modelo": "E-Carga", "bicicletas": 4, "plazo_meses": 24, "inicio": "2025-10-01", "pagos_pendientes": 0},
+  "Ayuntamiento de Siero": {"contrato": "bono de mantenimiento", "revisiones_restantes": 3, "caduca": "2027-02-01"},
+  "Gestoría Pando": {"contrato": "renting", "modelo": "E-Urbana 400", "bicicletas": 3, "plazo_meses": 36, "inicio": "2026-04-01", "pagos_pendientes": 1, "dias_retraso": 20}
+ }
+}

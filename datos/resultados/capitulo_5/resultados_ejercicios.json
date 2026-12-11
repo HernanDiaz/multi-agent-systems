@@ -1,0 +1,1860 @@
+{
+ "una · desglose completo · sin muestreo": {
+  "resumen": {
+   "casos": 30,
+   "aciertos": 16,
+   "llamadas": 2.93,
+   "tokens": 218358
+  },
+  "filas": [
+   {
+    "id": "P01",
+    "esperada": 86.0,
+    "respuesta": "**Desglose del presupuesto:**\n\n- 2 juegos de pastillas de freno (una rueda cada una): 2 × 18 € = 36 €  \n  *Norma del manual: \"cambiar pastillas de freno (una rueda)\" – precio por juego de 18 €*\n\n- Mano de obra para cambiar las pastillas de freno en las dos ruedas: 2 × 0.25 horas = 0.5 horas  \n  *Tarifa por hora: 30 € → 0.5 × 30 € = 15 €*  \n  *Norma del manual: \"cambiar pastillas de freno (una rueda)\" – 0.25 horas por rueda*\n\n- Revisión básica: 35 €  \n  *Norma del manual: \"revisión básica\" – incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos*\n\n**Total: 36 € (piezas) + 15 € (mano de obra) + 35 € (servicio) = 86 €**\n\nRESPUESTA: 86",
+    "acierta": true,
+    "importes": [
+     86.0
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4288,
+    "tokens_salida": 312
+   },
+   {
+    "id": "P02",
+    "esperada": 36.5,
+    "respuesta": "El cliente no tiene historial registrado en el taller, por lo que no se puede verificar si ya ha realizado una revisión previa ni si está dentro del plazo de la promoción.\n\nDatos relevantes:\n\n- Fecha de entrega de la bicicleta: 20 de agosto de 2026.\n- Fecha actual (cuando se hace el presupuesto): 8 de octubre de 2026.\n- Días entre el 20 de agosto y el 8 de octubre: 49 días (menos de 6 meses).\n- Por tanto, **la primera revisión básica es gratuita** según la promoción (se hace en los seis meses siguientes a la entrega).\n\nTrabajo solicitado:\n- Cambiar cadena de 9 velocidades.\n\nPieza:\n- Cadena de 9 o 10 velocidades: 29 € (precio de la pieza).\n\nMano de obra:\n- Cambiar cadena: 0.5 horas.\n- Tarifa por hora: 30 €.\n- Mano de obra: 0.5 × 30 = 15 €.\n\nNo hay servicio adicional por separado, ya que la revisión básica es gratuita y ya incluye el ajuste de la transmisión (por lo que no se cobra la mano de obra para el ajuste).\n\nNo hay recargos ni suplementos por ser una bicicleta urbana (no eléctrica).\n\nDesglose:\n- Cadena de 9 velocidades: 29 €\n- Mano de obra para cambiar cadena: 15 €\n\nRESPUESTA: 44",
+    "acierta": false,
+    "importes": [
+     44.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 7032,
+    "tokens_salida": 479
+   },
+   {
+    "id": "P03",
+    "esperada": 125.5,
+    "respuesta": "Desglose del presupuesto:\n\n- Revisión completa: 75 € (norma: revisión completa incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos, centrado de las dos ruedas y purgado de los frenos hidráulicos)\n- Dos cubiertas de montaña: 2 × 39 € = 78 € (norma: precio de la cubierta de montaña según ficha de piezas)\n\nNo se aplica descuento por revisión gratuita ni por garantía, ya que el cliente no ha realizado ninguna revisión en los seis meses siguientes a la entrega (el plazo de seis meses terminó el 2 de diciembre de 2026, y hoy es 8 de octubre de 2026, por lo que aún no ha pasado ese plazo). Además, no se aplica recargo por urgencia ni por domicilio, ya que no se indican.\n\nRESPUESTA: 228",
+    "acierta": false,
+    "importes": [
+     228.0
+    ],
+    "llamadas": 4,
+    "tokens_entrada": 9716,
+    "tokens_salida": 386
+   },
+   {
+    "id": "P04",
+    "esperada": 35.0,
+    "respuesta": "El cliente compró la bicicleta el 10 de enero de 2026. La primera revisión básica es gratuita si se realiza en los seis meses siguientes a la entrega.  \n\nCalculamos el plazo de seis meses desde el 10 de enero de 2026:  \n- Sumamos 180 días a 2026-01-10 → 2026-07-10 (jueves).  \n\nLa fecha de hoy es 2026-10-08, que está después de 2026-07-10, por lo que ya ha pasado el plazo de seis meses.  \n\nPor tanto, la revisión básica **no es gratuita**.  \n\nSegún el manual:  \n- El precio de la revisión básica es de **35 euros**.  \n- No hay descuento por estar dentro del plazo de seis meses porque ya ha pasado.  \n- No se incluyen piezas ni mano de obra aparte, ya que es solo un servicio.  \n\nNo hay otras piezas ni trabajos solicitados.  \n\nRESPUESTA: 35",
+    "acierta": true,
+    "importes": [
+     35.0
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4324,
+    "tokens_salida": 309
+   },
+   {
+    "id": "P05",
+    "esperada": 62.5,
+    "respuesta": "El cliente compró la E-Urbana 600 el 5 de mayo de 2026 y quiere hacerle la revisión eléctrica el 8 de octubre de 2026.\n\nPrimero, verificamos si está dentro del plazo de seis meses para la revisión gratuita.  \n- El plazo es de 6 meses desde la entrega: 6 meses = 180 días.  \n- La entrega fue el 5 de mayo de 2026.  \n- El 8 de octubre de 2026 está a 156 días después del 5 de mayo (calculado con la herramienta).  \n- Como 156 días < 180 días, está dentro del plazo.\n\nPor lo tanto, la **revisión eléctrica es gratuita** según la promoción (la primera revisión básica o completa es gratuita en los seis meses siguientes, y la revisión eléctrica no entra en esta promoción, pero el cliente está dentro del plazo para beneficios de mano de obra).\n\nSin embargo, el manual dice que **la revisión eléctrica no entra en la promoción de revisión gratuita**, pero sí se aplica el descuento del 50% en la mano de obra si se hace en la misma visita que la primera revisión básica o completa.  \n\nPero en este caso, el cliente **no ha hecho ninguna revisión previa**, solo quiere hacer la revisión eléctrica.  \n\nPor lo tanto, **no se aplica el descuento del 50%**, porque no hay una revisión básica o completa previa.  \n\nEl precio de la revisión eléctrica, según el manual, es de **55 euros** (incluye diagnóstico del motor y sistema eléctrico).  \n\nNo hay piezas ni mano de obra adicional.  \n\nLa revisión eléctrica no incluye trabajo de mano de obra extra por el sistema eléctrico (no se cobra el suplemento de 0.25 horas, porque el trabajo ya está incluido en el servicio).  \n\nNo hay recargos ni servicios extra.  \n\nRESPUESTA: 55",
+    "acierta": false,
+    "importes": [
+     55.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6922,
+    "tokens_salida": 575
+   },
+   {
+    "id": "P06",
+    "esperada": 33.0,
+    "respuesta": "El trabajo consiste en cambiar las pastillas de freno de la rueda delantera de una bicicleta eléctrica (E-Montaña 29).\n\nSegún el manual del taller:\n\n- **Pieza a cambiar**: pastillas de freno (juego de una rueda)  \n  - Precio: 18 €  \n  - Norma del manual: \"cambiar pastillas de freno (una rueda)\"\n\n- **Mano de obra**:  \n  - Tiempo: 0.25 horas  \n  - Tarifa por hora: 30 €  \n  - Coste de mano de obra: 0.25 × 30 = 7.50 €  \n  - Norma del manual: \"cambiar pastillas de freno (una rueda)\"\n\nNo se aplica ningún descuento porque la bicicleta no fue comprada en Ciclos Norte, y no se está dentro del plazo de seis meses para la revisión gratuita. Además, no se aplica el recargo por urgencia ni el suplemento por ser una bicicleta eléctrica (porque no se menciona que sea urgente ni que se haga un diagnóstico eléctrico).\n\n**Desglose del presupuesto:**\n- 1 juego de pastillas de freno (rueda delantera): 18 €  \n- Mano de obra (0.25 horas): 7.50 €  \n\nRESPUESTA: 25.50",
+    "acierta": false,
+    "importes": [
+     25.5
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4852,
+    "tokens_salida": 365
+   },
+   {
+    "id": "P07",
+    "esperada": 60.0,
+    "respuesta": "El cliente tiene una bicicleta de carretera de otra tienda y necesita una reparación en 24 horas. Se deben cambiar la cubierta trasera y la cámara.\n\n**Desglose del presupuesto:**\n\n- Cambiar cámara: 0.25 horas de mano de obra a 30 €/hora → 0.25 × 30 = 7.50 €  \n  Norma del manual: \"cambiar cámara\" (0.25 horas)\n\n- Cambiar cubierta de carretera: 0.25 horas de mano de obra a 30 €/hora → 0.25 × 30 = 7.50 €  \n  Norma del manual: \"cambiar cubierta\" (0.25 horas)\n\n- Suplemento por bicicleta eléctrica: No aplica, ya que es una bici de carretera.  \n  (No se aplica el suplemento de 0.25 horas por sistema eléctrico)\n\n- Recargo por reparación urgente (24 horas): 20 % sobre la mano de obra total  \n  Mano de obra total: 0.25 + 0.25 = 0.50 horas → 0.50 × 30 = 15 €  \n  Recargo: 20 % de 15 € = 3 €\n\n- Piezas:  \n  - Cámara: 7 € (precio de la pieza)  \n  - Cubierta de carretera: 35 € (precio de la pieza)\n\n**Cálculo total:**\n\nMano de obra (sin recargo):  \n- Cambiar cámara: 7.50 €  \n- Cambiar cubierta: 7.50 €  \nTotal mano de obra: 15.00 €\n\nPiezas:  \n- Cámara: 7.00 €  \n- Cubierta de carretera: 35.00 €  \nTotal piezas: 42.00 €\n\nMano de obra con recargo (24 horas):  \n15.00 € × 1.20 = 18.00 €\n\n**Importe total:**  \n18.00 € (mano de obra con recargo) + 42.00 € (piezas) = 60.00 €\n\nRESPUESTA: 60.00",
+    "acierta": true,
+    "importes": [
+     60.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6885,
+    "tokens_salida": 631
+   },
+   {
+    "id": "P08",
+    "esperada": 37.0,
+    "respuesta": "El trabajo solicitado es **cambiar el cable de cambio** en una bici urbana que no es de la tienda.  \n\n### Desglose del presupuesto:\n\n- **Cambio de cable de cambio**:  \n  - Cantidad: 1  \n  - Tiempo: 0.5 horas  \n  - Tarifa por hora: 30 €  \n  - Coste de mano de obra: 0.5 × 30 = 15 €  \n  - Norma del manual: \"cambiar cable de cambio\" (0.5 horas)  \n\n- **Recogida y entrega a domicilio en Oviedo**:  \n  - Cantidad: 1  \n  - Coste: 10 € (por recogida y entrega)  \n  - Norma del manual: \"recogida y entrega a domicilio en el concejo de Oviedo: 10 euros\"  \n\n> No se aplica descuento por revisión gratuita ni garantía, ya que la bici no es de la tienda.  \n> No se aplica recargo por urgencia, ya que no se especifica.  \n> No se aplica suplemento por bici eléctrica, ya que es una bici urbana (no eléctrica).  \n\n**Total a pagar**:  \n15 € (mano de obra) + 10 € (recogida y entrega) = 25 €  \n\nRESPUESTA: 25",
+    "acierta": false,
+    "importes": [
+     25.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6853,
+    "tokens_salida": 399
+   },
+   {
+    "id": "P09",
+    "esperada": 199.0,
+    "respuesta": "El cliente no tiene historial en el taller, por lo que no se puede aplicar ninguna promoción ni descuento por revisión gratuita o garantía. La bici fue comprada en otro sitio, por lo que no se aplica la promoción de revisión gratuita de Ciclos Norte.\n\n**Desglose del presupuesto:**\n\n- Revisión completa: 75 € (según el manual, incluye centrado de ruedas y purgado de frenos hidráulicos)\n- Cambiar cadena de 12 velocidades: 45 € (precio de la pieza según el manual)\n- Cambiar piñón: 49 € (precio de la pieza según el manual)\n- Recogida y entrega a domicilio en Oviedo: 10 € (por ser fuera de la tienda)\n\n**Mano de obra:**\n- Revisión completa: ya incluye el tiempo de trabajo (no se cobra aparte)\n- Cambiar cadena: 0.5 horas × 30 €/hora = 15 €\n- Cambiar piñón: 0.5 horas × 30 €/hora = 15 €\n- Suplemento por bici eléctrica: no aplica (es de montaña)\n- Recogida y entrega: no se cobra mano de obra\n\n**Total de mano de obra:** 15 € + 15 € = 30 €\n\n**Total de piezas:** 45 € + 49 € = 94 €\n\n**Total del presupuesto:**  \n75 € (revisión completa) + 94 € (piezas) + 30 € (mano de obra) + 10 € (recogida y entrega) = 209 €\n\nRESPUESTA: 209",
+    "acierta": false,
+    "importes": [
+     209.0
+    ],
+    "llamadas": 4,
+    "tokens_entrada": 9484,
+    "tokens_salida": 500
+   },
+   {
+    "id": "P10",
+    "esperada": 75.0,
+    "respuesta": "El cliente no tiene historial en el taller, por lo que no se puede aplicar ninguna promoción de revisión gratuita ni descuentos por garantía. La bici es de otra tienda, por lo que no se aplica la promoción de revisión gratuita de Ciclos Norte.\n\nSe solicita una **revisión completa**, que incluye el purgado de los frenos hidráulicos. Según el manual:\n\n- **Revisión completa**: precio de 75 € (incluye centrado de ruedas y purgado de frenos hidráulicos).\n- **Purgado de frenos hidráulicos (dos ruedas)**: se aplica el tiempo de 0.5 horas por freno, por lo que para dos frenos es 0.5 × 2 = 1 hora de mano de obra.\n\nSin embargo, el servicio de revisión completa ya incluye el purgado de los frenos hidráulicos, por lo que **no se cobra aparte** el purgado de los frenos.\n\nPor tanto, no se añaden piezas ni mano de obra adicional.\n\n**Desglose del presupuesto:**\n\n- Revisión completa: 75 € (incluye purgado de frenos hidráulicos y centrado de ruedas)\n\nRESPUESTA: 75",
+    "acierta": true,
+    "importes": [
+     75.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6846,
+    "tokens_salida": 378
+   },
+   {
+    "id": "P11",
+    "esperada": 45.0,
+    "respuesta": "El trabajo que solicitas incluye:\n\n- Purgado de los dos frenos hidráulicos: 2 × 0.5 horas = 1 hora de mano de obra.  \n  Según el manual, el precio por hora es de 30 €, por lo que cuesta 1 × 30 = 30 €.  \n  Norma aplicada: \"purgar freno hidráulico (uno)\" → 0.5 horas.\n\n- Centrado de la rueda trasera: 0.5 horas de mano de obra.  \n  Norma aplicada: \"centrar rueda (una)\" → 0.5 horas.  \n  Coste: 0.5 × 30 = 15 €.\n\nNo se incluyen piezas, ya que no se han cambiado ninguna.\n\nTotal: 30 € + 15 € = 45 €.\n\nRESPUESTA: 45",
+    "acierta": true,
+    "importes": [
+     45.0
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4309,
+    "tokens_salida": 256
+   },
+   {
+    "id": "P12",
+    "esperada": 0.0,
+    "respuesta": "El cliente compró la E-Trekking el 1 de diciembre de 2025. Hoy es 8 de octubre de 2026, lo que significa que ha pasado más de 6 meses desde la entrega. Por lo tanto, la primera revisión básica es gratuita, y si se hace una revisión completa, se descuenta el precio de la básica.\n\nEl diagnóstico de batería indica que conserva el 64 % de su capacidad, lo que está **por debajo del 70 %**. Según el manual, si la batería conserva menos del 70 % de su capacidad, se sustituye **sin coste**. Además, como el diagnóstico se realiza en una visita, y la batería está fuera de la garantía (porque no conserva el 70 %), no se cobra el diagnóstico de batería.\n\nNo se requieren piezas ni mano de obra adicional, ya que el diagnóstico de batería es gratuito en este caso (porque está por debajo del 70 %), y no se hacen cambios.\n\nPor lo tanto, el presupuesto para esta visita es de **0 euros**.\n\nRESPUESTA: 0",
+    "acierta": true,
+    "importes": [
+     0.0
+    ],
+    "llamadas": 4,
+    "tokens_entrada": 9558,
+    "tokens_salida": 397
+   },
+   {
+    "id": "P13",
+    "esperada": 32.5,
+    "respuesta": "El diagnóstico de batería se realiza en una visita a una bicicleta eléctrica. Según el manual:\n\n- El diagnóstico de batería cuesta **25 euros** (incluye la medida de la capacidad que conserva la batería).\n- Si la batería conserva menos del 70 % de su capacidad, se sustituye sin coste, pero **solo se cobra el diagnóstico si la batería está bien (70 % o más)** o si la bicicleta está fuera de garantía.\n\nEl cliente compró la bicicleta el **15 de septiembre de 2024**. La garantía es de **24 meses** desde la entrega.\n\nCalculamos la fecha de vencimiento de la garantía:\n- Sumamos 24 meses a 15 de septiembre de 2024:  \n  15 de septiembre 2024 + 24 meses = **15 de marzo de 2026**.\n\nLa fecha de la visita es el **8 de octubre de 2026**, que está **fuera de la garantía** (porque es después de 15 de marzo de 2026).\n\nPor lo tanto, se aplica el diagnóstico de batería, y como la batería conserva el **61 %**, está fuera del umbral del 70 %, por lo que **se sustituye sin coste**.\n\nPero la pregunta es: **¿cuánto pago por esa visita, sin contar la batería nueva?**\n\nSolo se cobra el diagnóstico de batería si la batería está bien (70 % o más) o si está fuera de garantía. En este caso, está fuera de garantía, así que **sí se cobra el diagnóstico**.\n\nEl diagnóstico de batería cuesta **25 euros**.\n\nNo hay otras piezas ni mano de obra por el diagnóstico (no se cambia nada, solo se mide).\n\nRESPUESTA: 25",
+    "acierta": false,
+    "importes": [
+     25.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 7002,
+    "tokens_salida": 565
+   },
+   {
+    "id": "P14",
+    "esperada": 32.5,
+    "respuesta": "El cliente tiene una bicicleta eléctrica de otra tienda y desea saber el costo de una visita con diagnóstico de batería, ya que el diagnóstico indica que la batería conserva el 55 % de su capacidad.\n\nSegún el manual del taller:\n\n- El **diagnóstico de batería** tiene un precio fijo de **25 euros** (incluido en la ficha de tarifas).\n- Si la batería conserva menos del 70 % de su capacidad, se realiza el diagnóstico para saber si está en garantía o no. En este caso, como el diagnóstico dice que conserva el 55 %, **no está en garantía**.\n- El diagnóstico se cobra **solo si la batería está bien (70 % o más)** o si la bicicleta está fuera de garantía. En este caso, como está fuera de garantía (menos del 70 %), **sí se cobra el diagnóstico**.\n\nAdemás, como es una bicicleta eléctrica, se aplica un **suplemento de 0,25 horas de mano de obra** para desconectar y comprobar el sistema eléctrico. Este suplemento se cobra **siempre que se haga un trabajo en una eléctrica**, salvo si todo lo que se hace está cubierto por la garantía.\n\nSin embargo, en este caso, el cliente solo está haciendo un diagnóstico de batería, que no está cubierto por la garantía, por lo que se cobra:\n\n- Diagnóstico de batería: 25 €\n- Suplemento de mano de obra por ser una bicicleta eléctrica: 0,25 horas × 30 €/hora = 7,50 €\n\nTotal = 25 + 7,50 = 32,50 €\n\nDesglose:\n\n- Diagnóstico de batería: 1 vez (precio: 25 €)\n- Suplemento de mano de obra por bicicleta eléctrica: 0,25 horas (tarifa: 30 €/hora)\n\nRESPUESTA: 32.50",
+    "acierta": true,
+    "importes": [
+     32.5
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4876,
+    "tokens_salida": 530
+   },
+   {
+    "id": "P15",
+    "esperada": 44.0,
+    "respuesta": "El cliente compró la bicicleta el 3 de marzo de 2025. Hoy es 8 de octubre de 2026, lo que significa que han pasado 219 días desde la entrega.\n\nLa garantía es de 24 meses (288 días) desde la entrega. Como 219 días es menor que 288, la bicicleta está dentro de la garantía.\n\nSin embargo, la garantía **no cubre piezas de desgaste**, como la cadena. Aunque el cliente tenga derecho a la garantía, no se cubre el costo de cambiar la cadena por defecto de desgaste.\n\nPor lo tanto, **no se cambia gratis** la cadena por garantía. Se cobra el costo de cambiarla, según el manual.\n\nPieza a cambiar: cadena de 9 o 10 velocidades.  \nPrecio de la pieza: 29 €.  \nMano de obra: 0.5 horas a 30 €/hora = 15 €.  \nTotal: 29 + 15 = 44 €.\n\nRESPUESTA: 44",
+    "acierta": true,
+    "importes": [
+     44.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6952,
+    "tokens_salida": 356
+   },
+   {
+    "id": "P16",
+    "esperada": 93.0,
+    "respuesta": "Se ha comprado una bicicleta Gravel Ruta entregada el 12 de julio de 2026. La primera revisión gratuita se realizó el 10 de septiembre de 2026 (dentro de los seis meses siguientes a la entrega), lo que cumple con la promoción de revisión gratuita.  \n\nAhora se desea cambiar las dos cubiertas de montaña.  \n\n**Piezas:**  \n- Dos cubiertas de montaña: 2 × 39 € = 78 €  \n\n**Mano de obra:**  \n- Cambiar cubierta (una rueda): 0.25 horas × 30 €/hora = 7.50 €  \n- Como se cambian dos cubiertas, se aplica el tiempo de 0.25 horas por cada una:  \n  2 × 0.25 horas = 0.50 horas  \n  0.50 × 30 € = 15 €  \n\n**Descuento por revisión gratuita:**  \nLa revisión básica fue gratuita y se hizo en el mismo plazo de seis meses. Además, el cambio de piezas de desgaste (como las cubiertas) se realiza en la misma visita, por lo que se aplica un **50% de descuento en la mano de obra**.  \n\nDescuento en mano de obra:  \n50% de 15 € = 7.50 €  \nMano de obra con descuento: 15 € - 7.50 € = 7.50 €  \n\n**Total:**  \n- Piezas: 78 €  \n- Mano de obra (con descuento): 7.50 €  \nTotal = 78 + 7.50 = 85.50 €  \n\nRESPUESTA: 85.50",
+    "acierta": false,
+    "importes": [
+     85.5
+    ],
+    "llamadas": 4,
+    "tokens_entrada": 9552,
+    "tokens_salida": 537
+   },
+   {
+    "id": "P17",
+    "esperada": 65.0,
+    "respuesta": "El cliente compró la bicicleta el 25 de mayo de 2026. Hoy es 8 de octubre de 2026, por lo que ya ha pasado más de seis meses desde la entrega. Por lo tanto, la primera revisión básica **no es gratuita**, ya que la promoción solo aplica en los seis meses siguientes a la entrega.\n\nEl cliente desea:\n- Hacer una **revisión básica**.\n- Cambiar **dos cámaras**.\n- Cambiar las **pastillas de freno de las dos ruedas**.\n\n### Desglose del presupuesto:\n\n1. **Revisión básica**  \n   - Cantidad: 1  \n   - Norma del manual: \"revisión básica\" (precio: 35 €)  \n\n2. **Cambio de cámara (dos cámaras)**  \n   - Cantidad: 2  \n   - Norma del manual: \"cambiar cámara\" (precio: 7 € por cámara)  \n   - Total: 2 × 7 = 14 €  \n\n3. **Cambio de pastillas de freno (una rueda)**  \n   - Cantidad: 2 (una para cada rueda)  \n   - Norma del manual: \"cambiar pastillas de freno (una rueda)\" (precio: 18 € por juego)  \n   - Total: 2 × 18 = 36 €  \n\n### Mano de obra:\n- La revisión básica incluye ajuste de cambios, frenos, engrase de transmisión, presión y apriete de tornillos.  \n- El cambio de cámaras y pastillas de freno requiere mano de obra.  \n- Según el manual:  \n  - Cambiar cámara: 0.25 horas  \n  - Cambiar pastillas de freno (una rueda): 0.25 horas  \n\nMano de obra total:  \n- 2 cámaras × 0.25 h = 0.50 h  \n- 2 pastillas × 0.25 h = 0.50 h  \n- Total de horas: 1.00 h  \n- Tarifa por hora: 30 €  \n- Mano de obra: 1.00 × 30 = 30 €  \n\n### Total del presupuesto:\n- Revisión básica: 35 €  \n- Cámaras: 14 €  \n- Pastillas de freno: 36 €  \n- Mano de obra: 30 €  \n- **Total: 35 + 14 + 36 + 30 = 115 €**\n\nNo hay recargos ni servicios extra, ya que no se trata de una reparación urgente ni de una",
+    "acierta": false,
+    "importes": [
+     null
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6964,
+    "tokens_salida": 707
+   },
+   {
+    "id": "P18",
+    "esperada": 135.0,
+    "respuesta": "El cliente compró la bicicleta el 30 de marzo de 2026. La revisión básica es gratuita en los seis meses siguientes a la entrega, y como la revisión completa incluye la revisión básica, se aplica el descuento. El plazo de seis meses termina el 26 de septiembre de 2026, y como hoy es 8 de octubre de 2026, ya ha pasado ese plazo. Por lo tanto, no se aplica el descuento por revisión básica.\n\nSe realiza una **revisión completa**, que cuesta 75 € según el manual. Además, se cambia la **cadena de 11 velocidades**, que cuesta 45 € según el manual.\n\nLa revisión completa ya incluye el centrado de las ruedas y el purgado de los frenos hidráulicos, por lo que no se cobra más por esos trabajos.\n\nNo se aplica ningún recargo porque no se trata de una reparación urgente ni de una bicicleta eléctrica.\n\nDesglose del presupuesto:\n\n- Revisión completa: 75 € (norma: revisión completa)\n- Cambiar cadena de 11 velocidades: 45 € (norma: cambiar cadena)\n\nRESPUESTA: 120",
+    "acierta": false,
+    "importes": [
+     120.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6940,
+    "tokens_salida": 392
+   },
+   {
+    "id": "P19",
+    "esperada": 127.5,
+    "respuesta": "El cliente tiene una bicicleta eléctrica (E-Urbana 400) y desea realizar una **revisión eléctrica** y **cambiar las dos cubiertas**.\n\n### Desglose del presupuesto:\n\n1. **Revisión eléctrica**  \n   - Precio según el manual: 55 €  \n   - Incluye diagnóstico del motor y sistema eléctrico.  \n   - Aplica el servicio completo, no se cobra mano de obra aparte.\n\n2. **Cambio de cubiertas**  \n   - Se necesitan **dos cubiertas** (urbana).  \n   - Precio por cubierta urbana: 25 €  \n   - Total por dos cubiertas: 2 × 25 € = 50 €  \n   - Según el manual, el trabajo de \"cambiar cubierta\" lleva 0.25 horas de mano de obra.  \n   - Mano de obra por cambio de cubierta: 0.25 horas × 30 €/hora = 7.5 € por cubierta  \n   - Total por dos cubiertas: 2 × 7.5 € = 15 €  \n\n   > Nota: Como la bicicleta no es de Ciclos Norte, no se aplica el descuento de la primera revisión gratuita ni la garantía.  \n   > El cambio de cubierta es una pieza de desgaste, por lo que se cobra la pieza y la mano de obra.\n\n### Total del presupuesto:\n- Revisión eléctrica: 55 €  \n- Dos cubiertas (piezas): 50 €  \n- Mano de obra por dos cubiertas: 15 €  \n- **Total: 55 + 50 + 15 = 120 €**\n\nAdemás, como se trata de una bicicleta eléctrica, se aplica un **suplemento de 0.25 horas de mano de obra** para desconectar y comprobar el sistema eléctrico.  \n- Suplemento: 0.25 horas × 30 € = 7.5 €  \n\n### Total final:\n120 € + 7.5 € = **127.50 €**\n\nRESPUESTA: 127.50",
+    "acierta": true,
+    "importes": [
+     127.5
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4854,
+    "tokens_salida": 549
+   },
+   {
+    "id": "P20",
+    "esperada": 102.5,
+    "respuesta": "El cliente quiere una revisión básica y cambiar la cadena de 11 velocidades en su E-Montaña 29, que no compró en Ciclos Norte.\n\n**Desglose del presupuesto:**\n\n- Revisión básica: 35 € (según el manual, incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos)\n- Cambiar cadena de 11 velocidades: 45 € (precio de la pieza según el manual)\n- Mano de obra para cambiar cadena: 0.5 horas × 30 €/hora = 15 €\n- Suplemento por ser bicicleta eléctrica: 0.25 horas × 30 €/hora = 7.5 € (por desconectar y comprobar el sistema eléctrico)\n- Recogida y entrega a domicilio en Oviedo: 10 € (porque el presupuesto sin recogida es de 35 + 45 + 15 + 7.5 = 102.5 €, que supera los 100 €, por lo que es gratis)\n\n**Total:**\n35 € (revisión básica) + 45 € (cadena) + 15 € (mano de obra cadena) + 7.5 € (suplemento eléctrico) = 102.5 €\n\nEl cliente no está en la promoción de revisión gratuita (porque compró fuera de la tienda), así que no hay descuentos.\n\nRESPUESTA: 102.5",
+    "acierta": true,
+    "importes": [
+     102.5
+    ],
+    "llamadas": 4,
+    "tokens_entrada": 9506,
+    "tokens_salida": 470
+   },
+   {
+    "id": "P21",
+    "esperada": 63.0,
+    "respuesta": "El cliente tiene una bici urbana de otra tienda y necesita una revisión básica y cambiar el cable de freno trasero, con urgencia (24 horas).\n\n**Desglose del presupuesto:**\n\n- Revisión básica: 35 € (servicio incluido en el manual, no se cobra aparte por el trabajo suelto)\n- Cambiar cable de freno trasero: 10 € (pieza según el manual) + 0.5 horas de mano de obra a 30 €/hora = 15 €\n- Recargo por reparación urgente (24 horas): 20 % sobre la mano de obra del trabajo suelto (solo la mano de obra, no las piezas)\n\nMano de obra del trabajo suelto (cambiar cable de freno): 0.5 horas × 30 € = 15 €  \nRecargo urgente: 20 % de 15 € = 3 €  \nMano de obra total con recargo: 15 € + 3 € = 18 €  \nPieza: 10 €  \nTotal de trabajo suelto: 10 € + 18 € = 28 €  \nServicio (revisión básica): 35 €  \nTotal: 35 € + 28 € = 63 €\n\nRESPUESTA: 63",
+    "acierta": true,
+    "importes": [
+     63.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6852,
+    "tokens_salida": 406
+   },
+   {
+    "id": "P22",
+    "esperada": 10.0,
+    "respuesta": "Desglose del presupuesto:\n\n- Revisión básica: 1 unidad (norma: revisión básica, precio 35 €)  \n- Recogida y entrega a domicilio en Oviedo: 1 unidad (norma: recogida y entrega, 10 €)  \n\nRESPUESTA: 45",
+    "acierta": false,
+    "importes": [
+     45.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 7010,
+    "tokens_salida": 182
+   },
+   {
+    "id": "P23",
+    "esperada": 174.0,
+    "respuesta": "- Dos cubiertas de carretera: 2 × 35 € = 70 €  \n- Dos cámaras: 2 × 7 € = 14 €  \n- Cadena de 11 velocidades: 45 €  \n\nMano de obra:  \n- Cambiar cubierta (2 veces): 2 × 0.25 horas = 0.5 horas  \n- Cambiar cámara (2 veces): 2 × 0.25 horas = 0.5 horas  \n- Cambiar cadena: 0.5 horas  \n\nTotal de horas de mano de obra: 0.5 + 0.5 + 0.5 = 1.5 horas  \nTarifa por hora: 30 €  \nMano de obra: 1.5 × 30 € = 45 €  \n\nTotal del presupuesto: 70 + 14 + 45 + 45 = 174 €  \n\nRESPUESTA: 174",
+    "acierta": true,
+    "importes": [
+     174.0
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4312,
+    "tokens_salida": 274
+   },
+   {
+    "id": "P24",
+    "esperada": 40.0,
+    "respuesta": "El cliente compró la bicicleta el 8 de agosto de 2026, y hoy es el 8 de octubre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre 8 de agosto y 8 de octubre: 61 días.\n\nComo el plazo para la primera revisión gratuita es de 6 meses (180 días), y 61 días es menor que 180, la revisión básica es gratuita si se hace en este plazo. Sin embargo, el cliente quiere una **revisión completa**, que incluye:\n\n- Centrado de las dos ruedas  \n- Purgado de los frenos hidráulicos  \n\nEste servicio ya está incluido en la **revisión completa**, por lo que no se cobra aparte por estos trabajos.\n\nAdemás, como se realiza en el plazo de seis meses, y el cliente hace una revisión completa (no básica), **no se aplica el descuento del 50% en la mano de obra** para cambiar piezas de desgaste, porque la revisión básica no es gratuita en este caso (se hace completa). Solo se aplica el descuento si se hace una revisión básica gratuita o completa con descuento en el mismo plazo.\n\nNo se mencionan cambios de piezas, por lo que no se incluyen piezas.\n\n**Mano de obra:**\n- Revisión completa: incluye centrado de ruedas y purgado de frenos → no se cobra aparte.\n- No se cobra mano de obra adicional por estos trabajos porque están incluidos.\n\n**Piezas:** No se cambian piezas.\n\n**Servicio:** Revisión completa → precio de 75 € (incluye centrado y purgado).\n\nNo hay recargos ni servicios extra (no es urgente, no hay entrega a domicilio, no es eléctrica).\n\nRESPUESTA: 75",
+    "acierta": false,
+    "importes": [
+     75.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6953,
+    "tokens_salida": 526
+   },
+   {
+    "id": "P25",
+    "esperada": 114.0,
+    "respuesta": "El cliente tiene una bicicleta de montaña (Montaña 27 Sport) y necesita que se cambien la cadena y el piñón en 24 horas. Como es una reparación urgente, se aplica un recargo del 20 % sobre la mano de obra.\n\n### Desglose del presupuesto:\n\n- **Cambio de cadena (10 velocidades)**:\n  - Pieza: cadena de 9 o 10 velocidades → precio: 29 €\n  - Tiempo: 0.5 horas → mano de obra: 0.5 × 30 € = 15 €\n\n- **Cambio de piñón**:\n  - Pieza: piñón → precio: 49 €\n  - Tiempo: 0.5 horas → mano de obra: 0.5 × 30 € = 15 €\n\n- **Mano de obra total (sin recargo)**: 15 € + 15 € = 30 €  \n  - Recargo por reparación urgente (20 %): 30 € × 0.20 = 6 €  \n  - Mano de obra con recargo: 30 € + 6 € = 36 €\n\n- **Piezas totales**: 29 € + 49 € = 78 €\n\n- **Total del presupuesto (mano de obra + piezas)**: 36 € + 78 € = 114 €\n\nRESPUESTA: 114",
+    "acierta": true,
+    "importes": [
+     114.0
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4880,
+    "tokens_salida": 374
+   },
+   {
+    "id": "P26",
+    "esperada": 100.0,
+    "respuesta": "El cliente compró la bicicleta el 6 de abril de 2026. Hoy es el 8 de octubre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre el 6 de abril y el 8 de octubre: 185 días.\n\nComo el plazo de la primera revisión gratuita es de 6 meses (180 días), y hoy ya han pasado 185 días, el cliente ya ha superado ese plazo. Por tanto, la **revisión básica no es gratuita** y se cobra su precio completo.\n\n### Desglose del presupuesto:\n\n- **Revisión básica**: 35 € (según el manual, incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos).  \n- **Cambio de dos cubiertas urbanas**: 2 × 25 € = 50 € (precio de la pieza según el manual).  \n\nNo se aplica el descuento del 50 % por estar dentro del plazo de seis meses, ya que ya ha pasado.  \nNo se aplica el recargo por urgencia ni por entrega, ya que no se menciona.  \nNo se aplica el suplemento para bicicletas eléctricas, ya que no se especifica que sea eléctrica (la bicicleta es infantil, no eléctrica).  \n\n### Mano de obra:\n- La revisión básica ya incluye el tiempo de trabajo (no se cobra aparte).  \n- El cambio de cubiertas: 2 × 0.25 horas = 0.5 horas.  \n- Mano de obra: 0.5 horas × 30 €/hora = 15 €.\n\n### Total:\n- Revisión básica: 35 €  \n- Mano de obra (cambio de cubiertas): 15 €  \n- Piezas (cubiertas): 50 €  \n**Total = 35 + 15 + 50 = 100 €**\n\nRESPUESTA: 100",
+    "acierta": true,
+    "importes": [
+     100.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6922,
+    "tokens_salida": 570
+   },
+   {
+    "id": "P27",
+    "esperada": 58.5,
+    "respuesta": "El cliente compró una E-Urbana 400 entregada el 15 de marzo de 2026. Hoy es 8 de octubre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre 15 de marzo y 8 de octubre: 207 días.\n\nComo 207 días > 180 días, ya ha pasado el plazo de seis meses para la primera revisión gratuita. Por lo tanto, no se aplica el descuento en la revisión básica ni en la mano de obra para piezas de desgaste.\n\nEl trabajo solicitado es cambiar las pastillas de freno de las dos ruedas.\n\n- Pieza: pastillas de freno (juego de una rueda) → precio: 18 €\n- Cantidad: 2 ruedas → 2 × 18 € = 36 €\n\nMano de obra:\n- Cambiar pastillas de freno (una rueda): 0.25 horas por rueda\n- 2 ruedas → 2 × 0.25 = 0.5 horas\n- Tarifa por hora: 30 €\n- Mano de obra: 0.5 × 30 = 15 €\n\nNo hay servicio ni recargos, ya que se trata de un trabajo suelto.\n\nTotal: 36 € (piezas) + 15 € (mano de obra) = 51 €\n\nRESPUESTA: 51",
+    "acierta": false,
+    "importes": [
+     51.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6919,
+    "tokens_salida": 445
+   },
+   {
+    "id": "P28",
+    "esperada": 24.5,
+    "respuesta": "El cliente no tiene historial en el taller, por lo que no se puede aplicar ningún descuento por garantía ni revisión previa.\n\nTrabajo solicitado: cambiar la cámara de la rueda trasera.\n\n- Cámara de rueda trasera: 1 unidad, precio en ficha: 7 €  \n- Mano de obra: 0.25 horas, tarifa por hora: 30 € → 0.25 × 30 = 7.50 €  \n- Recogida y entrega a domicilio en Oviedo: 10 € (porque no se supera el umbral de 100 € sin contar esta parte)\n\nTotal:  \n7 € (cámara) + 7.50 € (mano de obra) + 10 € (recogida y entrega) = 24.50 €\n\nRESPUESTA: 24.50",
+    "acierta": true,
+    "importes": [
+     24.5
+    ],
+    "llamadas": 4,
+    "tokens_entrada": 9528,
+    "tokens_salida": 314
+   },
+   {
+    "id": "P29",
+    "esperada": 75.0,
+    "respuesta": "El cliente compró una Junior 24 el 22 de julio de 2026. La primera revisión básica fue gratuita, y se hizo dentro del plazo de seis meses (hasta el 22 de enero de 2027). Por lo tanto, la revisión completa que se solicita ahora tiene un descuento en la mano de obra, ya que se realiza en la misma visita que la primera revisión gratuita.\n\nLa revisión completa incluye:\n- Revisión básica (ya incluida en el servicio)\n- Centrado de las dos ruedas\n- Purgado de los frenos hidráulicos\n\nSegún el manual, el servicio de revisión completa cuesta 75 euros. Como se realiza en la misma visita que la primera revisión gratuita, la mano de obra está sujeta al descuento del 50% (aplicable solo para mano de obra de cambio de piezas de desgaste, pero en este caso, el servicio completo ya incluye trabajos de mano de obra como el centrado y el purgado, que no son piezas de desgaste).\n\nSin embargo, el servicio de revisión completa ya está definido como un precio fijo de 75 euros, que incluye todos los trabajos mencionados. No se cobra aparte por la mano de obra de estos trabajos, ya que forman parte del servicio.\n\nNo se necesitan piezas nuevas, ni se cambian piezas de desgaste.\n\nPor lo tanto, el presupuesto es solo el precio del servicio de revisión completa.\n\nRESPUESTA: 75",
+    "acierta": true,
+    "importes": [
+     75.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6985,
+    "tokens_salida": 450
+   },
+   {
+    "id": "P30",
+    "esperada": 77.0,
+    "respuesta": "El cliente compró la bicicleta el 9 de septiembre de 2026 y hoy es 8 de octubre de 2026. Calculamos los días entre esas fechas:\n\n- Días entre 9 de septiembre y 8 de octubre: 29 días.\n\nComo la primera revisión básica es gratuita en los seis meses siguientes a la entrega, y 29 días es menor que 180 días, se aplica la promoción. La revisión completa se puede hacer con descuento en la mano de obra de las piezas de desgaste si se hace en la misma visita que la primera revisión básica (que es gratuita).\n\nSin embargo, en este caso, el cliente está haciendo una **revisión completa** (servicio), y además quiere cambiar el **cable de cambio** y el **cable de freno delantero** (piezas de desgaste).\n\n### Desglose del presupuesto:\n\n1. **Revisión completa** (servicio): 75 €  \n   → Incluye centrado de ruedas y purgado de frenos hidráulicos.  \n   → No se cobra aparte la mano de obra por este servicio.\n\n2. **Cambio de cable de cambio** (pieza):  \n   - Pieza: cable de cambio con funda  \n   - Precio en ficha: 12 €  \n   - Tiempo: 0.5 horas  \n   - Como se hace en la misma visita que la revisión básica (gratuita), se aplica el **50% de descuento en la mano de obra** para piezas de desgaste.  \n   - Mano de obra: 0.5 horas × 30 €/hora × 50% = 7.50 €  \n   - Pieza: 12 €  \n   → Total para este trabajo: 12 + 7.50 = 19.50 €\n\n3. **Cambio de cable de freno delantero** (pieza):  \n   - Pieza: cable de freno con funda  \n   - Precio en ficha: 10 €  \n   - Tiempo: 0.5 horas  \n   - Mano de obra con descuento: 0.5 × 30 × 50% = 7.50 €  \n   → Total para este trabajo: 10 + 7.50 = 17.50 €\n\n### Total del presupuesto:\n- Revisión completa: 75 €  \n- Cambio de cable de cambio: 19.50 €  \n- Cambio de cable de freno: 17.50 €  \n→ Suma total: 75 + 19.5",
+    "acierta": false,
+    "importes": [
+     null
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6941,
+    "tokens_salida": 707
+   }
+  ]
+ },
+ "una · desglose completo · semilla 1": {
+  "resumen": {
+   "casos": 30,
+   "aciertos": 17,
+   "llamadas": 3.03,
+   "tokens": 225949
+  },
+  "filas": [
+   {
+    "id": "P01",
+    "esperada": 86.0,
+    "respuesta": "El cliente compró la bicicleta fuera de Ciclos Norte. La revisión básica no es gratuita, ya que no se realizó en los seis meses siguientes a la entrega. La fecha de entrega se estima como 11 de abril de 2026 (por el cálculo de los 180 días entre el 11 de abril y el 8 de octubre de 2026), y el cliente hace la visita el 8 de octubre de 2026, por lo que está fuera del plazo de seis meses (180 días) para la revisión gratuita.\n\n**Desglose del presupuesto:**\n\n- Revisión básica: 35 € (según el manual, incluye ajuste de cambios y frenos, engrase de transmisión, presión y apriete de tornillos)\n- Cambiar pastillas de freno (una rueda): 18 € (precio de la pieza)\n- Cambiar pastillas de freno (otra rueda): 18 € (precio de la pieza)\n\n**Mano de obra:**\n\n- Cambiar pastillas de freno (una rueda): 0.25 horas × 30 €/hora = 7.50 €\n- Cambiar pastillas de freno (otra rueda): 0.25 horas × 30 €/hora = 7.50 €\n\n**Total:**\n35.00 + 18.00 + 18.00 + 7.50 + 7.50 = 86.00 €\n\nRESPUESTA: 86.00",
+    "acierta": true,
+    "importes": [
+     86.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6883,
+    "tokens_salida": 473
+   },
+   {
+    "id": "P02",
+    "esperada": 36.5,
+    "respuesta": "El cliente no tiene historial registrado, por lo que no se puede verificar si ya ha hecho una revisión en el plazo de seis meses.\n\n### Desglose del presupuesto:\n\n- **Revisión básica**: 35 € (incluye ajuste de cambios, frenos, engrase de la transmisión, presión y apriete de tornillos).  \n  → Se aplica porque es la primera revisión en los seis meses siguientes a la entrega.  \n  → **No se cobra el servicio**, ya que es gratuito según la promoción.\n\n- **Cambio de cadena (9 velocidades)**:  \n  - Pieza: cadena de 9 o 10 velocidades → 29 €  \n  - Mano de obra: 0.5 horas × 30 €/hora = 15 €  \n  → Total para la pieza y la mano de obra: 29 + 15 = 44 €  \n\n- **Revisión eléctrica**: no se aplica, ya que la bicicleta es urbana y no eléctrica.\n\n- **Descuento por revisión básica gratuita**:  \n  → La mano de obra para cambiar la cadena se aplica con el **50% de descuento** porque se hace en la misma visita que la revisión básica gratuita.  \n  → Descuento: 50% de 15 € = 7.50 €  \n  → Mano de obra con descuento: 15 - 7.50 = 7.50 €  \n\n### Total con descuento:\n- Pieza: 29 €  \n- Mano de obra (descuento aplicado): 7.50 €  \n→ Total = 29 + 7.50 = 36.50 €  \n\nRESPUESTA: 36.50",
+    "acierta": true,
+    "importes": [
+     36.5
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 7032,
+    "tokens_salida": 526
+   },
+   {
+    "id": "P03",
+    "esperada": 125.5,
+    "respuesta": "Desglose del presupuesto:\n\n- Revisión completa: 75 € (norma: revisión completa incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos, centrado de las dos ruedas y purgado de los frenos hidráulicos)\n- Dos cubiertas de montaña: 2 × 39 € = 78 € (norma: precio de pieza cubierta de montaña)\n\nNo se aplica descuento por revisión gratuita ni por garantía, ya que no se ha realizado ninguna revisión en el plazo de seis meses (la fecha de entrega fue el 2 de junio de 2026 y hoy es el 8 de octubre de 2026, lo que corresponde a 128 días, por debajo de 180 días). No se aplica recargo por urgencia ni por electricidad, ya que se trata de una bicicleta de montaña.\n\nRESPUESTA: 228",
+    "acierta": false,
+    "importes": [
+     228.0
+    ],
+    "llamadas": 4,
+    "tokens_entrada": 9716,
+    "tokens_salida": 390
+   },
+   {
+    "id": "P04",
+    "esperada": 35.0,
+    "respuesta": "La fecha de compra fue el 10 de enero de 2026. El plazo de seis meses para la primera revisión básica gratuita es hasta el 9 de julio de 2026. Como hoy es 8 de octubre de 2026, ya ha pasado ese plazo.\n\nPor lo tanto, la revisión básica no es gratuita y se cobra el precio indicado en el manual.\n\n**Desglose del presupuesto:**\n\n- Revisión básica: 35 € (según el manual, incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos)\n\nNo se incluyen piezas ni mano de obra adicional, ya que se trata solo de una revisión básica.\n\nRESPUESTA: 35",
+    "acierta": true,
+    "importes": [
+     35.0
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4324,
+    "tokens_salida": 234
+   },
+   {
+    "id": "P05",
+    "esperada": 62.5,
+    "respuesta": "El cliente compró la E-Urbana 600 el 5 de mayo de 2026 y desea hacer la revisión eléctrica el 8 de octubre de 2026.\n\nPrimero, verificamos si se aplica la promoción de revisión gratuita:  \n- La promoción de revisión básica o completa gratuita se aplica en los 6 meses siguientes a la entrega.  \n- El plazo es de 6 meses, es decir, hasta el 5 de noviembre de 2026 (5 de mayo + 180 días = 5 de noviembre de 2026).  \n- El 8 de octubre de 2026 está dentro de este plazo.  \n\nSin embargo, la promoción **no aplica a la revisión eléctrica**, ya que se especifica que \"la revisión eléctrica no entra en esta promoción\".  \n\nPor lo tanto, se cobra el precio completo de la revisión eléctrica según el manual:  \n- Revisión eléctrica: 55 € (incluye diagnóstico del motor y sistema eléctrico).  \n\nNo se necesitan piezas ni mano de obra adicional, ya que la revisión eléctrica es un servicio completo.  \n\nNo hay recargos ni suplementos por ser una bicicleta eléctrica en este caso, porque el servicio ya incluye el diagnóstico y comprobación del sistema eléctrico.  \n\nRESPUESTA: 55",
+    "acierta": false,
+    "importes": [
+     55.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6922,
+    "tokens_salida": 437
+   },
+   {
+    "id": "P06",
+    "esperada": 33.0,
+    "respuesta": "El trabajo consiste en cambiar las pastillas de freno de la rueda delantera de una bicicleta eléctrica (E-Montaña 29).  \n\n**Piezas:**  \n- 1 juego de pastillas de freno (rueda delantera): 18 €  \n\n**Mano de obra:**  \n- Cambiar pastillas de freno (una rueda): 0.25 horas  \n- Tarifa por hora: 30 €  \n- Mano de obra: 0.25 × 30 = 7.50 €  \n\n**Suplemento por bicicleta eléctrica:**  \n- Se aplica un suplemento de 0.25 horas de mano de obra para desconectar y comprobar el sistema eléctrico.  \n- Suplemento: 0.25 × 30 = 7.50 €  \n\n**Total:**  \n18 € (piezas) + 7.50 € (mano de obra del cambio) + 7.50 € (suplemento eléctrico) = 33.00 €  \n\nRESPUESTA: 33.00",
+    "acierta": true,
+    "importes": [
+     33.0
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4852,
+    "tokens_salida": 294
+   },
+   {
+    "id": "P07",
+    "esperada": 60.0,
+    "respuesta": "El cliente tiene una bici de carretera de otra tienda y necesita una reparación en 24 horas: cambio de cubierta trasera y cámara.\n\n**Desglose del presupuesto:**\n\n- Cambiar cámara: 0.25 horas de mano de obra (según el manual, 0.25 horas por cambiar cámara)  \n  → 0.25 × 30 € = 7.50 €  \n- Cambiar cubierta de carretera: 0.25 horas de mano de obra (según el manual, 0.25 horas por cambiar cubierta)  \n  → 0.25 × 30 € = 7.50 €  \n- Pieza: cubierta de carretera (35 €)  \n- Pieza: cámara (7 €)  \n- Recargo por reparación urgente (24 horas): 20 % sobre la mano de obra total  \n  → Mano de obra total: 0.5 × 30 = 15 € → 15 × 1.20 = 18 € recargo  \n\n**Cálculo total:**\n\nMano de obra:  \n- Cambiar cámara: 7.50 €  \n- Cambiar cubierta: 7.50 €  \n→ Total mano de obra: 15.00 €  \n\nPiezas:  \n- Cubierta de carretera: 35.00 €  \n- Cámara: 7.00 €  \n→ Total piezas: 42.00 €  \n\nMano de obra con recargo:  \n- 15.00 € × 1.20 = 18.00 €  \n\n**Total del presupuesto:**  \n15.00 € (mano de obra) + 42.00 € (piezas) + 18.00 € (recargo) = 75.00 €  \n\nRESPUESTA: 75.00",
+    "acierta": false,
+    "importes": [
+     75.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6878,
+    "tokens_salida": 543
+   },
+   {
+    "id": "P08",
+    "esperada": 37.0,
+    "respuesta": "El trabajo es cambiar el cable de cambio de una bici urbana, que no es de la tienda. No hay revisión ni garantía aplicable, ya que no es una bicicleta de la tienda y no se indica que esté en garantía.\n\nDesglose del presupuesto:\n\n- 1 cable de cambio con funda (cantidad: 1) → precio según manual: 12 €  \n- Mano de obra: 0.5 horas de trabajo (por el cambio de cable de cambio) → tarifa por hora: 30 € → 0.5 × 30 = 15 €  \n- Recogida y entrega a domicilio en Oviedo: 10 € (se aplica porque no se indica que el presupuesto supere los 100 €, por lo que se cobra)\n\nNo hay descuentos ni recargos aplicables, ya que no se trata de una bicicleta de la tienda en período de promoción, ni se ha indicado que sea una reparación urgente.\n\nRESPUESTA: 37",
+    "acierta": true,
+    "importes": [
+     37.0
+    ],
+    "llamadas": 4,
+    "tokens_entrada": 9474,
+    "tokens_salida": 368
+   },
+   {
+    "id": "P09",
+    "esperada": 199.0,
+    "respuesta": "El cliente compró la bici en otro sitio, por lo que no tiene derecho a la revisión básica gratuita ni a descuentos por garantía. Se realiza una revisión completa, que incluye el centrado de las ruedas y el purgado de los frenos hidráulicos, pero no las piezas.\n\nTrabajos y piezas a realizar:\n\n- Revisión completa: 75 € (según el manual, incluye centrado y purgado de frenos)\n- Cambiar cadena de 12 velocidades: 1 hora de mano de obra a 30 €/hora = 30 €, más precio de la pieza: 45 €\n- Cambiar piñón: 0.5 horas de mano de obra a 30 €/hora = 15 €, más precio de la pieza: 49 €\n\nMano de obra total:\n- Revisión completa: no se cobra aparte (ya está incluido en el servicio)\n- Cambiar cadena: 0.5 horas = 30 × 0.5 = 15 €\n- Cambiar piñón: 0.5 horas = 30 × 0.5 = 15 €\n- Bicicleta de montaña: no es eléctrica, por lo que no se cobra el suplemento de 0.25 horas de mano de obra\n\nPiezas:\n- Cadena de 12 velocidades: 45 €\n- Piñón: 49 €\n\nTotal de piezas: 45 + 49 = 94 €  \nTotal de mano de obra: 15 + 15 = 30 €  \nServicio (revisión completa): 75 €  \n\nSuma total: 75 + 94 + 30 = 199 €  \n\nRecogida y entrega a domicilio en Oviedo: 10 € (porque el presupuesto sin contar recogida es de 199 €, que supera los 100 €, por lo que es gratis)\n\nNo hay recargo por urgencia ni por otro servicio.\n\nRESPUESTA: 199",
+    "acierta": true,
+    "importes": [
+     199.0
+    ],
+    "llamadas": 4,
+    "tokens_entrada": 9474,
+    "tokens_salida": 586
+   },
+   {
+    "id": "P10",
+    "esperada": 75.0,
+    "respuesta": "El cliente no tiene historial en el taller, por lo que no se puede aplicar ninguna promoción de revisión gratuita ni descuentos por garantía.\n\nSe realiza una **revisión completa**, que incluye el purgado de los frenos hidráulicos y el centrado de las ruedas. Según el manual:\n\n- **Revisión completa**: precio de 75 € (incluye purgado de frenos hidráulicos y centrado de ruedas).\n- Se pide además el purgado de los dos frenos hidráulicos. El trabajo de purgar un freno hidráulico cuesta 0.5 horas de mano de obra.  \n  - Por lo tanto, para dos frenos: 2 × 0.5 = 1 hora de mano de obra.\n  - Tarifa por hora: 30 € → 1 × 30 = 30 €.\n\nNo se cobra el servicio de purgar frenos como trabajo adicional porque ya está incluido en la revisión completa. Sin embargo, el cliente pide específicamente que se purguen los frenos, por lo que se debe considerar que este trabajo ya está incluido en la revisión completa, y no se cobra nuevamente.\n\nPor tanto, el presupuesto es solo el de la **revisión completa**, ya que el purgado de los frenos hidráulicos es parte del servicio.\n\n**Desglose:**\n- Revisión completa: 75 € (norma: \"incluye centrado de las dos ruedas y purgado de los frenos hidráulicos\")\n\nRESPUESTA: 75",
+    "acierta": true,
+    "importes": [
+     75.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6846,
+    "tokens_salida": 445
+   },
+   {
+    "id": "P11",
+    "esperada": 45.0,
+    "respuesta": "- Purgado de frenos hidráulicos (uno): 0.5 horas a 30 €/hora = 15 € (norma: purgar freno hidráulico (uno))  \n- Centrado de rueda trasera: 0.5 horas a 30 €/hora = 15 € (norma: centrar rueda (una))  \n\nRESPUESTA: 30",
+    "acierta": false,
+    "importes": [
+     30.0
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4309,
+    "tokens_salida": 147
+   },
+   {
+    "id": "P12",
+    "esperada": 0.0,
+    "respuesta": "El cliente compró la E-Trekking el 1 de diciembre de 2025. Hoy es 8 de octubre de 2026. Calculamos los días entre ambas fechas: desde el 1 de diciembre de 2025 hasta el 8 de octubre de 2026 son 311 días. Esto significa que ya han pasado más de 6 meses (6 meses = 180 días), por lo que la promoción de revisión básica gratuita (si se hace en los 6 meses siguientes a la entrega) ya no aplica.\n\nEl diagnóstico de batería dice que conserva el 64 % de su capacidad. Como esta capacidad es menor del 70 %, la batería está fuera de garantía. Según el manual, se hace un diagnóstico de batería solo si la batería está bien (70 % o más) o si está fuera de garantía. En este caso, se realiza el diagnóstico porque está fuera de garantía.\n\nEl diagnóstico de batería tiene un precio de 25 euros (según el manual). No hay otras piezas ni trabajos adicionales por hacer, y como no se trata de una revisión básica o completa (solo se hace un diagnóstico), no hay servicio incluido.\n\nNo se aplica descuento por revisión básica gratuita ni por mano de obra en piezas de desgaste, ya que no se ha hecho ninguna revisión básica o completa en el plazo promocional.\n\nLa visita solo incluye el diagnóstico de batería.\n\nRESPUESTA: 25",
+    "acierta": false,
+    "importes": [
+     25.0
+    ],
+    "llamadas": 4,
+    "tokens_entrada": 9574,
+    "tokens_salida": 490
+   },
+   {
+    "id": "P13",
+    "esperada": 32.5,
+    "respuesta": "El diagnóstico de batería es un servicio específico que se cobra solo si la batería está en buen estado (conservando al menos el 70 % de su capacidad) o si la bicicleta está fuera de garantía. En este caso, el cliente dice que la batería conserva el 61 %, lo que significa que está **fuera de garantía** (ya que no conserva el 70 %), por lo que **sí se cobra el diagnóstico**.\n\nSegún el manual:\n\n- El **diagnóstico de batería** cuesta **25 euros** (incluye la medida de la capacidad).\n- No se cobra la batería nueva en este caso, ya que el cliente solo pide el diagnóstico.\n\nEl cliente compró la bicicleta el 15 de septiembre de 2024. El diagnóstico se hará el 8 de octubre de 2026. Calculamos el tiempo entre ambas fechas:\n\n- Desde el 15 de septiembre de 2024 hasta el 8 de octubre de 2026: **753 días** (como indicado en la herramienta).\n\nComo el plazo de garantía es de 24 meses (288 días), y 753 días > 288 días, la bicicleta **está fuera de garantía**. Por tanto, el diagnóstico se cobra en su totalidad.\n\nNo hay piezas ni mano de obra adicionales por el diagnóstico, solo el servicio.\n\nRESPUESTA: 25",
+    "acierta": false,
+    "importes": [
+     25.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 7002,
+    "tokens_salida": 462
+   },
+   {
+    "id": "P14",
+    "esperada": 32.5,
+    "respuesta": "El cliente tiene una bicicleta eléctrica de otra tienda y desea un diagnóstico de batería. El diagnóstico muestra que la batería conserva el 55 % de su capacidad, por debajo del umbral del 70 %, por lo que no está en garantía y se debe realizar el diagnóstico.\n\nSegún el manual del taller:\n\n- El **diagnóstico de batería** tiene un precio fijo de **25 euros**, que incluye la medida de la capacidad que conserva la batería.\n- Como la batería no está en garantía (conserva solo el 55 %), no se sustituye sin coste, y el diagnóstico se cobra completamente.\n- No hay ninguna otra pieza ni mano de obra asociada a este servicio, ya que el diagnóstico es un servicio independiente.\n\nPor lo tanto, el importe a cobrar por la visita, sin contar la batería nueva, es solo el diagnóstico de batería.\n\nRESPUESTA: 25",
+    "acierta": false,
+    "importes": [
+     25.0
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4876,
+    "tokens_salida": 269
+   },
+   {
+    "id": "P15",
+    "esperada": 44.0,
+    "respuesta": "El cliente compró la bicicleta el 3 de marzo de 2025. Hoy es 8 de octubre de 2026, por lo que el periodo entre la entrega y hoy es de 219 días.\n\nLa garantía de 24 meses (288 días) comienza el 3 de marzo de 2025. Como 219 días es menor que 288, la bicicleta está aún dentro de la garantía.\n\nSin embargo, la garantía cubre **defectos de fabricación**, no **piezas de desgaste** como la cadena. La cadena está gastada por uso normal, por lo que no está cubierta por la garantía.\n\nPor lo tanto, **no se puede cambiar la cadena gratis**. Se debe cobrar el cambio de cadena, que está especificado en el manual.\n\n**Desglose del presupuesto:**\n\n- Cambiar cadena de 9 o 10 velocidades: 1 pieza a 29 € (según el manual).\n\nMano de obra:  \n- Cambiar cadena: 0.5 horas a 30 €/hora → 0.5 × 30 = 15 €.\n\nAdemás, como es una bicicleta de 9 velocidades, se aplica el precio de la cadena de 9 o 10 velocidades, que es de 29 €.\n\nNo hay servicios adicionales ni recargos, ya que no se trata de una revisión ni de una reparación urgente, y no hay necesidad de hacer un diagnóstico de batería (no es eléctrica).\n\n**Total: 29 € (pieza) + 15 € (mano de obra) = 44 €**\n\nRESPUESTA: 44",
+    "acierta": true,
+    "importes": [
+     44.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6952,
+    "tokens_salida": 497
+   },
+   {
+    "id": "P16",
+    "esperada": 93.0,
+    "respuesta": "Se ha comprado una bicicleta Gravel Ruta entregada el 12 de julio de 2026. La primera revisión gratuita se realizó el 10 de septiembre de 2026 (dentro de los seis meses siguientes a la entrega), lo que cumple con la promoción de revisión gratuita.\n\nAhora se desea cambiar las dos cubiertas de montaña. Según el manual:\n\n- El trabajo \"cambiar cubierta\" tiene un tiempo de 0.25 horas por cubierta.\n- El precio de cada cubierta de montaña es de 39 euros.\n- Como se realiza en la misma visita que la primera revisión gratuita, se aplica un descuento del 50% en la mano de obra para el cambio de piezas de desgaste (pero no se aplica a las piezas, que se cobran enteras).\n\nSin embargo, en este caso, se están cambiando **piezas de desgaste** (cubiertas), y como se realiza en la misma visita que la revisión gratuita, se aplica el descuento del 50% en la **mano de obra** para ese trabajo.\n\nDesglose del presupuesto:\n\n- 2 cubiertas de montaña: 2 × 39 = 78 euros (precio de las piezas, sin descuento)\n- Mano de obra para cambiar 2 cubiertas: 2 × 0.25 horas = 0.5 horas\n  - Tarifa por hora: 30 euros\n  - Mano de obra sin descuento: 0.5 × 30 = 15 euros\n  - Descuento del 50% por estar en la misma visita que la revisión gratuita: 15 × 0.5 = 7.5 euros\n\nNo se aplica recargo por urgencia, ni se cobra servicio de recogida/entrega (no se menciona en el caso).\n\nTotal: 78 (piezas) + 7.5 (mano de obra con descuento) = 85.5 euros.\n\nRESPUESTA: 85.5",
+    "acierta": false,
+    "importes": [
+     85.5
+    ],
+    "llamadas": 4,
+    "tokens_entrada": 9552,
+    "tokens_salida": 602
+   },
+   {
+    "id": "P17",
+    "esperada": 65.0,
+    "respuesta": "El cliente compró la bicicleta el 25 de mayo de 2026. Hoy es 8 de octubre de 2026, por lo que ya ha pasado más de seis meses desde la entrega. Por lo tanto, la **revisión básica es gratuita** según el manual (la primera revisión básica es gratuita si se hace en los seis meses siguientes a la entrega).  \n\nSin embargo, el cliente quiere hacer la **revisión básica** y además **cambiar las dos cámaras y las pastillas de las dos ruedas**.  \n\n### Desglose del presupuesto:\n\n- **Revisión básica**: gratuita (por estar dentro del plazo de seis meses).  \n  → No se cobra.  \n\n- **Cambio de cámaras (dos cámaras)**:  \n  - Cada cámara cuesta 7 €.  \n  - 2 × 7 € = 14 €.  \n  - Norma del manual: \"cambiar cámara\" (0.25 horas).  \n\n- **Cambio de pastillas de freno (una rueda)**:  \n  - Cada juego de pastillas cuesta 18 €.  \n  - 2 ruedas × 18 € = 36 €.  \n  - Norma del manual: \"cambiar pastillas de freno (una rueda)\" (0.25 horas).  \n\n### Mano de obra:\n- La revisión básica no incluye mano de obra aparte.  \n- El cambio de cámaras: 2 × 0.25 horas = 0.5 horas.  \n- El cambio de pastillas: 2 × 0.25 horas = 0.5 horas.  \n- Total de mano de obra: 0.5 + 0.5 = 1 hora.  \n- Tarifa por hora: 30 €.  \n- Mano de obra: 1 × 30 € = 30 €.  \n\n### Piezas:\n- Cámaras: 2 × 7 € = 14 €  \n- Pastillas de freno: 2 × 18 € = 36 €  \n- Total piezas: 14 + 36 = 50 €  \n\n### Total del presupuesto:\n- Mano de obra: 30 €  \n- Piezas: 50 €  \n- Revisión básica: 0 €  \n- Total: 30 + 50 = 80 €  \n\n**Nota**: Como la revisión básica es gratuita y se hace en el plazo de seis meses, el cambio de piezas tiene el 50 % de descuento en mano de obra para ese trabajo.  \n→ Aplicamos el descuento del 50 % a la mano de obra por",
+    "acierta": false,
+    "importes": [
+     null
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6964,
+    "tokens_salida": 707
+   },
+   {
+    "id": "P18",
+    "esperada": 135.0,
+    "respuesta": "El cliente compró la bicicleta el 30 de marzo de 2026. La revisión básica es gratuita en los seis meses siguientes a la entrega. Como el cliente no ha hecho ninguna revisión, y el plazo de seis meses (hasta el 29 de septiembre de 2026) aún está vigente, la **revisión básica es gratuita**. Sin embargo, el cliente quiere hacer una **revisión completa**, que no está incluida en la promoción de revisión gratuita, por lo que se cobra el precio completo de la revisión completa.\n\n### Desglose del presupuesto:\n\n- **Revisión completa**: 75 € (según el manual, incluye ajuste de cambios, frenos, engrase de la transmisión, presión y apriete de tornillos, centrado de ruedas y purgado de frenos hidráulicos).  \n- **Cambiar cadena (11 velocidades)**: 45 € (precio de la pieza según el manual).  \n- **Mano de obra para cambiar cadena**: 0.5 horas × 30 €/hora = 15 € (según el manual, el trabajo de cambiar cadena lleva 0.5 horas).  \n\n> Nota: La revisión completa ya incluye el centrado de ruedas y el purgado de frenos hidráulicos, por lo que no se cobra aparte.  \n> El cliente no tiene bicicleta eléctrica, por lo que no hay suplemento por sistema eléctrico.  \n> El cliente no ha hecho ninguna revisión básica o completa en los seis meses, por lo que no se aplica el descuento del 50 % en piezas de desgaste.  \n> El presupuesto no supera los 100 €, por lo que no se aplica el recargo de recogida y entrega.\n\n### Cálculo total:\n75 € (revisión completa) + 45 € (cadena) + 15 € (mano de obra para cambiar cadena) = **135 €**\n\nRESPUESTA: 135",
+    "acierta": true,
+    "importes": [
+     135.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6940,
+    "tokens_salida": 569
+   },
+   {
+    "id": "P19",
+    "esperada": 127.5,
+    "respuesta": "El cliente tiene una bicicleta eléctrica (E-Urbana 400) y desea una **revisión eléctrica** y el **cambio de dos cubiertas**.\n\n---\n\n### **Desglose del presupuesto**\n\n1. **Revisión eléctrica**  \n   - Norma: \"diagnóstico del motor y del sistema eléctrico y actualización del programa; solo bicicletas eléctricas\"  \n   - Precio: 55 € (servicio incluido, no requiere mano de obra extra)  \n\n2. **Cambio de cubiertas**  \n   - Cantidad: 2 cubiertas  \n   - Pieza: \"cubierta urbana\"  \n   - Precio por unidad: 25 €  \n   - Total: 2 × 25 € = 50 €  \n   - Norma: \"cambiar cubierta\" (0.25 horas de mano de obra por unidad)  \n\n3. **Mano de obra por cambios de cubiertas**  \n   - Cantidad: 2  \n   - Tiempo por unidad: 0.25 horas  \n   - Tarifa por hora: 30 €  \n   - Total de mano de obra: 2 × 0.25 × 30 = 15 €  \n   - Norma: \"cambiar cubierta\"  \n\n4. **Suplemento por bicicleta eléctrica**  \n   - Se aplica un suplemento de **0.25 horas de mano de obra** para desconectar y comprobar el sistema eléctrico.  \n   - Tiempo: 0.25 horas  \n   - Tarifa por hora: 30 €  \n   - Coste: 0.25 × 30 = 7.50 €  \n   - Norma: \"Bicicletas eléctricas: cualquier trabajo lleva un suplemento de 0.25 horas de mano de obra por visita\"  \n\n---\n\n### **Total del presupuesto**\n\n- Revisión eléctrica: 55 €  \n- Piezas (2 cubiertas): 50 €  \n- Mano de obra (2 cambios de cubierta): 15 €  \n- Suplemento eléctrico (0.25 h): 7.50 €  \n\n**Total = 55 + 50 + 15 + 7.50 = 127.50 €**\n\nRESPUESTA: 127.50",
+    "acierta": true,
+    "importes": [
+     127.5
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4854,
+    "tokens_salida": 590
+   },
+   {
+    "id": "P20",
+    "esperada": 102.5,
+    "respuesta": "El cliente quiere una revisión básica y cambiar la cadena de 11 velocidades en su E-Montaña 29, que no compró en Ciclos Norte.\n\n**Desglose del presupuesto:**\n\n- Revisión básica: 35 € (según el manual, incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos).\n- Cambiar cadena de 11 velocidades: 45 € (precio de la pieza según el manual).\n- Mano de obra para cambiar cadena: 0.5 horas × 30 €/hora = 15 €.\n- Suplemento por ser una bicicleta eléctrica: 0.25 horas × 30 €/hora = 7.5 € (por desconectar y comprobar el sistema eléctrico).\n- Recogida y entrega a domicilio en Oviedo: 10 € (porque el presupuesto sin contar esta parte es de 35 + 45 + 15 + 7.5 = 102.5 €, que supera los 100 €, por lo que es gratis).\n\n**Total de mano de obra (sin recargo):**  \nRevisión básica: 0 horas (ya incluida en el servicio).  \nMano de obra para cambiar cadena: 0.5 horas → 15 €.  \nSuplemento eléctrico: 0.25 horas → 7.5 €.  \nTotal mano de obra: 15 + 7.5 = 22.5 €.\n\n**Piezas:**  \nCadena de 11 velocidades: 45 €.\n\n**Total presupuesto:**  \nRevisión básica: 35 €  \nCadena: 45 €  \nMano de obra: 22.5 €  \nTotal: 35 + 45 + 22.5 = 102.5 €\n\nLa recogida y entrega es gratuita porque el presupuesto sin ella supera los 100 €.\n\nRESPUESTA: 102.5",
+    "acierta": true,
+    "importes": [
+     102.5
+    ],
+    "llamadas": 4,
+    "tokens_entrada": 9506,
+    "tokens_salida": 576
+   },
+   {
+    "id": "P21",
+    "esperada": 63.0,
+    "respuesta": "El cliente tiene una bici urbana de otra tienda y necesita una revisión básica y cambiar el cable de freno trasero, con urgencia (24 horas).\n\n**Desglose del presupuesto:**\n\n- Revisión básica: 35 € (servicio incluido en el manual, no se cobra mano de obra aparte).\n- Cambiar cable de freno trasero: 10 € (precio de la pieza según el manual).\n- Mano de obra para cambiar cable de freno: 0.5 horas × 30 €/hora = 15 €.\n- Recargo por reparación urgente (24 horas): 20 % sobre la mano de obra = 20 % × 15 € = 3 €.\n- Suplemento por bicicleta eléctrica: No aplica, ya que es una bici urbana (no eléctrica).\n\n**Cálculo total:**\n- Servicio (revisión básica): 35 €\n- Pieza (cable de freno): 10 €\n- Mano de obra (cambiar cable de freno): 15 €\n- Recargo urgente: 3 €  \nTotal = 35 + 10 + 15 + 3 = 63 €\n\nRESPUESTA: 63",
+    "acierta": true,
+    "importes": [
+     63.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6852,
+    "tokens_salida": 391
+   },
+   {
+    "id": "P22",
+    "esperada": 10.0,
+    "respuesta": "El cliente compró la Fixie Norte el 14 de septiembre de 2026, y hoy es 8 de octubre de 2026. La diferencia entre esas fechas es de 24 días.\n\nLa primera revisión básica es gratuita si se realiza en los seis meses siguientes a la entrega. Seis meses son 180 días. Como 24 días es menor que 180, la revisión básica es gratuita.\n\nAdemás, como se realiza en la misma visita que la primera revisión básica, cualquier trabajo de mano de obra para piezas de desgaste (como cambiar cámara, pastillas, cadena, etc.) tiene un 50 % de descuento en la mano de obra, aunque las piezas se cobran a su precio completo.\n\nEl trabajo solicitado es la **revisión básica**, que incluye:\n- Ajuste de cambios y frenos\n- Engrase de la transmisión\n- Presión y apriete de tornillos\n\nEste servicio está incluido en la promoción y es gratuito.\n\nNo se requieren piezas ni mano de obra adicional, ya que la revisión básica no implica cambiar piezas.\n\nRecogida y entrega a domicilio en Oviedo: se aplica solo si el presupuesto (sin contar la recogida) supera los 100 euros. En este caso, el presupuesto es 0 euros, por lo que no se cobra.\n\nNo hay trabajo de reparación urgente ni suplemento por ser una bicicleta eléctrica (es una Fixie, no eléctrica).\n\nRESPUESTA: 0",
+    "acierta": false,
+    "importes": [
+     0.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 7032,
+    "tokens_salida": 483
+   },
+   {
+    "id": "P23",
+    "esperada": 174.0,
+    "respuesta": "- Dos cubiertas de carretera: 2 × 35 = 70 euros  \n- Dos cámaras: 2 × 7 = 14 euros  \n- Cadena de 11 velocidades: 45 euros  \n\nMano de obra:  \n- Cambiar cubierta (dos): 2 × 0.25 horas = 0.5 horas  \n- Cambiar cámara (dos): 2 × 0.25 horas = 0.5 horas  \n- Cambiar cadena: 0.5 horas  \n\nTotal de horas de mano de obra: 0.5 + 0.5 + 0.5 = 1.5 horas  \nTarifa por hora: 30 euros  \nMano de obra: 1.5 × 30 = 45 euros  \n\nTotal del presupuesto: 70 + 14 + 45 + 45 = 174 euros  \n\nRESPUESTA: 174",
+    "acierta": true,
+    "importes": [
+     174.0
+    ],
+    "llamadas": 2,
+    "tokens_entrada": 4312,
+    "tokens_salida": 269
+   },
+   {
+    "id": "P24",
+    "esperada": 40.0,
+    "respuesta": "El cliente compró la bicicleta el 8 de agosto de 2026, y hoy es el 8 de octubre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre 8 de agosto y 8 de octubre: 61 días.\n\nEl plazo para la primera revisión gratuita (básica o completa) es de 6 meses (180 días). Como 61 días es menor que 180, la primera revisión básica o completa es **gratuita**.\n\nPor lo tanto, el servicio de **revisión completa** se aplica sin costo, y ya incluye:\n- Centrado de las dos ruedas\n- Purgado de los frenos hidráulicos\n\nNo se cobra la mano de obra por estos trabajos, ya que forman parte del servicio.\n\nAdemás, el cliente pide específicamente:\n- Purgado de los dos frenos → ya incluido en la revisión completa (no se cobra aparte).\n- Centrado de las dos ruedas → ya incluido en la revisión completa (no se cobra aparte).\n\nNo se requieren piezas nuevas, por lo que no se añaden costes por piezas.\n\nNo hay recargos (no es urgente, no hay entrega a domicilio ni trabajo en bicicleta eléctrica, ya que el cliente no lo especifica, y el modelo es Trail Enduro, que no es eléctrico).\n\nPor tanto, el presupuesto total es cero, ya que el servicio completo es gratuito dentro del plazo.\n\nRESPUESTA: 0",
+    "acierta": false,
+    "importes": [
+     0.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6953,
+    "tokens_salida": 459
+   },
+   {
+    "id": "P25",
+    "esperada": 114.0,
+    "respuesta": "- 1 cadena de 10 velocidades: 29 € (norma: cambiar cadena)  \n- 1 piñón: 49 € (norma: cambiar piñón)  \n- Mano de obra: 37,50 € (0,5 h para cadena + 0,5 h para piñón + 0,25 h suplemento por ser bicicleta eléctrica, total 1,25 h; 30 €/h × 1,25 = 37,50 €)  \n\nRESPUESTA: 115,50",
+    "acierta": false,
+    "importes": [
+     115.5
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6896,
+    "tokens_salida": 242
+   },
+   {
+    "id": "P26",
+    "esperada": 100.0,
+    "respuesta": "El cliente compró la bicicleta el 6 de abril de 2026. Hoy es el 8 de octubre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre el 6 de abril y el 8 de octubre: 185 días.\n\nComo el plazo para la primera revisión básica gratuita es de seis meses (180 días), y el cliente ha pasado los 185 días desde la compra, ya ha superado el plazo de seis meses. Por tanto, la revisión básica no es gratuita, y no se aplica el descuento del 50 % sobre la mano de obra para cambiar las piezas.\n\n### Desglose del presupuesto:\n\n- **Revisión básica**: 35 € (según el manual, incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos).\n- **Cambio de cubiertas (dos cubiertas urbanas)**:  \n  - Cada cubierta urbana cuesta 25 €.  \n  - Dos cubiertas: 2 × 25 € = 50 €.  \n  - Tiempo: 0.25 horas por cubierta (total: 0.5 horas).  \n  - Mano de obra: 0.5 horas × 30 €/hora = 15 €.  \n\n**Total de piezas**: 50 €  \n**Mano de obra por piezas**: 15 €  \n**Servicio (revisión básica)**: 35 €  \n\n### Suma total:\n35 € (revisión básica) + 50 € (piezas) + 15 € (mano de obra) = 100 €\n\nRESPUESTA: 100",
+    "acierta": true,
+    "importes": [
+     100.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6922,
+    "tokens_salida": 503
+   },
+   {
+    "id": "P27",
+    "esperada": 58.5,
+    "respuesta": "El cliente no tiene historial registrado en el taller, por lo que no se puede verificar si ya ha realizado alguna revisión o si está dentro de la promoción de revisión gratuita. A continuación, se realiza el desglose del presupuesto para cambiar las pastillas de freno de las dos ruedas en una bicicleta eléctrica (E-Urbana 400), entregada el 15 de marzo de 2026.\n\n---\n\n**Cambio de pastillas de freno (una rueda)**  \nCantidad: 2  \nNorma del manual: \"cambiar pastillas de freno (una rueda)\" → 0.25 horas de mano de obra y precio de pieza de 18 €  \n\n**Mano de obra**  \n- 2 × 0.25 horas = 0.5 horas  \n- Tarifa por hora: 30 € → 0.5 × 30 = 15 €  \n\n**Piezas**  \n- 2 × 18 € = 36 €  \n\n**Revisión eléctrica**  \nNo se aplica porque no se ha realizado una revisión eléctrica previa ni se ha solicitado.  \n\n**Descuentos aplicables**  \n- La primera revisión básica es gratuita si se hace en los 6 meses siguientes a la entrega.  \n- El cliente compró la bicicleta el 15 de marzo de 2026.  \n- Fecha actual: 8 de octubre de 2026.  \n- Días entre entrega y hoy: 207 días → más de 6 meses.  \n- Por tanto, **no se aplica la promoción de revisión gratuita** ni el descuento del 50 % en mano de obra por estar dentro del plazo.  \n- Además, como es una bicicleta eléctrica, se aplica un suplemento de 0.25 horas de mano de obra por visita para desconectar y comprobar el sistema eléctrico.  \n\n**Suplemento por bicicleta eléctrica**  \n- 0.25 horas × 30 € = 7.5 €  \n\n---\n\n**Desglose final**  \n- Cambio de pastillas de freno (una rueda) × 2: 36 €  \n- Mano de obra: 0.5 horas × 30 € = 15 €  \n- Suplemento por bicicleta eléctrica: 0.25 horas × 30 € = 7.5 €  \n- Total: 36 + 15 + 7.5 = 58.5 €  \n\nRESPUESTA: 58.5",
+    "acierta": true,
+    "importes": [
+     58.5
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 7025,
+    "tokens_salida": 721
+   },
+   {
+    "id": "P28",
+    "esperada": 24.5,
+    "respuesta": "Desglose del presupuesto:\n\n- Cambiar cámara de la rueda trasera: 1 unidad, precio en ficha: 7 euros  \n- Mano de obra para cambiar cámara: 0.25 horas, tarifa por hora: 30 euros, importe: 0.25 * 30 = 7.50 euros  \n- Recogida y entrega a domicilio en Oviedo: 10 euros (porque el presupuesto sin recogida es de 7 + 7.50 = 14.50 euros, que no supera los 100 euros)\n\nNo se aplica ninguna promoción ni descuento porque la bicicleta no es de Ciclos Norte ni se ha hecho una revisión gratuita. No hay trabajo eléctrico ni garantía.\n\nRESPUESTA: 24.50",
+    "acierta": true,
+    "importes": [
+     24.5
+    ],
+    "llamadas": 4,
+    "tokens_entrada": 9542,
+    "tokens_salida": 323
+   },
+   {
+    "id": "P29",
+    "esperada": 75.0,
+    "respuesta": "La revisión completa de la bicicleta Junior 24 incluye la revisión básica, el centrado de las dos ruedas y el purgado de los frenos hidráulicos. Según el manual, el precio de esta revisión completa es de 75 euros. Como ya se ha realizado la primera revisión gratuita (el cliente compró la bicicleta el 22 de julio de 2026), y la revisión completa se realiza dentro del plazo de seis meses (hasta el 22 de enero de 2027), no se aplica ningún descuento en la mano de obra. Además, no se requieren piezas nuevas, por lo que no se añaden costes por piezas.\n\nEl trabajo no implica cambios de piezas ni reparaciones adicionales. El servicio de revisión completa ya incluye todos los trabajos mencionados en su descripción.\n\nRESPUESTA: 75",
+    "acierta": true,
+    "importes": [
+     75.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6985,
+    "tokens_salida": 311
+   },
+   {
+    "id": "P30",
+    "esperada": 77.0,
+    "respuesta": "El cliente compró la bicicleta el 9 de septiembre de 2026 y hoy es 8 de octubre de 2026. Calculamos los días entre esas fechas:\n\n- Días entre 2026-09-09 y 2026-10-08: 29 días.\n\nComo la primera revisión básica es gratuita en los seis meses siguientes a la entrega, y 29 días es menos de seis meses (180 días), la revisión básica es gratuita. La revisión completa, por tanto, está disponible con el descuento correspondiente.\n\nLa revisión completa incluye el centrado de las ruedas y el purgado de los frenos hidráulicos, pero no las piezas. El cliente quiere cambiar el cable de cambio y el cable de freno delantero.\n\nSegún el manual:\n\n- Cambiar cable de cambio: 0.5 horas de mano de obra, pieza de 12 €.\n- Cambiar cable de freno: 0.5 horas de mano de obra, pieza de 10 €.\n\nLa revisión completa cuesta 75 € (servicio).\n\nMano de obra:\n- Cambiar cable de cambio: 0.5 horas × 30 €/hora = 15 €\n- Cambiar cable de freno: 0.5 horas × 30 €/hora = 15 €\n\nPiezas:\n- Cable de cambio con funda: 12 €\n- Cable de freno con funda: 10 €\n\nTotal:\n- Servicio (revisión completa): 75 €\n- Mano de obra: 15 + 15 = 30 €\n- Piezas: 12 + 10 = 22 €\n\nSuma total: 75 + 30 + 22 = 127 €\n\nNo hay recargos porque no se menciona una reparación urgente ni se ha pedido recogida o entrega. No se aplica el descuento del 50 % porque el trabajo no se hace en la misma visita que una revisión básica gratuita (la revisión completa no es gratuita, aunque sí tiene descuento en el servicio básico, pero aquí se está pagando el servicio completo). Además, no se aplica el suplemento de 0.25 horas para bicicletas eléctricas porque el cliente tiene una urbana, no eléctrica.\n\nRESPUESTA: 127",
+    "acierta": false,
+    "importes": [
+     127.0
+    ],
+    "llamadas": 3,
+    "tokens_entrada": 6941,
+    "tokens_salida": 652
+   }
+  ]
+ },
+ "votación de 3 · sin desglose · temperatura 1.0 · semilla 1": {
+  "resumen": {
+   "casos": 30,
+   "aciertos": 14,
+   "llamadas": 7.6,
+   "tokens": 540750
+  },
+  "filas": [
+   {
+    "id": "P01",
+    "esperada": 86.0,
+    "respuesta": "RESPUESTA: 86.0",
+    "acierta": true,
+    "importes": [
+     86.0,
+     86.0,
+     86.0
+    ],
+    "llamadas": 6,
+    "tokens_entrada": 12591,
+    "tokens_salida": 1171
+   },
+   {
+    "id": "P02",
+    "esperada": 36.5,
+    "respuesta": "RESPUESTA: 29.0",
+    "acierta": false,
+    "importes": [
+     29.0,
+     29.0,
+     44.0
+    ],
+    "llamadas": 6,
+    "tokens_entrada": 12946,
+    "tokens_salida": 1352
+   },
+   {
+    "id": "P03",
+    "esperada": 125.5,
+    "respuesta": "RESPUESTA: 168.0",
+    "acierta": false,
+    "importes": [
+     null,
+     168.0,
+     168.0
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 20726,
+    "tokens_salida": 1941
+   },
+   {
+    "id": "P04",
+    "esperada": 35.0,
+    "respuesta": "RESPUESTA: 35.0",
+    "acierta": true,
+    "importes": [
+     35.0,
+     35.0,
+     35.0
+    ],
+    "llamadas": 6,
+    "tokens_entrada": 12702,
+    "tokens_salida": 805
+   },
+   {
+    "id": "P05",
+    "esperada": 62.5,
+    "respuesta": "RESPUESTA: 55.0",
+    "acierta": false,
+    "importes": [
+     55.0,
+     62.5,
+     55.0
+    ],
+    "llamadas": 6,
+    "tokens_entrada": 12753,
+    "tokens_salida": 1226
+   },
+   {
+    "id": "P06",
+    "esperada": 33.0,
+    "respuesta": "RESPUESTA: 25.5",
+    "acierta": false,
+    "importes": [
+     33.0,
+     25.5,
+     25.5
+    ],
+    "llamadas": 6,
+    "tokens_entrada": 13721,
+    "tokens_salida": 853
+   },
+   {
+    "id": "P07",
+    "esperada": 60.0,
+    "respuesta": "RESPUESTA: 60.0",
+    "acierta": true,
+    "importes": [
+     60.0,
+     60.0,
+     60.0
+    ],
+    "llamadas": 6,
+    "tokens_entrada": 12686,
+    "tokens_salida": 1089
+   },
+   {
+    "id": "P08",
+    "esperada": 37.0,
+    "respuesta": "RESPUESTA: 37.0",
+    "acierta": true,
+    "importes": [
+     25.0,
+     37.0,
+     37.0
+    ],
+    "llamadas": 6,
+    "tokens_entrada": 12638,
+    "tokens_salida": 771
+   },
+   {
+    "id": "P09",
+    "esperada": 199.0,
+    "respuesta": "RESPUESTA: 209.0",
+    "acierta": false,
+    "importes": [
+     209.0,
+     169.0,
+     179.0
+    ],
+    "llamadas": 12,
+    "tokens_entrada": 28001,
+    "tokens_salida": 1221
+   },
+   {
+    "id": "P10",
+    "esperada": 75.0,
+    "respuesta": "RESPUESTA: 75.0",
+    "acierta": true,
+    "importes": [
+     75.0,
+     75.0,
+     75.0
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 20084,
+    "tokens_salida": 689
+   },
+   {
+    "id": "P11",
+    "esperada": 45.0,
+    "respuesta": "RESPUESTA: 45.0",
+    "acierta": true,
+    "importes": [
+     45.0,
+     45.0,
+     45.0
+    ],
+    "llamadas": 6,
+    "tokens_entrada": 12642,
+    "tokens_salida": 737
+   },
+   {
+    "id": "P12",
+    "esperada": 0.0,
+    "respuesta": "RESPUESTA: 25.0",
+    "acierta": false,
+    "importes": [
+     25.0,
+     25.0,
+     null
+    ],
+    "llamadas": 6,
+    "tokens_entrada": 12806,
+    "tokens_salida": 1309
+   },
+   {
+    "id": "P13",
+    "esperada": 32.5,
+    "respuesta": "RESPUESTA: 25.0",
+    "acierta": false,
+    "importes": [
+     25.0,
+     25.0,
+     25.0
+    ],
+    "llamadas": 6,
+    "tokens_entrada": 12906,
+    "tokens_salida": 1169
+   },
+   {
+    "id": "P14",
+    "esperada": 32.5,
+    "respuesta": "RESPUESTA: 25.0",
+    "acierta": false,
+    "importes": [
+     0.0,
+     25.0,
+     25.0
+    ],
+    "llamadas": 6,
+    "tokens_entrada": 12663,
+    "tokens_salida": 653
+   },
+   {
+    "id": "P15",
+    "esperada": 44.0,
+    "respuesta": "RESPUESTA: 44.0",
+    "acierta": true,
+    "importes": [
+     44.0,
+     44.0,
+     44.0
+    ],
+    "llamadas": 7,
+    "tokens_entrada": 15481,
+    "tokens_salida": 1667
+   },
+   {
+    "id": "P16",
+    "esperada": 93.0,
+    "respuesta": "RESPUESTA: 85.5",
+    "acierta": false,
+    "importes": [
+     93.0,
+     85.5,
+     85.5
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 20309,
+    "tokens_salida": 1271
+   },
+   {
+    "id": "P17",
+    "esperada": 65.0,
+    "respuesta": "RESPUESTA: 80.0",
+    "acierta": false,
+    "importes": [
+     80.0,
+     11.0,
+     115.0
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 20487,
+    "tokens_salida": 1893
+   },
+   {
+    "id": "P18",
+    "esperada": 135.0,
+    "respuesta": "RESPUESTA: 135.0",
+    "acierta": true,
+    "importes": [
+     135.0,
+     120.0,
+     135.0
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 20310,
+    "tokens_salida": 1162
+   },
+   {
+    "id": "P19",
+    "esperada": 127.5,
+    "respuesta": "RESPUESTA: 120.0",
+    "acierta": false,
+    "importes": [
+     120.0,
+     127.5,
+     105.0
+    ],
+    "llamadas": 7,
+    "tokens_entrada": 15087,
+    "tokens_salida": 958
+   },
+   {
+    "id": "P20",
+    "esperada": 102.5,
+    "respuesta": "RESPUESTA: 67.5",
+    "acierta": false,
+    "importes": [
+     102.5,
+     67.5,
+     112.5
+    ],
+    "llamadas": 11,
+    "tokens_entrada": 25343,
+    "tokens_salida": 1459
+   },
+   {
+    "id": "P21",
+    "esperada": 63.0,
+    "respuesta": "RESPUESTA: 63.0",
+    "acierta": true,
+    "importes": [
+     63.0,
+     63.0,
+     53.0
+    ],
+    "llamadas": 6,
+    "tokens_entrada": 12629,
+    "tokens_salida": 917
+   },
+   {
+    "id": "P22",
+    "esperada": 10.0,
+    "respuesta": "RESPUESTA: 10.0",
+    "acierta": true,
+    "importes": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "llamadas": 8,
+    "tokens_entrada": 18093,
+    "tokens_salida": 1227
+   },
+   {
+    "id": "P23",
+    "esperada": 174.0,
+    "respuesta": "RESPUESTA: 174.0",
+    "acierta": true,
+    "importes": [
+     174.0,
+     129.0,
+     159.0
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 19893,
+    "tokens_salida": 765
+   },
+   {
+    "id": "P24",
+    "esperada": 40.0,
+    "respuesta": "RESPUESTA: 75.0",
+    "acierta": false,
+    "importes": [
+     75.0,
+     75.0,
+     75.0
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 20454,
+    "tokens_salida": 1255
+   },
+   {
+    "id": "P25",
+    "esperada": 114.0,
+    "respuesta": "RESPUESTA: 114.0",
+    "acierta": true,
+    "importes": [
+     114.0,
+     114.0,
+     114.0
+    ],
+    "llamadas": 6,
+    "tokens_entrada": 12679,
+    "tokens_salida": 1168
+   },
+   {
+    "id": "P26",
+    "esperada": 100.0,
+    "respuesta": "RESPUESTA: 57.5",
+    "acierta": false,
+    "importes": [
+     57.5,
+     85.0,
+     100.0
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 20361,
+    "tokens_salida": 1605
+   },
+   {
+    "id": "P27",
+    "esperada": 58.5,
+    "respuesta": "RESPUESTA: 51.0",
+    "acierta": false,
+    "importes": [
+     58.5,
+     51.0,
+     51.0
+    ],
+    "llamadas": 8,
+    "tokens_entrada": 18090,
+    "tokens_salida": 1644
+   },
+   {
+    "id": "P28",
+    "esperada": 24.5,
+    "respuesta": "RESPUESTA: 24.5",
+    "acierta": true,
+    "importes": [
+     24.5,
+     24.5,
+     24.5
+    ],
+    "llamadas": 8,
+    "tokens_entrada": 17803,
+    "tokens_salida": 903
+   },
+   {
+    "id": "P29",
+    "esperada": 75.0,
+    "respuesta": "RESPUESTA: 75.0",
+    "acierta": true,
+    "importes": [
+     75.0,
+     75.0,
+     75.0
+    ],
+    "llamadas": 8,
+    "tokens_entrada": 17951,
+    "tokens_salida": 849
+   },
+   {
+    "id": "P30",
+    "esperada": 77.0,
+    "respuesta": "RESPUESTA: 127.0",
+    "acierta": false,
+    "importes": [
+     127.0,
+     134.5,
+     52.0
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 20418,
+    "tokens_salida": 1768
+   }
+  ]
+ },
+ "juez · sin desglose · semilla 1": {
+  "resumen": {
+   "casos": 30,
+   "aciertos": 15,
+   "llamadas": 10.83,
+   "tokens": 867379
+  },
+  "filas": [
+   {
+    "id": "P01",
+    "esperada": 86.0,
+    "respuesta": "El cliente no compró la bicicleta en Ciclos Norte, por lo que no se aplica la promoción de revisión gratuita ni el 50 % de descuento en mano de obra por estar dentro del plazo de seis meses.\n\nVerificamos los datos del manual:\n- Revisión básica: 35 € (incluye ajuste de frenos, pero no el cambio de pastillas).\n- Cambiar pastillas de freno (una rueda): 0.25 horas de mano de obra a 30 €/hora, y pieza de 18 € por rueda.\n- Para dos ruedas: \n  - Mano de obra: 0.25 × 2 = 0.5 horas → 0.5 × 30 = 15 €\n  - Piezas: 18 € × 2 = 36 €\n\nSuma total:\n- Revisión básica: 35 €\n- Mano de obra: 15 €\n- Piezas: 36 €\nTotal = 35 + 15 + 36 = 86 €\n\nNo hay descuentos ni recargos aplicables, ya que no se trata de una bicicleta comprada en el taller, y no hay indicación de urgencia ni recogida a domicilio.\n\nRESPUESTA: 86",
+    "acierta": true,
+    "importes": [
+     86.0,
+     86.0,
+     86.0
+    ],
+    "llamadas": 10,
+    "tokens_entrada": 25591,
+    "tokens_salida": 1446
+   },
+   {
+    "id": "P02",
+    "esperada": 36.5,
+    "respuesta": "El cliente compró la bicicleta el 20 de agosto de 2026, y hoy es 8 de octubre de 2026. Calculamos los días entre estas fechas:\n\n- Días entre 20 de agosto y 8 de octubre: 49 días.\n\nEl plazo para la primera revisión básica gratuita es de 6 meses (180 días) desde la entrega. Sumando 180 días al 20 de agosto de 2026, obtenemos el 16 de febrero de 2027. Como hoy (8 de octubre de 2026) es anterior a esa fecha, el cliente **está dentro del plazo** para la primera revisión básica gratuita.\n\nPor lo tanto, **la revisión básica es gratuita**.\n\nEl cliente desea cambiar la cadena de 9 velocidades. Según la ficha de tarifas:\n\n- El trabajo \"cambiar cadena\" tiene un tiempo de 0.5 horas y el precio de la pieza es de 29 euros.\n- Como la revisión básica es gratuita, **no se cobra la mano de obra** del trabajo suelto.\n- Las piezas se cobran enteras, como se indica en el manual.\n\nPor lo tanto, el único costo es el de la cadena: **29 euros**.\n\nAdemás, no se menciona que la bicicleta sea eléctrica. La \"Urbana 3\" es una bicicleta urbana convencional, por lo que **no se aplica el suplemento de 0,25 horas de mano de obra** por sistema eléctrico. No hay otros servicios ni recargos mencionados.\n\nRESPUESTA: 29",
+    "acierta": false,
+    "importes": [
+     29.0,
+     44.0,
+     29.0
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 22958,
+    "tokens_salida": 1836
+   },
+   {
+    "id": "P03",
+    "esperada": 125.5,
+    "respuesta": "El cliente compró la bicicleta el 2 de junio de 2026. El plazo de seis meses para la revisión gratuita (revisión básica o completa) termina el 29 de noviembre de 2026. Hoy es 8 de octubre de 2026, lo que significa que aún está dentro del plazo de seis meses.\n\nComo el cliente no ha realizado ninguna revisión previa, no se aplica la revisión básica gratuita, pero sí se puede aplicar el descuento del 50% en la mano de obra para cambiar piezas de desgaste (como las cubiertas) si se hace en la misma visita que una revisión básica o completa gratuita. Sin embargo, el descuento solo aplica si se hace en la misma visita que una revisión básica o completa, y en este caso, el cliente solicita una **revisión completa**, que sí está dentro del plazo.\n\nPor lo tanto, se aplica el descuento del 50% en la mano de obra para cambiar las piezas de desgaste (las cubiertas).\n\n**Cálculo detallado:**\n\n- **Revisión completa**: 75 € (incluye centrado de ruedas y purgado de frenos hidráulicos).  \n  → Se cobra este servicio completo.\n\n- **Cambio de dos cubiertas de montaña**:  \n  - Precio por cubierta: 39 €  \n  - 2 cubiertas: 2 × 39 = 78 €  \n  → Se cobra el precio de las piezas.\n\n- **Mano de obra para cambiar las cubiertas**:  \n  - Tiempo por cambio de cubierta: 0.25 horas  \n  - 2 cambios: 2 × 0.25 = 0.5 horas  \n  - Tarifa por hora: 30 €  \n  - Mano de obra sin descuento: 0.5 × 30 = 15 €  \n  - Con descuento del 50%: 15 × 0.5 = 7.5 €  \n\n- **¿Es una bicicleta eléctrica?**  \n  → No, es una bicicleta de montaña → no hay suplemento por sistema eléctrico.\n\n- **Recogida y entrega**: no se menciona → no se aplica.\n\n**Total del presupuesto**:  \nRevisión completa: 75 €  \nMano de obra (con descuento): 7.5 €  \nPiezas (cubiertas): 78 €  \nTotal: 75 + 7.5 + 78 = 160.5 €\n\nRESPUESTA: 160.5",
+    "acierta": false,
+    "importes": [
+     168.0,
+     78.0,
+     168.0
+    ],
+    "llamadas": 12,
+    "tokens_entrada": 31228,
+    "tokens_salida": 2300
+   },
+   {
+    "id": "P04",
+    "esperada": 35.0,
+    "respuesta": "El cliente compró la bicicleta el 10 de enero de 2026. La promoción de revisión básica gratuita se aplica si se realiza en los seis meses siguientes a la entrega.  \n\nCalculamos el límite de la promoción:  \n- Sumamos 180 días al 10 de enero de 2026:  \n  10 de enero + 180 días = 9 de julio de 2026.  \n\nLa fecha actual es el 8 de octubre de 2026, que está **fuera del plazo de seis meses**. Por tanto, **la revisión básica no es gratuita**.  \n\nSegún el manual, el precio de la revisión básica es de **35 euros**, y no se aplican descuentos, piezas ni trabajos adicionales.  \n\nNo se mencionan recargos ni servicios extra, y como la bicicleta es de tipo convencional (no eléctrica), no se aplica el suplemento de 0.25 horas por visita.  \n\nEl presupuesto total es solo el de la revisión básica: 35 euros.  \n\nRESPUESTA: 35",
+    "acierta": true,
+    "importes": [
+     35.0,
+     35.0,
+     35.0
+    ],
+    "llamadas": 8,
+    "tokens_entrada": 18425,
+    "tokens_salida": 1212
+   },
+   {
+    "id": "P05",
+    "esperada": 62.5,
+    "respuesta": "El cliente compró la E-Urbana 600 el 5 de mayo de 2026 y desea realizar la revisión eléctrica el 8 de octubre de 2026.\n\nPrimero, verificamos si se aplica alguna promoción. La promoción de revisión básica o completa gratuita se aplica en los seis meses siguientes a la entrega. Sumando 180 días al 5 de mayo de 2026:  \n5 de mayo + 180 días = 1 de noviembre de 2026 (día domingo).  \nEl 8 de octubre de 2026 está dentro de este plazo (156 días después del 5 de mayo), por lo tanto, **la revisión básica sería gratuita** si se hiciera.  \n\nSin embargo, **la revisión eléctrica no está incluida en esta promoción**, por lo que **no se aplica ningún descuento**.  \n\nSegún la ficha de tarifas, el precio de la **revisión eléctrica** es de **55 euros**, y ya incluye el diagnóstico del sistema eléctrico y del motor.  \n\nNo se requieren piezas adicionales, ni trabajos extra. No se aplica recargo por urgencia, ni recogida a domicilio, ni suplemento por ser bicicleta eléctrica, porque la revisión eléctrica ya incluye el diagnóstico del sistema eléctrico.  \n\nPor lo tanto, el precio a pagar es solo el de la revisión eléctrica: **55 euros**.\n\nRESPUESTA: 55",
+    "acierta": false,
+    "importes": [
+     55.0,
+     55.0,
+     55.0
+    ],
+    "llamadas": 10,
+    "tokens_entrada": 24959,
+    "tokens_salida": 1601
+   },
+   {
+    "id": "P06",
+    "esperada": 33.0,
+    "respuesta": "El cliente no tiene historial registrado en el taller, por lo que no hay datos para aplicar descuentos por revisión gratuita o garantía. La bicicleta es de otra tienda, por lo que no se aplica la promoción de revisión gratuita (que solo se aplica para bicicletas compradas en Ciclos Norte).  \n\nEl trabajo es cambiar las pastillas de freno de la rueda delantera. Según la ficha de tarifas:\n\n- Tiempo del trabajo: 0.25 horas (por cambiar pastillas de freno de una rueda).  \n- Tarifa por hora: 30 euros.  \n- Precio de las piezas: 18 euros (por juego de pastillas de freno de una rueda).  \n\nCálculo de la mano de obra:  \n0.25 horas × 30 euros/hora = 7.50 euros.  \n\nTotal del presupuesto:  \nMano de obra + Piezas = 7.50 + 18 = 25.50 euros.  \n\nNo hay ninguna otra condición que se aplique (ni garantía, ni recargo, ni suplemento por ser eléctrica, ya que el cliente no ha indicado que sea eléctrica y el trabajo no implica mantenimiento eléctrico).  \n\nLas propuestas 1, 2 y 3 presentan el mismo cálculo correcto. No hay errores en los cálculos ni en la aplicación de tarifas.  \n\nRESPUESTA: 25.50",
+    "acierta": false,
+    "importes": [
+     25.5,
+     25.5,
+     25.5
+    ],
+    "llamadas": 8,
+    "tokens_entrada": 17857,
+    "tokens_salida": 1010
+   },
+   {
+    "id": "P07",
+    "esperada": 60.0,
+    "respuesta": "Se verifica cada propuesta con el manual y las tarifas del taller:\n\n- **Mano de obra**:\n  - Cambiar cámara: 0.25 horas\n  - Cambiar cubierta de carretera: 0.25 horas\n  - Total: 0.50 horas\n  - Tarifa por hora: 30 €\n  - Mano de obra básica: 0.50 × 30 = 15 €\n  - Reparación urgente: recargo del 20% sobre la mano de obra → 15 × 0.20 = 3 €\n  - Mano de obra con recargo: 15 + 3 = 18 €\n\n- **Piezas**:\n  - Cámara: 7 € (según ficha de tarifas)\n  - Cubierta de carretera: 35 € (según ficha de tarifas)\n  - Total de piezas: 7 + 35 = 42 €\n\n- **Total del presupuesto**: 18 € (mano de obra) + 42 € (piezas) = 60 €\n\nTodas las propuestas coinciden en el cálculo. No hay errores en los tiempos, precios de piezas ni en la aplicación del recargo por urgencia. No se aplica ningún suplemento por ser bicicleta de carretera (no eléctrica), ni servicios adicionales. El cliente no tiene historial registrado, por lo que no hay descuentos por garantía ni revisión gratuita.\n\nRESPUESTA: 60",
+    "acierta": true,
+    "importes": [
+     60.0,
+     60.0,
+     60.0
+    ],
+    "llamadas": 10,
+    "tokens_entrada": 26659,
+    "tokens_salida": 1753
+   },
+   {
+    "id": "P08",
+    "esperada": 37.0,
+    "respuesta": "El cliente no tiene historial en el taller, por lo que no se puede aplicar ninguna promoción de revisión gratuita ni descuentos por garantía. La bicicleta no es de la tienda, por lo tanto, no se aplica el descuento de la primera revisión básica.\n\nEl trabajo a realizar es **cambiar el cable de cambio**, que según la ficha de tarifas:\n- Tiempo de mano de obra: 0.5 horas\n- Tarifa por hora: 30 euros → mano de obra = 0.5 × 30 = 15 euros\n- Precio de la pieza (cable de cambio con funda): 12 euros\n\nTotal de mano de obra y pieza: 15 + 12 = 27 euros\n\nSe solicita **recogida y entrega a domicilio en Oviedo**, que cuesta 10 euros (aplica porque el presupuesto sin contar el recogida es de 27 euros, que no supera los 100 euros).\n\nTotal a pagar: 27 + 10 = 37 euros\n\nNo hay ninguna otra consideración (como garantía, urgencia, o trabajo en bicicleta eléctrica) que modifique este cálculo.\n\nRESPUESTA: 37",
+    "acierta": true,
+    "importes": [
+     37.0,
+     37.0,
+     37.0
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 21158,
+    "tokens_salida": 1046
+   },
+   {
+    "id": "P09",
+    "esperada": 199.0,
+    "respuesta": "Ahora tengo todos los datos necesarios.\n\n### Trabajos solicitados:\n1. **Revisión completa**: 75 € (incluye centrado de ruedas y purgado de frenos hidráulicos → no se cobra mano de obra aparte).\n2. **Cambio de cadena de 12 velocidades**:\n   - Pieza: 45 € (según ficha)\n   - Mano de obra: 0.5 horas × 30 €/hora = 15 €\n3. **Cambio de piñón**:\n   - Pieza: 49 € (según ficha)\n   - Mano de obra: 0.5 horas × 30 €/hora = 15 €\n\n### Cálculo de costes:\n- Revisión completa: 75 €  \n- Cambio de cadena: 45 + 15 = 60 €  \n- Cambio de piñón: 49 + 15 = 64 €  \n**Total sin recogida**: 75 + 60 + 64 = 199 €\n\n### Recogida y entrega a domicilio:\n- El servicio cuesta 10 €.\n- Se aplica **gratis si el presupuesto sin recogida supera los 100 €**.\n- Aquí, 199 € > 100 € → **el recargo de 10 € no se cobra**.\n\n### Suplemento por bici eléctrica?\n- El cliente tiene una **bicicleta de montaña**, no eléctrica → **no se aplica el suplemento de 0.25 horas**.\n\n### ¿Hay descuentos por revisión gratuita?\n- El cliente compró la bici en otro sitio → **no tiene derecho a revisión básica gratuita ni a descuentos por piezas de desgaste en el plazo de seis meses**.\n- Además, no hay garantía ni promoción aplicable.\n\n### ¿Se cobra mano de obra por los trabajos sueltos?\n- Sí, porque no están incluidos en el servicio (la revisión completa no incluye mano de obra para cambiar cadena o piñón).\n- El manual dice que cada trabajo suelto se cobra por su tiempo y pieza.\n\n### ¿Hay reparación urgente?\n- El cliente no indica que sea urgente → **no se aplica recargo del 20%**.\n\n### ¿Se aplica descuento por estar en el plazo de seis meses?\n- No, porque la bici no fue comprada en Ciclos Norte → **no se aplica**.\n\n### ¿El presupuesto sin recogida supera los 100 €?\n- 199 € >",
+    "acierta": false,
+    "importes": [
+     169.0,
+     199.0,
+     179.0
+    ],
+    "llamadas": 14,
+    "tokens_entrada": 34789,
+    "tokens_salida": 2657
+   },
+   {
+    "id": "P10",
+    "esperada": 75.0,
+    "respuesta": "El cliente no tiene historial en el taller, por lo que no se puede aplicar ninguna promoción de revisión gratuita ni descuentos por garantía. El cliente desea una revisión completa y el purgado de los frenos hidráulicos.\n\nSegún el manual:\n- La **revisión completa** cuesta 75 € y **incluye** el purgado de los frenos hidráulicos, el centrado de las ruedas y otras revisiones.\n- Por lo tanto, **no se cobra el trabajo de purgar los frenos aparte**, ya que está incluido en el servicio.\n- No se necesitan piezas ni mano de obra adicional.\n\nAunque se menciona que el purgado de un freno hidráulico dura 0.5 horas (a 30 € por hora), como este trabajo ya está incluido en la revisión completa, no se cobra.\n\nNo hay ninguna otra pieza ni trabajo extra.\n\nTotal del presupuesto: 75 €.\n\nRESPUESTA: 75",
+    "acierta": true,
+    "importes": [
+     75.0,
+     75.0,
+     75.0
+    ],
+    "llamadas": 13,
+    "tokens_entrada": 31229,
+    "tokens_salida": 1006
+   },
+   {
+    "id": "P11",
+    "esperada": 45.0,
+    "respuesta": "El cliente no compró la bicicleta en Ciclos Norte, por lo que no tiene derecho a la revisión gratuita en los seis meses siguientes. Además, no se trata de una revisión básica o completa, sino de trabajos específicos: purgar los dos frenos hidráulicos y centrar la rueda trasera.\n\nVerificamos los tiempos según la ficha de tarifas:\n\n- Purgar un freno hidráulico: 0.5 horas.  \n  Para dos frenos: 2 × 0.5 = 1 hora.  \n  A 30 euros por hora: 1 × 30 = 30 euros.\n\n- Centrar la rueda trasera: 0.5 horas.  \n  0.5 × 30 = 15 euros.\n\nTotal de mano de obra: 30 + 15 = 45 euros.\n\nNo se cambian piezas, por lo que no se incluyen costes de piezas.\n\nNo hay servicios incluidos ni descuentos aplicables (como la promoción de revisión gratuita, ya que no se hizo en el plazo de seis meses ni se trata de una revisión).\n\nNo hay recargos ni suplementos por ser una bicicleta eléctrica (no se menciona que sea eléctrica), ni por urgencia ni por recogida.\n\nPor lo tanto, el presupuesto correcto es de 45 euros.\n\nRESPUESTA: 45",
+    "acierta": true,
+    "importes": [
+     45.0,
+     45.0,
+     45.0
+    ],
+    "llamadas": 10,
+    "tokens_entrada": 24433,
+    "tokens_salida": 1158
+   },
+   {
+    "id": "P12",
+    "esperada": 0.0,
+    "respuesta": "El cliente compró la E-Trekking el 1 de diciembre de 2025 y realiza la visita el 8 de octubre de 2026.  \n\nPrimero, verificamos si está dentro del plazo de seis meses para la revisión gratuita:  \n- El plazo es de 6 meses (182 días).  \n- Días entre 2025-12-01 y 2026-10-08: 311 días.  \nComo 311 > 182, **ya ha pasado el plazo**, por lo que **no se aplica la revisión gratuita**.\n\nEl diagnóstico de batería indica que conserva el **64% de su capacidad**, lo que significa que **está fuera de garantía**.  \nSegún el manual (punto 3), el diagnóstico de batería se cobra **si la batería está fuera de garantía** (como en este caso).  \nPrecio del diagnóstico de batería: **25 euros**.\n\nAdemás, como se trata de una **bicicleta eléctrica**, se aplica un **suplemento de 0,25 horas de mano de obra** para desconectar y comprobar el sistema eléctrico.  \n- Tarifa por hora: 30 euros.  \n- Suplemento: 0,25 × 30 = **7,50 euros**.  \nEste suplemento se aplica siempre en bicicletas eléctricas, independientemente de si el trabajo está cubierto por garantía. Aquí, el diagnóstico de batería no está cubierto por garantía, por lo que se cobra.\n\nTotal del presupuesto:  \n- Diagnóstico de batería: 25 €  \n- Suplemento por electricidad: 7,50 €  \n**Suma total: 32,50 euros**\n\nRESPUESTA: 32.50",
+    "acierta": false,
+    "importes": [
+     null,
+     32.5,
+     25.0
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 22466,
+    "tokens_salida": 2192
+   },
+   {
+    "id": "P13",
+    "esperada": 32.5,
+    "respuesta": "El cliente compró la bicicleta eléctrica el 15 de septiembre de 2024. Hoy es 8 de octubre de 2026.  \n\nSe calculan los días entre ambas fechas:  \n- Desde: 2024-09-15  \n- Hasta: 2026-10-08  \nResultado: 753 días.  \n\nLa garantía del taller es de 24 meses (288 días). Como 753 > 288, la bicicleta ya ha pasado de la garantía.  \n\nEl diagnóstico de batería se cobra solo si la batería está en buen estado (70 % o más) o si la bicicleta está fuera de garantía. En este caso, como la bicicleta ya ha pasado de garantía, se cobra el diagnóstico.  \n\nSegún la ficha de tarifas, el **diagnóstico de batería** tiene un precio fijo de **25 euros**.  \n\nEl cliente indica que la batería conserva el 61 %, lo que está por debajo del 70 %, por lo que se necesitará sustituir la batería, pero la pregunta es: **¿cuánto paga por esa visita, sin contar la batería nueva?**  \n\nPor lo tanto, solo se cobra el diagnóstico de batería.  \n\nRESPUESTA: 25",
+    "acierta": false,
+    "importes": [
+     25.0,
+     25.0,
+     25.0
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 21945,
+    "tokens_salida": 1483
+   },
+   {
+    "id": "P14",
+    "esperada": 32.5,
+    "respuesta": "El cliente no tiene historial registrado, lo que significa que no hay información previa sobre la compra o entrega de la bicicleta. Sin embargo, el enunciado del problema dice que se trata de una **bicicleta eléctrica de otra tienda**, por lo que no aplica la promoción de revisión gratuita de Ciclos Norte (que solo aplica a bicicletas compradas en el taller).\n\n### Análisis del diagnóstico de batería:\n\n- Según la ficha de tarifas, el **diagnóstico de batería** cuesta **25 euros** y **se cobra siempre**, independientemente de si la batería conserva el 55 % o más.\n- El diagnóstico **incluye medir la capacidad que conserva la batería**, y en este caso, el 55 % es **menos del 70 %**, por lo que la batería está **fuera de garantía**.\n- El manual dice: *\"el diagnóstico se cobra solo si la batería está en buen estado (70 % o más) o si la bicicleta está fuera de garantía\"*.  \n  → En este caso, **la bicicleta está fuera de garantía**, por lo tanto, **se cobra el diagnóstico**.\n- Además, como es una **bicicleta eléctrica**, se aplica un **suplemento de 0,25 horas de mano de obra** para desconectar y comprobar el sistema eléctrico.  \n  → El precio por hora es de **30 euros**, por lo tanto:\n  - Suplemento = 0,25 × 30 = **7,50 euros**\n\n### Cálculo total (sin contar la batería nueva):\n- Diagnóstico de batería: 25 euros  \n- Suplemento de mano de obra por ser eléctrica: 7,50 euros  \n- Total = 25 + 7,50 = **32,50 euros**\n\nEste cálculo está completamente alineado con el manual:\n\n- El diagnóstico se cobra por estar fuera de garantía.\n- El suplemento de mano de obra por ser eléctrica se aplica siempre, independientemente de la garantía.\n- No se cobra la batería nueva, como se pide.\n\nLas otras propuestas:\n- Propuesta 2 y 3 dicen que el diagnóstico cuesta 25 euros, pero **ignoran el suplemento de mano de obra** por ser una bicicleta eléctrica, que **sí se aplica** según el manual.\n- El manual dice explícitamente que el suplemento se aplica a cualquier trabajo en una",
+    "acierta": false,
+    "importes": [
+     32.5,
+     25.0,
+     25.0
+    ],
+    "llamadas": 8,
+    "tokens_entrada": 18287,
+    "tokens_salida": 1438
+   },
+   {
+    "id": "P15",
+    "esperada": 44.0,
+    "respuesta": "El cliente compró la bicicleta el 3 de marzo de 2025. Hoy es 8 de octubre de 2026.\n\nSe calculan los días entre ambas fechas usando la herramienta de días entre:\n\n- Fecha de entrega: 2025-03-03\n- Fecha actual: 2026-10-08\n\nDías entre: 584 días.\n\nLa garantía es de 24 meses, que equivalen a 288 días (24 × 30 días aproximados). Como 584 días > 288 días, la bicicleta **ya ha pasado de la garantía**.\n\nLa garantía cubre **solo defectos de fabricación**, no el desgaste normal de piezas como la cadena. Por lo tanto, el cambio de cadena por desgaste **no está cubierto**.\n\nTrabajo a realizar: cambiar la cadena de 9 velocidades.\n\n- Tiempo del trabajo: 0.5 horas\n- Tarifa por hora: 30 €\n- Precio de la pieza: 29 €\n\nMano de obra: 0.5 × 30 = 15 €  \nPieza: 29 €  \nTotal: 15 + 29 = 44 €\n\nNo hay descuentos ni recargos aplicables porque:\n- No se trata de una revisión básica o completa en los 6 meses siguientes a la entrega.\n- No hay revisión gratuita ni descuento del 50% por estar dentro del plazo de la primera revisión.\n- No se aplica el descuento de garantía por defectos de fabricación.\n\nRESPUESTA: 44",
+    "acierta": true,
+    "importes": [
+     44.0,
+     44.0,
+     44.0
+    ],
+    "llamadas": 11,
+    "tokens_entrada": 26749,
+    "tokens_salida": 1733
+   },
+   {
+    "id": "P16",
+    "esperada": 93.0,
+    "respuesta": "El cliente compró la bicicleta el 12 de julio de 2026. El plazo de seis meses para la promoción de revisión gratuita termina el 10 de enero de 2027 (60 días después del 12 de julio de 2026). La primera revisión gratuita se realizó el 15 de septiembre de 2026, que está dentro de este plazo (65 días después del 12 de julio, que es menor que 180 días).\n\nSegún el manual:\n\n- La primera revisión básica es gratuita si se hace en los seis meses siguientes a la entrega.\n- Si se realiza en la misma visita que esa revisión básica, el cambio de piezas de desgaste (como las cubiertas) tiene un 50% de descuento en la mano de obra.\n- Las piezas se cobran al precio completo.\n\nTrabajo solicitado: cambiar las dos cubiertas de montaña.\n\n- Tiempo por cubierta: 0.25 horas → 2 × 0.25 = 0.50 horas\n- Tarifa por hora: 30 € → mano de obra sin descuento: 0.50 × 30 = 15 €\n- Descuento del 50% por hacerlo en la misma visita que la revisión básica: 15 × 0.5 = 7.50 €\n- Piezas: 2 × 39 € = 78 €\n\nTotal del presupuesto: 78 + 7.50 = 85.50 €\n\nRESPUESTA: 85.50",
+    "acierta": false,
+    "importes": [
+     93.0,
+     85.5,
+     85.5
+    ],
+    "llamadas": 12,
+    "tokens_entrada": 30869,
+    "tokens_salida": 1953
+   },
+   {
+    "id": "P17",
+    "esperada": 65.0,
+    "respuesta": "Primero, verificamos si el cliente está dentro del plazo de seis meses para la primera revisión básica.\n\nEl cliente compró la bicicleta el **25 de mayo de 2026** y hoy es el **8 de octubre de 2026**.\n\nCalculamos los días entre estas fechas:\n\n- Días entre 2026-05-25 y 2026-10-08: **136 días**.\n\nEl plazo para la primera revisión básica gratuita es de **6 meses**, es decir, **182 días**. Como 136 < 182, el cliente **está dentro del plazo**.\n\nPor lo tanto, la **revisión básica es gratuita**.\n\nAdemás, según el manual, **la mano de obra para cambiar piezas de desgaste tiene un 50% de descuento si se realiza en la misma visita que la primera revisión básica** (gratuita o completa con descuento). Este descuento aplica a la mano de obra del cambio de piezas, no a las piezas en sí.\n\nEl cliente desea:\n\n- Cambiar **2 cámaras**.\n- Cambiar **las pastillas de freno de las dos ruedas** (2 juegos).\n\n**Precio de las piezas:**\n- Cámara: 7 € cada una → 2 × 7 = 14 €\n- Pastillas de freno (juego de una rueda): 18 € cada una → 2 × 18 = 36 €\n- Total piezas: 14 + 36 = **50 €**\n\n**Mano de obra:**\n- Cambiar cámaras: 2 × 0.25 horas = 0.5 horas\n- Cambiar pastillas de freno: 2 × 0.25 horas = 0.5 horas\n- Total horas: 0.5 + 0.5 = 1.0 hora\n- Tarifa por hora: 30 € → mano de obra sin descuento: 1.0 × 30 = 30 €\n- **Descuento del 50% por estar dentro del plazo de revisión básica:** 50% de 30 € = 15 €\n- Mano de obra final: 30 € - 15 € = **15 €**\n\n**Revisión básica:** gratuita (incluida en el plazo)\n\n**Total a pagar:**  \nPiezas: 50 €  \nMano de obra (descuento): 15 €  \nTotal = 50 + 15 = **65 €**\n\nVerificamos las propuestas:\n\n- **Propuesta 1:** Correcta. Calcula",
+    "acierta": false,
+    "importes": [
+     null,
+     null,
+     80.0
+    ],
+    "llamadas": 11,
+    "tokens_entrada": 28261,
+    "tokens_salida": 2742
+   },
+   {
+    "id": "P18",
+    "esperada": 135.0,
+    "respuesta": "Ya tenemos los datos clave:\n\n- Fecha de compra: 30 de marzo de 2026  \n- Fecha actual: 8 de octubre de 2026  \n- Días entre ambas fechas: 192 días → **más de 6 meses** (6 meses = 180 días)  \n- Por lo tanto, **no se aplica la promoción de revisión básica gratuita** ni el descuento del 50% en mano de obra por cambiar piezas de desgaste en la misma visita.  \n- La bicicleta es de tipo \"Ruta Endurance\", que **no es eléctrica**, por lo que **no se aplica el suplemento de 0.25 horas de mano de obra** por sistema eléctrico.  \n- El servicio solicitado es una **revisión completa** (75 €), que ya incluye centrado de ruedas y purgado de frenos hidráulicos → **no se cobra aparte**.  \n- Se quiere cambiar la **cadena de 11 velocidades**.  \n  - Según la ficha de tarifas:  \n    - Precio de la pieza: **45 €**  \n    - Tiempo de mano de obra: **0.5 horas**  \n    - Tarifa por hora: **30 €**  \n    - Mano de obra: 0.5 × 30 = **15 €**  \n\nAsí que el costo total es:\n\n- Revisión completa: 75 €  \n- Cambio de cadena (pieza): 45 €  \n- Mano de obra para cambiar cadena: 15 €  \n\nSuma total: 75 + 45 + 15 = **135 €**\n\nVerifiquemos si hay algún error en las propuestas:\n\n- Propuesta 1: dice que no se cobra mano de obra para cambiar cadena. **Error**: el cambio de cadena requiere mano de obra (0.5 horas), que debe ser cobrada según el manual.  \n- Propuesta 2: incluye la mano de obra (15 €) y el precio de la pieza (45 €), total 60 € para el cambio de cadena, más 75 € de revisión → 135 €. Correcta.  \n- Propuesta 3: también llega a 135 €, con los mismos cálculos. Correcta.\n\nAmbas propuestas 2 y 3 son correctas en cuanto al cálculo, pero **Propuesta 1 es incorrecta** porque omite la mano de obra del cambio de cadena.\n\nPor lo tanto, la **propuesta correcta** es la que incluye la mano de obra por el cambio de cadena.\n\nRESPUESTA",
+    "acierta": false,
+    "importes": [
+     120.0,
+     135.0,
+     135.0
+    ],
+    "llamadas": 11,
+    "tokens_entrada": 26887,
+    "tokens_salida": 2503
+   },
+   {
+    "id": "P19",
+    "esperada": 127.5,
+    "respuesta": "Se analizan las tres propuestas con el manual del taller de Ciclos Norte:\n\n- **Propuesta 1**: Incluye la revisión eléctrica (55 €), las dos cubiertas (2 × 25 € = 50 €) y un suplemento de 0,25 horas de mano de obra por ser una bicicleta eléctrica (0,25 × 30 € = 7,50 €).  \n  Total: 55 + 50 + 7,50 = 112,50 €.  \n  Según el manual, la revisión eléctrica ya incluye el diagnóstico del sistema eléctrico y no requiere mano de obra adicional. El suplemento de 0,25 horas se aplica solo por ser una bicicleta eléctrica, y no se cobra la mano de obra para cambiar las cubiertas, ya que no se menciona en el servicio de revisión eléctrica.  \n  Además, el trabajo de cambiar las cubiertas se considera un trabajo suelto, por lo que debe tener su tiempo de mano de obra. Según la ficha, cambiar una cubierta lleva 0,25 horas.  \n  Por tanto, esta propuesta **omite la mano de obra para cambiar las cubiertas**, lo cual es incorrecto.\n\n- **Propuesta 2**: Incluye la revisión eléctrica (55 €), las dos cubiertas (50 €), la mano de obra para cambiar las cubiertas (2 × 0,25 horas = 0,5 horas × 30 € = 15 €) y el suplemento eléctrico (0,25 × 30 = 7,50 €).  \n  Total: 55 + 50 + 15 + 7,50 = 127,50 €.  \n  Esta propuesta está en línea con el manual:  \n  - La revisión eléctrica es un servicio fijo de 55 €.  \n  - Cambiar una cubierta lleva 0,25 horas de mano de obra.  \n  - El suplemento de 0,25 horas por ser una bicicleta eléctrica se aplica independientemente.  \n  Por lo tanto, esta propuesta **incluye correctamente todos los componentes del presupuesto**.\n\n- **Propuesta 3**: Solo suma la revisión eléctrica (55 €) y las piezas de las cubiertas (50 €), sin incluir la mano de obra de los cambios.  \n  Total: 105 €.  \n  Esta propuesta **omite la mano de obra necesaria para cambiar las cubiertas",
+    "acierta": false,
+    "importes": [
+     112.5,
+     127.5,
+     105.0
+    ],
+    "llamadas": 12,
+    "tokens_entrada": 31034,
+    "tokens_salida": 1704
+   },
+   {
+    "id": "P20",
+    "esperada": 102.5,
+    "respuesta": "El cliente desea una revisión básica y cambiar la cadena de 11 velocidades en una bicicleta eléctrica (E-Montaña 29) que no compró en Ciclos Norte. No se aplica la promoción de revisión básica gratuita, ya que solo se aplica para bicicletas compradas en el taller en los seis meses siguientes a la entrega.\n\nVerificamos si hay alguna fecha de entrega relevante. Como el cliente no tiene historial en el taller, no se puede saber la fecha de entrega exacta. Sin embargo, el cliente hizo la solicitud el 8 de octubre de 2026. Si se asume que la entrega fue hace al menos 6 meses (180 días), entonces no entra en la promoción de revisión básica gratuita.\n\nSegún la ficha de tarifas:\n- Revisión básica: 35 € (incluye ajuste de cambios, frenos, engrase de transmisión, presión y apriete de tornillos). No se cobra mano de obra aparte.\n- Cambiar cadena de 11 velocidades:\n  - Pieza: 45 €\n  - Mano de obra: 0.5 horas × 30 €/hora = 15 €\n- Suplemento por bicicleta eléctrica: 0.25 horas × 30 €/hora = 7.5 € (por desconectar y comprobar el sistema eléctrico)\n- Recogida y entrega a domicilio en Oviedo: 10 € (porque el presupuesto sin contar esta parte es de 35 + 45 + 15 + 7.5 = 102.5 €, que supera los 100 €, por lo que es gratuita)\n\nPor lo tanto, el cálculo es:\n- Revisión básica: 35 €\n- Pieza (cadena): 45 €\n- Mano de obra (cambio de cadena): 15 €\n- Suplemento eléctrico: 7.5 €\n- Recogida y entrega: 0 € (porque el presupuesto sin esta parte es 102.5 € > 100 €)\n\nTotal: 35 + 45 + 15 + 7.5 = 102.5 €\n\nRESPUESTA: 102.5",
+    "acierta": true,
+    "importes": [
+     102.5,
+     105.0,
+     105.0
+    ],
+    "llamadas": 16,
+    "tokens_entrada": 41890,
+    "tokens_salida": 2116
+   },
+   {
+    "id": "P21",
+    "esperada": 63.0,
+    "respuesta": "El cliente tiene una bicicleta de otra tienda, por lo que no aplica ninguna promoción de revisión gratuita ni descuentos por garantía. Se realiza una revisión básica de 35 €, que incluye ajuste de frenos, cambios, engrase y apriete de tornillos. Además, se cambia el cable de freno trasero, que requiere 0.5 horas de mano de obra a 30 € por hora, por lo que la mano de obra es 0.5 × 30 = 15 €. El cable de freno con funda cuesta 10 €.\n\nLa reparación es urgente (24 horas), por lo que se aplica un recargo del 20 % sobre la mano de obra del trabajo suelto (no sobre el servicio ni las piezas). El recargo es 20 % de 15 € = 3 €, por lo que la mano de obra con recargo es 15 + 3 = 18 €.\n\nEl costo total es:\n- Revisión básica: 35 €  \n- Mano de obra con recargo (cambio de cable de freno): 18 €  \n- Pieza (cable de freno con funda): 10 €  \nTotal = 35 + 18 + 10 = 63 €\n\nRESPUESTA: 63",
+    "acierta": true,
+    "importes": [
+     53.0,
+     63.0,
+     63.0
+    ],
+    "llamadas": 10,
+    "tokens_entrada": 24955,
+    "tokens_salida": 1591
+   },
+   {
+    "id": "P22",
+    "esperada": 10.0,
+    "respuesta": "El cliente compró la Fixie Norte el 14 de septiembre de 2026 y realiza la solicitud el 8 de octubre de 2026.  \n\nPrimero, verificamos si está dentro del plazo de seis meses para la revisión básica gratuita.  \n- El plazo es de 6 meses (180 días) a partir de la entrega.  \n- El 8 de octubre de 2026 está a 24 días del 14 de septiembre de 2026.  \n- Como 24 días < 180 días, está dentro del plazo.  \n\nPor lo tanto, **la revisión básica es gratuita** (no se cobra el servicio ni la mano de obra).  \n\nSe solicita **recogida y entrega a domicilio en Oviedo**.  \n- El servicio cuesta 10 euros.  \n- Se aplica el descuento de 10 euros si el presupuesto (sin contar la recogida) supera los 100 euros.  \n- En este caso, el presupuesto es 0 euros (revisión básica gratuita), por lo que **no se aplica el descuento**.  \n\nNo hay piezas ni trabajos adicionales. La bicicleta es una fixie, no eléctrica, por lo que **no hay suplemento por sistema eléctrico**.  \nNo hay recargo por urgencia, ya que no se especifica.  \n\nPor lo tanto, el costo total es solo el de la recogida y entrega: **10 euros**.  \n\nRESPUESTA: 10",
+    "acierta": true,
+    "importes": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "llamadas": 10,
+    "tokens_entrada": 25426,
+    "tokens_salida": 1745
+   },
+   {
+    "id": "P23",
+    "esperada": 174.0,
+    "respuesta": "Primero, verificamos las tarifas del taller según la ficha de tarifas:\n\n- Precio de las piezas:\n  - Cubierta de carretera: 35 € (correcto)\n  - Cámara: 7 € (correcto)\n  - Cadena de 11 velocidades: 45 € (correcto)\n\n- Tiempo de mano de obra:\n  - Cambiar cubierta: 0.25 horas\n  - Cambiar cámara: 0.25 horas\n  - Cambiar cadena: 0.5 horas\n  - Tarifa por hora: 30 €\n\nCalculamos el costo de las piezas:\n- 2 cubiertas: 2 × 35 = 70 €\n- 2 cámaras: 2 × 7 = 14 €\n- 1 cadena: 45 €\n- Total piezas: 70 + 14 + 45 = 129 €\n\nCalculamos la mano de obra:\n- Cambiar cubierta: 0.25 × 30 = 7.50 € por cubierta → 2 × 7.50 = 15 €\n- Cambiar cámara: 0.25 × 30 = 7.50 € por cámara → 2 × 7.50 = 15 €\n- Cambiar cadena: 0.5 × 30 = 15 €\n- Total mano de obra: 15 + 15 + 15 = 45 €\n\nTotal presupuesto: 129 + 45 = 174 €\n\nAhora evaluamos las propuestas:\n\n- **Propuesta 1**: Tiene correctamente las piezas (129 €) y la mano de obra (45 €), total 174 €. Los tiempos y precios de las piezas y mano de obra coinciden con el manual. Es correcta.\n- **Propuesta 2**: Dice que no se cobra mano de obra porque no hay servicio. Esto es incorrecto. Según el manual, cada trabajo suelto (como cambiar piezas) requiere mano de obra, a menos que se incluya en un servicio. Como el cliente no ha solicitado un servicio, sí se cobra la mano de obra. Por lo tanto, esta propuesta es incorrecta.\n- **Propuesta 3**: Aunque el cálculo de piezas es correcto, la mano de obra se calcula como 30 × (0.25 + 0.25 + 0.5) = 30 × 1.0 = 30 €, pero según el manual, cada trabajo debe tener su tiempo por hora: 0",
+    "acierta": false,
+    "importes": [
+     174.0,
+     129.0,
+     159.0
+    ],
+    "llamadas": 13,
+    "tokens_entrada": 31927,
+    "tokens_salida": 1549
+   },
+   {
+    "id": "P24",
+    "esperada": 40.0,
+    "respuesta": "El cliente compró la bicicleta el 8 de agosto de 2026 y hoy es el 8 de octubre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre 8 de agosto y 8 de octubre de 2026: 61 días.\n\nEl plazo para la primera revisión gratuita es de 6 meses (180 días). Como 61 días es menor que 180, **la primera revisión básica es gratuita**. Por lo tanto, si se realiza una **revisión completa**, se le descuenta el precio de la revisión básica (35 €), pero **la revisión completa ya incluye** los trabajos solicitados:\n\n- Centrado de las dos ruedas.\n- Purgado de los frenos hidráulicos.\n\nEstos trabajos no se cobran por separado, ya que están incluidos en el servicio de revisión completa.\n\nDel manual de tarifas:\n- Revisión completa: 75 € (incluye centrado de ruedas y purgado de frenos).\n\nNo se cambian piezas de desgaste, por lo que no se aplica el descuento del 50 % sobre la mano de obra para piezas de desgaste.\n\nLa bicicleta es una Trail Enduro, no eléctrica, por lo que **no se aplica el suplemento de 0.25 horas de mano de obra** por ser eléctrica.\n\nNo hay recargos por urgencia ni por recogida y entrega, ya que no se mencionan.\n\nPor lo tanto, el precio de la revisión completa es de 75 €, y como se está dentro del plazo de seis meses, se aplica el descuento de la revisión básica (35 €), pero **no se cobra la revisión básica**, ya que la revisión completa ya incluye sus contenidos.\n\nAsí que el importe total a pagar es el precio de la revisión completa: **75 euros**.\n\nRESPUESTA: 75",
+    "acierta": false,
+    "importes": [
+     75.0,
+     75.0,
+     75.0
+    ],
+    "llamadas": 13,
+    "tokens_entrada": 33871,
+    "tokens_salida": 1855
+   },
+   {
+    "id": "P25",
+    "esperada": 114.0,
+    "respuesta": "El cliente tiene una bicicleta de montaña (no eléctrica), y necesita cambiar la cadena (10 velocidades) y el piñón. El trabajo es urgente y se realizará en 24 horas, por lo que se aplica un recargo del 20 % sobre la mano de obra.\n\n**Mano de obra:**\n- Cambiar cadena: 0.5 horas a 30 €/hora = 0.5 × 30 = 15 €\n- Cambiar piñón: 0.5 horas a 30 €/hora = 0.5 × 30 = 15 €\n- Total de mano de obra sin recargo = 15 + 15 = 30 €\n\n**Recargo por reparación urgente (20 % sobre la mano de obra):**  \n30 × 1.20 = 36 € (confirmado con cálculo)\n\n**Piezas:**\n- Cadena de 10 velocidades: 29 € (según ficha de tarifas)\n- Piñón: 49 € (según ficha de tarifas)\n- Total de piezas = 29 + 49 = 78 €\n\n**Total del presupuesto:**  \nMano de obra con recargo + piezas = 36 + 78 = 114 €\n\nNo hay ninguna otra consideración (como garantía, revisión gratuita, o suplemento por bicicleta eléctrica), ya que la bicicleta no es eléctrica y no hay datos de entrega o fecha de compra que justifiquen descuentos o garantías.\n\nTodas las líneas están alineadas con el manual del taller. Las tarifas, los tiempos y los precios de las piezas se han verificado con la ficha de tarifas.\n\nRESPUESTA: 114",
+    "acierta": true,
+    "importes": [
+     114.0,
+     114.0,
+     114.0
+    ],
+    "llamadas": 9,
+    "tokens_entrada": 22245,
+    "tokens_salida": 1535
+   },
+   {
+    "id": "P26",
+    "esperada": 100.0,
+    "respuesta": "Primero, verificamos si la primera revisión básica es gratuita.\n\nEl cliente compró la bicicleta el 6 de abril de 2026. Hoy es el 8 de octubre de 2026.\n\nCalculamos los días entre ambas fechas:\n\n- Días entre 2026-04-06 y 2026-10-08: 185 días (por la herramienta `dias_entre`).\n\nEl plazo de seis meses es de 180 días. Como 185 > 180, el plazo de seis meses ha terminado.\n\nPor lo tanto, **la primera revisión básica no es gratuita**. Se cobra su precio: **35 €**.\n\nEl cliente desea cambiar las dos cubiertas urbanas.\n\nSegún la ficha de tarifas:\n- Precio de una cubierta urbana: 25 € → 2 × 25 = 50 € (piezas).\n- Tiempo de cambio de cubierta: 0.25 horas.\n- Tarifa por hora: 30 € → 0.25 × 30 = 7.50 € por cubierta.\n- Para dos cubiertas: 2 × 7.50 = 15 € (mano de obra).\n\nLa revisión básica ya incluye ajuste de cambios, frenos, engrase de transmisión, presión y apriete de tornillos, por lo que **no se cobra mano de obra adicional por esos trabajos**. Solo se cobra la mano de obra por el cambio de cubiertas.\n\nNo hay otros servicios, recargos ni suplementos:\n- No es una reparación urgente.\n- No es una bicicleta eléctrica, por lo que no hay suplemento de 0.25 horas para el sistema eléctrico.\n- No hay recogida ni entrega a domicilio mencionada.\n- No hay diagnóstico de batería ni otros servicios.\n\nSuma total:\n- Revisión básica: 35 €\n- Piezas (cubiertas): 50 €\n- Mano de obra (cambiar cubiertas): 15 €\n\nTotal: 35 + 50 + 15 = 100 €\n\nRESPUESTA: 100",
+    "acierta": true,
+    "importes": [
+     65.0,
+     85.0,
+     100.0
+    ],
+    "llamadas": 11,
+    "tokens_entrada": 27015,
+    "tokens_salida": 2064
+   },
+   {
+    "id": "P27",
+    "esperada": 58.5,
+    "respuesta": "El cliente compró la E-Urbana 400 el 15 de marzo de 2026. Hoy es 8 de octubre de 2026.\n\nPrimero, verificamos si hay descuento por revisión gratuita o por mano de obra de piezas de desgaste:\n\n- La promoción de revisión básica gratuita y el 50% de descuento en mano de obra para piezas de desgaste se aplica solo en los 6 meses siguientes a la entrega.\n- El 6 meses después de 15 de marzo de 2026 es el 15 de septiembre de 2026 (180 días).\n- La fecha de hoy (8 de octubre de 2026) está después de ese plazo, por lo que **no hay descuento** en la mano de obra para cambiar las pastillas de freno.\n\nEl trabajo es cambiar las pastillas de freno de las dos ruedas:\n\n- Según la ficha de tarifas:\n  - Cambiar pastillas de freno (una rueda): 0.25 horas de mano de obra y 18 € por juego.\n  - Para dos ruedas: 2 × 18 € = 36 € de piezas.\n  - Mano de obra: 0.25 horas × 2 = 0.50 horas.\n  - Tarifa por hora: 30 € → 0.50 × 30 = 15 €.\n\nComo la bicicleta es eléctrica (E-Urbana 400), se aplica un **suplemento de 0.25 horas de mano de obra** por visita para desconectar y comprobar el sistema eléctrico.\n\n- Suplemento eléctrico: 0.25 horas × 30 € = 7.50 €.\n\nTotal a pagar:\n- Piezas: 36 €\n- Mano de obra (trabajo): 15 €\n- Suplemento eléctrico: 7.50 €\n- Total: 36 + 15 + 7.50 = 58.50 €\n\nRESPUESTA: 58.50",
+    "acierta": true,
+    "importes": [
+     58.5,
+     51.0,
+     51.0
+    ],
+    "llamadas": 12,
+    "tokens_entrada": 32692,
+    "tokens_salida": 2267
+   },
+   {
+    "id": "P28",
+    "esperada": 24.5,
+    "respuesta": "El cliente tiene una bicicleta de carretera de otra tienda, por lo que no aplica ninguna promoción de revisión gratuita ni de garantía. El trabajo es cambiar la cámara de la rueda trasera.\n\nSegún la ficha de tarifas:\n- Tiempo para cambiar la cámara: 0.25 horas.\n- Tarifa por hora: 30 euros.\n- Mano de obra: 0.25 × 30 = 7.50 euros.\n- Precio de la pieza (cámara): 7 euros.\n\nTotal de mano de obra y pieza: 7.50 + 7 = 14.50 euros.\n\nSe solicita recogida y entrega a domicilio en Oviedo, por lo que se cobra 10 euros, ya que el presupuesto (sin contar el recargo) es de 14.50 euros, que no supera los 100 euros.\n\nNo hay trabajo eléctrico ni revisión, por lo que no hay suplemento por sistema eléctrico.\n\nTotal final: 14.50 + 10 = 24.50 euros.\n\nLas tres propuestas calculan correctamente el importe, y todos los datos se ajustan a las tarifas del taller. No hay errores en el cálculo ni en la aplicación de los servicios.\n\nRESPUESTA: 24.50",
+    "acierta": true,
+    "importes": [
+     24.5,
+     24.5,
+     24.5
+    ],
+    "llamadas": 10,
+    "tokens_entrada": 24419,
+    "tokens_salida": 1121
+   },
+   {
+    "id": "P29",
+    "esperada": 75.0,
+    "respuesta": "El cliente compró la bicicleta el 22 de julio de 2026. El plazo de seis meses para la promoción de revisión gratuita termina el 18 de enero de 2027 (22 de julio + 180 días). La solicitud de revisión completa se realiza el 8 de octubre de 2026, que está dentro de este plazo.\n\nSegún el manual, la revisión completa cuesta 75 euros y ya incluye la revisión básica, el centrado de las ruedas y el purgado de los frenos hidráulicos. No se cobra la mano de obra por estos trabajos aparte. Además, como se realiza dentro del plazo de seis meses, y se hace después de la primera revisión gratuita, se aplica el descuento del 50% en la mano de obra para cualquier pieza de desgaste que se cambie en la misma visita. Sin embargo, en este caso no se mencionan piezas de desgaste ni trabajos adicionales, solo la revisión completa.\n\nPor tanto, el presupuesto es simplemente el precio de la revisión completa, que es de 75 euros. No hay recargos ni servicios extra.\n\nRESPUESTA: 75",
+    "acierta": true,
+    "importes": [
+     75.0,
+     75.0,
+     75.0
+    ],
+    "llamadas": 12,
+    "tokens_entrada": 28918,
+    "tokens_salida": 1193
+   },
+   {
+    "id": "P30",
+    "esperada": 77.0,
+    "respuesta": "El cliente compró la bicicleta el 9 de septiembre de 2026 y hoy es el 8 de octubre de 2026. Calculamos los días entre esas fechas:\n\n- Días entre el 9 de septiembre y el 8 de octubre: 29 días.\n\nEl plazo de revisión gratuita es de 6 meses (180 días). Como 29 días es menor que 180, la primera revisión básica es gratuita. Sin embargo, el cliente desea una **revisión completa**, que no está incluida en la promoción de revisión básica gratuita. Además, quiere cambiar el **cable de cambio** y el **cable de freno delantero**.\n\n### Paso 1: Servicio\n- Revisión completa: 75 € (incluye centrado de ruedas y purgado de frenos hidráulicos, pero no las piezas).\n\n### Paso 2: Piezas\n- Cambiar cable de cambio: 12 €\n- Cambiar cable de freno delantero: 10 €\n- Total de piezas: 12 + 10 = 22 €\n\n### Paso 3: Mano de obra\n- La revisión completa ya incluye el centrado de ruedas y el purgado de frenos hidráulicos, por lo que no se cobra la mano de obra para esos trabajos.\n- Se añaden los trabajos de cambio de cables:\n  - Cambiar cable de cambio: 0.5 horas\n  - Cambiar cable de freno: 0.5 horas\n- Total de horas: 0.5 + 0.5 = 1 hora\n- Tarifa por hora: 30 €\n- Mano de obra: 1 × 30 = 30 €\n\n### Paso 4: Bicicleta eléctrica\nLa bicicleta es una Urbana 5, que es eléctrica. Por lo tanto, cualquier trabajo en una bicicleta eléctrica lleva un suplemento de 0.25 horas de mano de obra por visita para desconectar y comprobar el sistema eléctrico.\n\n- Suplemento eléctrico: 0.25 horas × 30 €/hora = 7.50 €\n\n### Paso 5: Descuentos\n- El descuento del 50 % en mano de obra para piezas de desgaste solo se aplica si se hace en la misma visita que la primera revisión básica (gratuita). Sin embargo, el cliente está haciendo una **revisión completa**, no una básica. Además, el descuento se aplica solo a la **mano de obra**, no al servicio. Como no se realiza una",
+    "acierta": false,
+    "importes": [
+     134.5,
+     null,
+     134.5
+    ],
+    "llamadas": 13,
+    "tokens_entrada": 35903,
+    "tokens_salida": 2525
+   }
+  ]
+ },
+ "debates con traza": [
+  {
+   "id": "P14",
+   "esperada": 32.5,
+   "respuesta": "RESPUESTA: 32.5",
+   "acierta": true,
+   "respuestas": [
+    {
+     "agente": "taller 1",
+     "texto": "El diagnóstico de batería se cobra solo si la batería está bien (es decir, si conserva el 70 % o más) o si la bicicleta está fuera de garantía. En este caso, la batería conserva el 55 %, que es menor al 70 %, por lo tanto, **no se cobra el diagnóstico de batería** porque no cumple con el criterio de estar \"bien\".\n\nPor lo tanto, el costo de la visita, sin contar la batería nueva, es de **0 euros**.\n\nRESPUESTA: 0"
+    },
+    {
+     "agente": "taller 2",
+     "texto": "El diagnóstico de batería cuesta 25 euros según la ficha de tarifas. El trabajo de diagnóstico incluye medir la capacidad que conserva la batería, y en este caso, como conserva el 55 % (menos del 70 %), se considera que está fuera de garantía. Sin embargo, el diagnóstico se cobra siempre, independientemente del porcentaje.\n\nAdemás, como es una bicicleta eléctrica, se aplica un suplemento de 0,25 horas de mano de obra por visita para desconectar y comprobar el sistema eléctrico. Este suplemento se cobra al precio por hora del taller: 30 euros por hora.\n\nCálculo del suplemento de mano de obra:  \n0,25 horas × 30 euros/hora = 7,50 euros.\n\nTotal de la visita (sin contar la batería nueva):  \nDiagnóstico de batería: 25 euros  \nSuplemento de mano de obra (eléctrica): 7,50 euros  \nTotal: 25 + 7,50 = 32,50 euros.\n\nRESPUESTA: 32.50"
+    },
+    {
+     "agente": "taller 3",
+     "texto": "El diagnóstico de batería tiene un precio de 25 euros, según la ficha de tarifas del taller. Como el diagnóstico se realiza para comprobar que la batería conserva el 55 % de su capacidad (menos del 70 %), se realiza el diagnóstico, y no se cobra la sustitución de la batería. Por lo tanto, el costo de la visita, sin contar la batería nueva, es solo el diagnóstico.\n\nRESPUESTA: 25"
+    },
+    {
+     "agente": "taller 1, ronda 2",
+     "texto": "El cliente tiene una bicicleta eléctrica, y se pide el costo de la visita para un diagnóstico de batería, sin contar la batería nueva.\n\nSegún el **manual del taller**:\n\n- El **diagnóstico de batería se cobra solo si la batería está bien (conserva el 70 % o más) o si la bicicleta está fuera de garantía**.\n- En este caso, la batería conserva el **55 %**, que es **menos del 70 %**, por lo tanto, **está fuera de garantía**.\n- Como está fuera de garantía, **sí se cobra el diagnóstico de batería**.\n\nAdemás, como es una **bicicleta eléctrica**, se aplica un **suplemento de 0,25 horas de mano de obra** para desconectar y comprobar el sistema eléctrico. Este suplemento se cobra al precio por hora del taller.\n\nDel manual:\n- Tarifa por hora: **30 euros/hora**\n- Diagnóstico de batería: **25 euros**\n\nCálculo del suplemento de mano de obra:\n0,25 horas × 30 euros/hora = 7,50 euros\n\nTotal de la visita (sin contar la batería nueva):\n- Diagnóstico de batería: 25 euros  \n- Suplemento de mano de obra (por ser eléctrica): 7,50 euros  \nTotal = 25 + 7,50 = **32,50 euros**\n\nEste cálculo está alineado con el manual: el diagnóstico se cobra cuando la batería está fuera de garantía (55% < 70%), y el suplemento por ser eléctrica se aplica siempre en una visita a una bicicleta eléctrica, independientemente de la garantía.\n\nRESPUESTA: 32.50"
+    },
+    {
+     "agente": "taller 2, ronda 2",
+     "texto": "Según el manual del taller:\n\n- El diagnóstico de batería se cobra **solo si la batería está bien (conserva el 70 % o más) o si la bicicleta está fuera de garantía**.\n- En este caso, la batería conserva el **55 %**, que es **menor al 70 %**, por lo tanto, **no está bien** y **no se cumple el criterio de cobro del diagnóstico**.\n- Por lo tanto, **no se cobra el diagnóstico de batería**.\n\nAdemás, como se trata de una bicicleta eléctrica, se aplica un **suplemento de 0,25 horas de mano de obra** para desconectar y comprobar el sistema eléctrico, **siempre que el trabajo no esté cubierto por la garantía**.\n\nSin embargo, el diagnóstico de batería **no se cobra** en este caso, así que no hay ninguna base para cobrar el diagnóstico.\n\nEl suplemento de mano de obra se aplica por ser una bicicleta eléctrica, y se cobra al precio por hora del taller: **30 euros por hora**.\n\nCálculo del suplemento:  \n0,25 horas × 30 euros/hora = 7,50 euros.\n\nEste suplemento se aplica **independientemente del diagnóstico**, ya que el manual dice que se cobra \"cualquier trabajo en una eléctrica\" con este suplemento, **a menos que todo lo que se haga esté cubierto por la garantía**. Aquí, no se está haciendo ninguna reparación de piezas, solo se hace el diagnóstico, que no se cobra, pero el suplemento de mano de obra se aplica por el hecho de que es una eléctrica.\n\nPero atención: el manual dice que **el diagnóstico de batería se cobra solo si está bien o si está fuera de garantía**. Aquí, está fuera de garantía (por tener menos del 70 %), entonces **sí se cobra el diagnóstico**.\n\nRevisión clave:\n\n- La batería conserva el 55 % → **menos del 70 %** → **está fuera de garantía**.\n- Por lo tanto, **sí se cobra el diagnóstico de batería** (25 euros).\n- Además, como es una bicicleta eléctrica, se aplica el suplemento de 0,25 horas de mano de obra (30 euros/hora) → 7,50 euros.\n\nTotal de la visita (sin contar la batería nueva):  \nDiagn"
+    },
+    {
+     "agente": "taller 3, ronda 2",
+     "texto": "Según el manual del taller:\n\n- El diagnóstico de batería se cobra **solo si la batería está bien (conserva el 70 % o más) o si la bicicleta está fuera de garantía**.\n- En este caso, la batería conserva el **55 %**, que es **menor al 70 %**, por lo tanto, **no está en condiciones de estar \"bien\"**.\n- Como **no está en condiciones de estar \"bien\"**, **no se cobra el diagnóstico de batería**.\n- Sin embargo, como se trata de una **bicicleta eléctrica**, se aplica un **suplemento de 0,25 horas de mano de obra** para desconectar y comprobar el sistema eléctrico.\n- El precio por hora del taller es de **30 euros**.\n- Por lo tanto, el suplemento de mano de obra es:  \n  0,25 × 30 = 7,50 euros.\n\nEl diagnóstico **no se cobra**, pero el suplemento de mano de obra **sí se cobra** porque es un trabajo necesario en bicicletas eléctricas, independientemente del estado de la batería.\n\nTotal de la visita (sin contar la batería nueva):  \nSolo el suplemento de mano de obra: **7,50 euros**.\n\nRESPUESTA: 7.50"
+    }
+   ]
+  },
+  {
+   "id": "P16",
+   "esperada": 93.0,
+   "respuesta": "RESPUESTA: 85.5",
+   "acierta": false,
+   "respuestas": [
+    {
+     "agente": "taller 1",
+     "texto": "El cliente compró la bicicleta el 12 de julio de 2026, y la primera revisión gratuita fue en septiembre (asumimos que el 15 de septiembre, como fecha de referencia). Calculamos los días entre ambas fechas:\n\n- Días entre 12 de julio y 15 de septiembre: 65 días.\n\nComo 65 días son más de 6 meses (6 meses = 180 días), la promoción de revisión gratuita (que solo aplica en los 6 meses siguientes a la entrega) ya ha expirado. Por lo tanto, no hay descuento en la revisión básica ni en la mano de obra para cambiar piezas de desgaste.\n\nEl cliente quiere cambiar las dos cubiertas de montaña. Según la ficha de tarifas:\n\n- Cambiar una cubierta: 0.25 horas de mano de obra a 30 €/hora = 0.25 × 30 = 7.50 €\n- Pieza: cubierta de montaña = 39 €\n\nComo se cambian dos cubiertas:\n\n- Mano de obra: 2 × 7.50 = 15 €\n- Piezas: 2 × 39 = 78 €\n\nTotal: 15 + 78 = 93 €\n\nNo hay recargos ni servicios extra, ya que no se trata de una reparación urgente ni de una bicicleta eléctrica.\n\nRESPUESTA: 93"
+    },
+    {
+     "agente": "taller 2",
+     "texto": "El cliente compró la bicicleta el 12 de julio de 2026, y la primera revisión gratuita se realizó el 15 de septiembre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre 12-07-2026 y 15-09-2026: 65 días.\n\nEste plazo es menor que los 6 meses (180 días), por lo que la primera revisión básica es gratuita y se aplica el descuento del 50 % en la mano de obra para cambiar las piezas de desgaste, aunque solo se aplica si se hace en la misma visita que la revisión básica.\n\nEl trabajo solicitado es cambiar las dos cubiertas de montaña.\n\n- Tiempo por cambiar una cubierta: 0.25 horas.\n- Tiempo total: 0.25 × 2 = 0.50 horas.\n- Tarifa por hora: 30 euros.\n- Mano de obra: 0.50 × 30 = 15 euros.\n\nEl precio de cada cubierta de montaña es de 39 euros.\n- Dos cubiertas: 39 × 2 = 78 euros.\n\nComo el trabajo se hace en la misma visita que la revisión básica (gratis), la mano de obra tiene un 50 % de descuento:\n- Mano de obra descuento: 15 × 0.5 = 7.50 euros.\n\nTotal del presupuesto:\n- Piezas: 78 euros\n- Mano de obra (descuento): 7.50 euros\n- Total: 78 + 7.50 = 85.50 euros\n\nRESPUESTA: 85.50"
+    },
+    {
+     "agente": "taller 3",
+     "texto": "El cliente compró la bicicleta el 12 de julio de 2026, y la primera revisión gratuita se hizo el 15 de septiembre de 2026. Calculamos los días entre estas fechas:\n\n- Días entre 12 de julio y 15 de septiembre: 65 días.\n\nComo 65 días es menor que 180 (6 meses), la primera revisión básica es gratuita, y el cliente está dentro del plazo de seis meses para la promoción.\n\nAhora, el cliente quiere cambiar las dos cubiertas de montaña. Según el manual:\n\n- Cambiar una cubierta cuesta 0.25 horas de mano de obra y la pieza cuesta 39 €.\n- El trabajo de cambiar una cubierta se cobra con el precio de la pieza y la mano de obra.\n\nEl precio por hora es de 30 €.\n\n**Cálculo:**\n\n- Mano de obra por cubierta: 0.25 horas × 30 € = 7.50 €\n- Pieza por cubierta: 39 €\n- Dos cubiertas:  \n  - Mano de obra: 2 × 7.50 = 15 €  \n  - Piezas: 2 × 39 = 78 €  \n  - Total = 15 + 78 = 93 €\n\nAdemás, como la revisión básica fue gratuita y se hizo en el mismo plazo, el trabajo de cambiar las cubiertas se hace en la misma visita, por lo que se aplica el **50% de descuento en la mano de obra**.\n\n- Descuento en mano de obra: 50% de 15 € = 7.50 €  \n- Mano de obra con descuento: 15 - 7.50 = 7.50 €  \n- Piezas: 78 € (sin descuento, como se indica en el manual)\n\nTotal final = 7.50 + 78 = 85.50 €\n\nRESPUESTA: 85.50"
+    },
+    {
+     "agente": "taller 1, ronda 2",
+     "texto": "El cliente compró la bicicleta el 12 de julio de 2026, y la primera revisión gratuita se realizó el 15 de septiembre de 2026.  \n\nCalculamos los días entre ambas fechas:  \n- Días entre 2026-07-12 y 2026-09-15: 65 días.  \n\nEl plazo de promoción es de **6 meses (180 días)**. Como 65 días < 180, el cliente **está dentro del plazo** para la primera revisión básica gratuita y, por lo tanto, **aplica el descuento del 50% en la mano de obra** para cambiar piezas de desgaste si se realiza en la misma visita que la revisión básica.  \n\nEl cliente quiere cambiar **dos cubiertas de montaña**.  \n\nSegún la ficha de tarifas:  \n- Tiempo para cambiar una cubierta: 0.25 horas  \n- Precio de la pieza: 39 €  \n\n**Cálculo detallado:**  \n- Mano de obra por cubierta: 0.25 horas × 30 €/hora = 7.50 €  \n- Mano de obra total para 2 cubiertas: 2 × 7.50 = 15 €  \n- Piezas: 2 × 39 € = 78 €  \n\nComo el trabajo se realiza **en la misma visita que la revisión básica (gratuita)**, se aplica el **descuento del 50% en la mano de obra**:  \n- Mano de obra con descuento: 15 € × 0.5 = 7.50 €  \n\n**Total del presupuesto:**  \n- Piezas: 78 €  \n- Mano de obra (descuento): 7.50 €  \n- Total: 78 + 7.50 = 85.50 €  \n\nEl manual indica claramente que:  \n- La revisión básica es gratuita en los 6 meses siguientes a la entrega.  \n- Si se cambian piezas de desgaste en la misma visita, se aplica el 50% de descuento en la mano de obra.  \n- Las piezas se cobran a su precio completo.  \n\nTodos los cálculos se ajustan al manual. El compañero que dice 85.50 está correcto.  \n\nRESPUESTA: 85.50"
+    },
+    {
+     "agente": "taller 2, ronda 2",
+     "texto": "El cliente compró la bicicleta el 12 de julio de 2026 y realizó la primera revisión básica el 15 de septiembre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre 12-07-2026 y 15-09-2026: 65 días.\n\nEl plazo promocional para la primera revisión básica gratuita es de **6 meses (180 días)** desde la entrega. Como 65 días < 180 días, el cliente **está dentro del plazo** y la revisión básica es **gratuita**.\n\nAdemás, el manual establece que **si se cambian piezas de desgaste en la misma visita que la primera revisión básica**, se aplica un **descuento del 50% en la mano de obra**. Este descuento se aplica solo en la mano de obra, no en las piezas.\n\nEl trabajo solicitado es **cambiar las dos cubiertas de montaña**.\n\nDe la ficha de tarifas:\n- Tiempo por cambiar una cubierta: 0.25 horas\n- Tarifa por hora: 30 €\n- Precio de una cubierta de montaña: 39 €\n\n**Cálculo detallado:**\n\n1. **Mano de obra**:\n   - 2 cubiertas × 0.25 horas = 0.50 horas\n   - 0.50 horas × 30 € = 15 €\n   - Descuento del 50% por ser en la misma visita que la revisión básica: 15 € × 0.5 = 7.50 €\n\n2. **Piezas**:\n   - 2 cubiertas × 39 € = 78 € (no se aplica descuento)\n\n3. **Total del presupuesto**:\n   - Mano de obra (descuento): 7.50 €\n   - Piezas: 78 €\n   - Total: 7.50 + 78 = 85.50 €\n\nNo hay otros servicios ni recargos: no es una reparación urgente, no es una bicicleta eléctrica, y no se menciona recogida ni entrega.\n\nEl cálculo está alineado con el manual: revisión básica gratuita dentro del plazo → descuento del 50% en mano de obra para piezas de desgaste en la misma visita.\n\nRESPUESTA: 85.50"
+    },
+    {
+     "agente": "taller 3, ronda 2",
+     "texto": "El cliente compró la bicicleta el 12 de julio de 2026, y la primera revisión gratuita se realizó el 15 de septiembre de 2026.  \n\n**Cálculo de los días entre las fechas:**  \n- Días entre 12-07-2026 y 15-09-2026: 65 días.  \n- 6 meses = 180 días.  \n- Como 65 días < 180 días, el cliente está dentro del plazo de seis meses para la promoción.  \n\nPor lo tanto:  \n- La primera revisión básica es gratuita.  \n- El trabajo de cambiar las piezas de desgaste (como las cubiertas) realizado en la misma visita que esta revisión básica tiene un **50% de descuento en la mano de obra**.  \n\nEl cliente quiere cambiar **dos cubiertas de montaña**.  \n\n**Datos de la ficha de tarifas:**  \n- Cambiar una cubierta: 0.25 horas de mano de obra a 30 €/hora → 0.25 × 30 = 7.50 €  \n- Precio de la pieza: 39 € por cubierta de montaña  \n\n**Cálculo total:**  \n- Mano de obra (2 cubiertas): 2 × 0.25 = 0.50 horas → 0.50 × 30 = 15 €  \n- Piezas: 2 × 39 = 78 €  \n- Descuento en mano de obra (por estar dentro del plazo de revisión gratuita): 50% de 15 € = 7.50 €  \n- Mano de obra con descuento: 15 - 7.50 = 7.50 €  \n- Total: 7.50 (mano de obra) + 78 (piezas) = 85.50 €  \n\nNo hay recargos ni servicios extra, ya que no se trata de una reparación urgente ni de una bicicleta eléctrica.  \n\nTampoco se aplica el descuento en las piezas, como indica el manual.  \n\nRESPUESTA: 85.50"
+    }
+   ]
+  },
+  {
+   "id": "P18",
+   "esperada": 135.0,
+   "respuesta": "RESPUESTA: 142.5",
+   "acierta": false,
+   "respuestas": [
+    {
+     "agente": "taller 1",
+     "texto": "El cliente no tiene historial registrado en el taller, por lo que no hay información previa de trabajos realizados. Como la compra fue el 30 de marzo de 2026, y hoy es 8 de octubre de 2026, calculamos los días entre ambas fechas:\n\n- Días entre 2026-03-30 y 2026-10-08: 192 días.\n\nComo el plazo para la primera revisión básica es de 6 meses (180 días), y 192 días superan ese plazo, **la revisión básica no es gratuita**, y no se aplica el descuento en piezas ni en mano de obra por estar fuera del plazo.\n\nEl cliente quiere hacer una **revisión completa**, que cuesta **75 euros** (incluye centrado de ruedas y purgado de frenos hidráulicos). Además, quiere **cambiar la cadena**, que es de 11 velocidades.\n\n- Precio de la cadena de 11 velocidades: **45 euros**.\n- El trabajo de cambiar la cadena lleva **0.5 horas** de mano de obra.\n- Tarifa por hora: **30 euros/hora**.\n- Mano de obra por 0.5 horas: 0.5 × 30 = 15 euros.\n\nEl servicio de revisión completa **ya incluye** el centrado de ruedas y el purgado de frenos hidráulicos, por lo que no se cobra aparte. El cambio de cadena no forma parte del servicio, así que se cobra su mano de obra y su pieza.\n\nTotal del presupuesto:\n- Revisión completa: 75 €\n- Mano de obra para cambiar cadena: 15 €\n- Pieza de cadena (11 velocidades): 45 €\n\nSuma: 75 + 15 + 45 = 135 €\n\nAdemás, como se trata de una bicicleta eléctrica (Ruta Endurance), se aplica un **suplemento de 0.25 horas de mano de obra** para desconectar y comprobar el sistema eléctrico.\n\n- Suplemento: 0.25 × 30 = 7.50 €\n\nTotal final: 135 + 7.50 = 142.50 €\n\nRESPUESTA: 142.50"
+    },
+    {
+     "agente": "taller 2",
+     "texto": "El cliente compró la bicicleta el 30 de marzo de 2026. Hoy es 8 de octubre de 2026. Calculamos los días entre esas fechas:\n\nDías entre 30-03-2026 y 08-10-2026 = 192 días.\n\nComo el plazo de seis meses (180 días) ha pasado (192 > 180), la revisión básica no es gratuita, y no hay descuento en la mano de obra para piezas de desgaste.\n\nEl cliente desea una **revisión completa** y cambiar la **cadena de 11 velocidades**.\n\n- **Revisión completa**: 75 € (incluye centrado de ruedas y purgado de frenos hidráulicos).\n- **Cambiar cadena de 11 velocidades**: \n  - Tiempo: 0.5 horas.\n  - Tarifa por hora: 30 €.\n  - Mano de obra: 0.5 × 30 = 15 €.\n  - Precio de la pieza: 45 €.\n\nLa revisión completa ya incluye el centrado y el purgado de frenos, por lo que no se cobra más por esos trabajos.\n\nEl trabajo de cambiar la cadena se cobra aparte por mano de obra y por pieza.\n\nTotal:\n- Revisión completa: 75 €\n- Mano de obra para cambiar cadena: 15 €\n- Pieza de cadena: 45 €\n\nSuma: 75 + 15 + 45 = 135 €\n\nRESPUESTA: 135"
+    },
+    {
+     "agente": "taller 3",
+     "texto": "El cliente compró la bicicleta el 30 de marzo de 2026, y hoy es 8 de octubre de 2026. Calculamos los días entre ambas fechas:\n\nDías entre 2026-03-30 y 2026-10-08 = 192 días.\n\nComo 192 días superan los 6 meses (que son 180 días), la promoción de revisión gratuita para las primeras 6 meses no aplica. Por tanto, no hay descuento en la revisión básica ni en la mano de obra para cambiar piezas de desgaste.\n\nEl trabajo solicitado es:\n\n- Revisión completa: precio de 75 euros (incluye centrado de ruedas y purgado de frenos hidráulicos).\n- Cambiar cadena de 11 velocidades: \n  - Tiempo: 0.5 horas a 30 euros por hora → 0.5 × 30 = 15 euros.\n  - Precio de la pieza: 45 euros.\n\nSuma total:\n75 (revisión completa) + 15 (mano de obra para cambiar cadena) + 45 (precio de la cadena) = 135 euros.\n\nRESPUESTA: 135"
+    },
+    {
+     "agente": "taller 1, ronda 2",
+     "texto": "El cliente compró la bicicleta el 30 de marzo de 2026. Hoy es 8 de octubre de 2026.  \n\nSe calculan los días entre ambas fechas:  \n- Días entre 2026-03-30 y 2026-10-08: **192 días**.  \n\nEl plazo para la primera revisión básica gratuita es de **6 meses (180 días)**. Como 192 > 180, **la revisión básica no es gratuita**, y **no se aplica el descuento del 50% en mano de obra para piezas de desgaste** en esta visita.  \n\nEl cliente desea:  \n- Una **revisión completa** (precio: 75 €), que incluye:  \n  - Centrado de las dos ruedas  \n  - Purgado de los frenos hidráulicos  \n  → **No se cobra aparte** por estos trabajos.  \n\n- Cambiar la **cadena de 11 velocidades**.  \n  - Tiempo: 0.5 horas  \n  - Tarifa por hora: 30 € → mano de obra: 0.5 × 30 = **15 €**  \n  - Precio de la pieza: **45 €** (según la ficha de tarifas)  \n\nSuma de costes:  \n- Revisión completa: 75 €  \n- Mano de obra para cambiar cadena: 15 €  \n- Pieza de cadena: 45 €  \n→ Total: 75 + 15 + 45 = **135 €**  \n\nAhora, ¿se aplica el suplemento para bicicletas eléctricas?  \n- La bicicleta es una **Ruta Endurance**, que es eléctrica.  \n- El manual dice: *cualquier trabajo en una eléctrica lleva un suplemento de 0,25 horas de mano de obra por visita*, para desconectar y comprobar el sistema eléctrico.  \n- **No se cobra si todo lo que se hace en la visita lo cubre la garantía**.  \n\n¿Se aplica la garantía?  \n- La garantía cubre defectos de fabricación, no piezas de desgaste.  \n- El cambio de cadena es una pieza de desgaste, por lo que **no está cubierto por la garantía**.  \n- Por tanto, **sí se aplica el suplemento de 0.25 horas de mano de obra**.  \n\nSuplemento:  \n- 0.25 horas × 30 € = **7.50 €**  \n\nTotal"
+    },
+    {
+     "agente": "taller 2, ronda 2",
+     "texto": "El cliente compró la bicicleta el 30 de marzo de 2026. Hoy es 8 de octubre de 2026.  \n\nSe calculan los días entre ambas fechas:  \n- Días entre 2026-03-30 y 2026-10-08 = 192 días.  \n\nEl plazo para la primera revisión básica gratuita es de 6 meses (180 días). Como 192 > 180, **la revisión básica no es gratuita**, y **no se aplica descuento en la mano de obra para piezas de desgaste**.  \n\nEl cliente solicita:  \n- **Revisión completa**: precio de 75 € (incluye centrado de ruedas y purgado de frenos hidráulicos).  \n- **Cambiar cadena de 11 velocidades**:  \n  - Tiempo: 0.5 horas.  \n  - Tarifa por hora: 30 € → mano de obra: 0.5 × 30 = 15 €.  \n  - Precio de la pieza: 45 € (según la ficha de tarifas).  \n\nLa revisión completa ya incluye el centrado de ruedas y el purgado de frenos, por lo que no se cobra aparte.  \n\n**Importante**: El cliente tiene una bicicleta eléctrica (Ruta Endurance). Según el manual (artículo 4), **cualquier trabajo en una bicicleta eléctrica lleva un suplemento de 0.25 horas de mano de obra** para desconectar y comprobar el sistema eléctrico. Este suplemento se aplica **por cada visita**, independientemente de si el trabajo está cubierto por garantía o no.  \n\n- Suplemento de mano de obra: 0.25 horas × 30 € = 7.50 €.  \n\n**Cálculo total del presupuesto**:  \n- Revisión completa: 75 €  \n- Mano de obra para cambiar cadena: 15 €  \n- Pieza de cadena: 45 €  \n- Suplemento eléctrico: 7.50 €  \n\nSuma: 75 + 15 + 45 + 7.50 = 142.50 €  \n\nRESPUESTA: 142.50"
+    },
+    {
+     "agente": "taller 3, ronda 2",
+     "texto": "El cliente compró la bicicleta el 30 de marzo de 2026, y hoy es 8 de octubre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre 2026-03-30 y 2026-10-08: 192 días.\n\nEl plazo para la primera revisión básica gratuita es de 6 meses (180 días). Como 192 > 180, la promoción no aplica. Por tanto, no hay descuento en la revisión básica ni en la mano de obra para piezas de desgaste.\n\nEl cliente desea una **revisión completa** y cambiar la **cadena de 11 velocidades**.\n\n- **Revisión completa**: 75 € (incluye centrado de ruedas y purgado de frenos hidráulicos). Este servicio ya incluye los trabajos mencionados, por lo que no se cobra aparte.\n- **Cambiar cadena de 11 velocidades**:\n  - Tiempo: 0.5 horas.\n  - Tarifa por hora: 30 €.\n  - Mano de obra: 0.5 × 30 = 15 €.\n  - Precio de la pieza: 45 € (según la ficha de tarifas, cadena de 11 o 12 velocidades cuesta 45 €).\n\nSuma de costes:\n- Revisión completa: 75 €\n- Mano de obra para cambiar cadena: 15 €\n- Pieza de cadena: 45 €  \nTotal: 75 + 15 + 45 = 135 €\n\n**¿Se aplica el suplemento por ser una bicicleta eléctrica?**\n\nLa bicicleta es una Ruta Endurance, que es una bicicleta eléctrica. Según el manual (artículo 4), cualquier trabajo en una bicicleta eléctrica lleva un suplemento de **0.25 horas de mano de obra** para desconectar y comprobar el sistema eléctrico.\n\nEste suplemento se aplica **siempre que el trabajo no esté cubierto por la garantía**. En este caso, el cliente no está en garantía (la garantía comienza a contar desde la entrega, y no se menciona que esté dentro del plazo), y además no se está haciendo un diagnóstico de batería ni reparación de sistema eléctrico. Por tanto, el suplemento se aplica.\n\n- Suplemento: 0.25 horas × 30 €/hora = 7.50 €\n\nTotal final: 135 +"
+    }
+   ]
+  },
+  {
+   "id": "P19",
+   "esperada": 127.5,
+   "respuesta": "RESPUESTA: 127.5",
+   "acierta": true,
+   "respuestas": [
+    {
+     "agente": "taller 1",
+     "texto": "El cliente no tiene un historial registrado en el taller, por lo que no se puede verificar si la bicicleta está en garantía ni si hay alguna revisión anterior que pueda beneficiarle. Como la bicicleta fue comprada en otra tienda, no se aplica la promoción de revisión gratuita en los seis meses siguientes a la entrega.\n\nEl cliente desea:\n\n1. **Revisión eléctrica**: precio de 55 € (incluye diagnóstico del motor y sistema eléctrico).\n2. **Cambiar las dos cubiertas**: cada cubierta cuesta 25 €, por lo que 2 × 25 € = 50 €.\n\nNo se cobra mano de obra por los trabajos sueltos porque la revisión eléctrica ya incluye el diagnóstico y comprobación del sistema eléctrico, pero no incluye el cambio de piezas. Sin embargo, el cambio de cubiertas es un trabajo suelto, por lo que se cobra el tiempo correspondiente.\n\n- Tiempo para cambiar una cubierta: 0.25 horas.\n- Tiempo para cambiar dos cubiertas: 0.25 × 2 = 0.50 horas.\n- Tarifa por hora: 30 €.\n- Mano de obra: 0.50 × 30 = 15 €.\n\nSuma total:\n- Revisión eléctrica: 55 €\n- Piezas (cubiertas): 50 €\n- Mano de obra (cambiar cubiertas): 15 €\n\nTotal = 55 + 50 + 15 = 120 €\n\nRESPUESTA: 120"
+    },
+    {
+     "agente": "taller 2",
+     "texto": "El cliente tiene una bicicleta eléctrica (E-Urbana 400), por lo que se aplica el servicio de revisión eléctrica y se deben cambiar las dos cubiertas.\n\n### Componentes del presupuesto:\n\n1. **Revisión eléctrica**:\n   - Precio: 55 € (incluye diagnóstico del motor y sistema eléctrico).\n\n2. **Cambio de cubiertas**:\n   - Cada cubierta cuesta 25 € (precio de la pieza).\n   - Dos cubiertas: 2 × 25 € = 50 €.\n   - Tiempo de mano de obra: 0.25 horas por cubierta → 2 × 0.25 = 0.5 horas.\n   - Tarifa por hora: 30 € → 0.5 × 30 = 15 €.\n\n3. **Suplemento por bicicleta eléctrica**:\n   - Se cobra un suplemento de 0.25 horas de mano de obra por visita para desconectar y comprobar el sistema eléctrico.\n   - 0.25 horas × 30 € = 7.5 €.\n\n**Total:**\n- Revisión eléctrica: 55 €\n- Piezas (cubiertas): 50 €\n- Mano de obra (cambiar cubiertas): 15 €\n- Suplemento eléctrico: 7.5 €\n\nSuma total:  \n55 + 50 + 15 + 7.5 = 127.5 €\n\nRESPUESTA: 127.50"
+    },
+    {
+     "agente": "taller 3",
+     "texto": "El cliente tiene una bicicleta eléctrica (E-Urbana 400), por lo que se aplica el servicio de revisión eléctrica, que cuesta 55 euros. Además, se desea cambiar las dos cubiertas.\n\nSegún la ficha de tarifas:\n- Cambiar una cubierta cuesta 25 euros, por lo que dos cubiertas cuestan 2 × 25 = 50 euros.\n- El trabajo de cambiar una cubierta lleva 0.25 horas de mano de obra. Como se cambian dos cubiertas, se necesitan 2 × 0.25 = 0.5 horas de mano de obra.\n- La tarifa por hora es de 30 euros, por lo que la mano de obra por 0.5 horas es 0.5 × 30 = 15 euros.\n\nLa revisión eléctrica ya incluye el diagnóstico del sistema eléctrico y no se cobra aparte. No hay descuentos aplicables porque la bicicleta no fue comprada en Ciclos Norte.\n\nPor tanto, el presupuesto total es:\n- Revisión eléctrica: 55 euros  \n- Piezas (dos cubiertas): 50 euros  \n- Mano de obra (cambiar dos cubiertas): 15 euros  \n\nTotal: 55 + 50 + 15 = 120 euros.\n\nRESPUESTA: 120"
+    },
+    {
+     "agente": "taller 1, ronda 2",
+     "texto": "El cliente no tiene historial registrado en el taller, por lo que no se puede verificar si la bicicleta está en garantía ni si hay alguna revisión anterior que pueda beneficiarle. Como la bicicleta fue comprada en otra tienda, no se aplica la promoción de revisión gratuita en los seis meses siguientes a la entrega.\n\nEl cliente desea:\n\n1. **Revisión eléctrica**: precio de 55 € (incluye diagnóstico del motor y sistema eléctrico, según la ficha de tarifas).\n2. **Cambiar las dos cubiertas**: cada cubierta cuesta 25 € (precio de la pieza), por lo que 2 × 25 € = 50 €.\n3. **Mano de obra para cambiar las cubiertas**: cada cubierta lleva 0.25 horas de trabajo → 2 × 0.25 = 0.50 horas. Tarifa por hora: 30 € → 0.50 × 30 = 15 €.\n\nAdemás, **la bicicleta es eléctrica**, por lo que según el manual (artículo 4), se cobra un **suplemento de 0,25 horas de mano de obra** por visita para desconectar y comprobar el sistema eléctrico.  \nEste suplemento se aplica **siempre que se haga un trabajo en una bicicleta eléctrica**, salvo que el trabajo esté cubierto por la garantía.  \nEn este caso, no hay garantía ni trabajo cubierto por ella, por lo que **se aplica el suplemento**.\n\n- Suplemento eléctrico: 0.25 horas × 30 € = 7.50 €\n\n**Cálculo del total:**\n- Revisión eléctrica: 55 €  \n- Piezas (cubiertas): 50 €  \n- Mano de obra (cambiar cubiertas): 15 €  \n- Suplemento eléctrico: 7.50 €  \n\nTotal = 55 + 50 + 15 + 7.50 = 127.50 €\n\nEste cálculo sigue el manual de forma estricta:\n- La revisión eléctrica está bien definida en la ficha de tarifas (55 €).\n- El cambio de cubiertas tiene precio de pieza (25 €) y tiempo (0.25 h).\n- El suplemento por bicicleta eléctrica se aplica en cualquier visita, como se especifica en el artículo 4.\n- No hay descuentos aplicables por garantía ni por revisión gratuita porque no se compró en Ciclos"
+    },
+    {
+     "agente": "taller 2, ronda 2",
+     "texto": "El cliente no tiene un historial registrado en el taller, por lo que no se puede verificar si la bicicleta está en garantía ni si hay alguna revisión anterior que pueda beneficiarle. Como la bicicleta fue comprada en otra tienda, no se aplica la promoción de revisión gratuita en los seis meses siguientes a la entrega.\n\nSe realiza una **revisión eléctrica** (servicio), que cuesta **55 €** según la ficha de tarifas. Este servicio incluye el diagnóstico del motor y del sistema eléctrico y la actualización del programa. No se cobra aparte la mano de obra por este servicio.\n\nSe desea **cambiar las dos cubiertas**:\n\n- Cada cubierta urbana cuesta **25 €** → 2 × 25 € = **50 €**.\n- El trabajo de cambiar una cubierta lleva **0.25 horas** de mano de obra → 2 × 0.25 = **0.50 horas**.\n- Tarifa por hora: **30 €** → 0.50 × 30 = **15 €** de mano de obra.\n\n**Suplemento por bicicleta eléctrica**:\n- Cualquier trabajo en una bicicleta eléctrica lleva un suplemento de **0.25 horas de mano de obra** para desconectar y comprobar el sistema eléctrico.\n- Este suplemento se cobra **siempre** que se realice un trabajo en una eléctrica, **aunque esté cubierto por garantía**.\n- 0.25 horas × 30 € = **7.50 €**.\n\n**Total del presupuesto**:\n- Revisión eléctrica: 55 €  \n- Piezas (cubiertas): 50 €  \n- Mano de obra (cambiar cubiertas): 15 €  \n- Suplemento eléctrico: 7.50 €  \n\nSuma: 55 + 50 + 15 + 7.50 = **127.50 €**\n\nEl manual indica que el suplemento de 0.25 horas de mano de obra por visita se cobra en cualquier trabajo en una bicicleta eléctrica, **no se exime por garantía** ni por servicios incluidos. Por tanto, debe incluirse.\n\nRESPUESTA: 127.50"
+    },
+    {
+     "agente": "taller 3, ronda 2",
+     "texto": "El cliente no tiene un historial registrado en el taller, por lo que no se puede verificar si la bicicleta está en garantía ni si hay una revisión anterior que pueda beneficiarle. Como la bicicleta fue comprada en otra tienda, no se aplica la promoción de revisión gratuita en los seis meses siguientes a la entrega.\n\nEl cliente desea:\n\n1. **Revisión eléctrica**:  \n   - Precio: 55 € (incluye diagnóstico del motor y sistema eléctrico y actualización del programa).  \n   - Según el manual, esta revisión ya incluye el diagnóstico del sistema eléctrico y no se cobra aparte.  \n   - **No se cobra mano de obra extra** por esta revisión, ya que es un servicio completo.\n\n2. **Cambiar las dos cubiertas**:  \n   - Cada cubierta cuesta 25 € (precio de la pieza).  \n   - Dos cubiertas: 2 × 25 € = 50 €.  \n   - Tiempo de mano de obra por cubierta: 0.25 horas (según la ficha de tarifas).  \n   - Para dos cubiertas: 2 × 0.25 = 0.50 horas.  \n   - Tarifa por hora: 30 € → 0.50 × 30 = 15 €.  \n   - Esta mano de obra se cobra porque es un trabajo suelto (cambio de pieza).\n\n3. **Suplemento por bicicleta eléctrica**:  \n   - El manual dice: \"cualquier trabajo en una eléctrica lleva un suplemento de 0,25 horas de mano de obra por visita, para desconectar y comprobar el sistema eléctrico\".  \n   - Este suplemento **se aplica siempre** que se haga un trabajo en una bicicleta eléctrica.  \n   - No se menciona que se exija si el trabajo ya está incluido en el servicio.  \n   - La revisión eléctrica ya incluye el diagnóstico, pero **no incluye el suplemento de 0.25 horas**.  \n   - El suplemento es **adicional** y se aplica por el hecho de que se trata de una bicicleta eléctrica, independientemente del servicio.  \n   - Por lo tanto, se cobra: 0.25 horas × 30 € = 7.50 €.\n\n**Total del presupuesto**:\n- Revisión eléctrica: 55 €  \n- Piezas (cubiertas): 50 €  \n- Mano de obra (cambiar cubiertas): 15 €"
+    }
+   ]
+  },
+  {
+   "id": "P20",
+   "esperada": 102.5,
+   "respuesta": "RESPUESTA: 102.5",
+   "acierta": true,
+   "respuestas": [
+    {
+     "agente": "taller 1",
+     "texto": "El cliente no tiene historial en el taller, por lo que no se puede aplicar ninguna promoción de revisión gratuita ni descuentos por garantía. La bicicleta no fue comprada en Ciclos Norte, por lo que no se aplica la promoción de revisión básica gratuita en los seis meses siguientes a la entrega.\n\nSe realiza una **revisión básica** (precio: 35 €), que incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos. Como se cambia la **cadena de 11 velocidades**, se cobra el precio de la pieza: 45 €. Además, como es una bicicleta eléctrica, se aplica un **suplemento de 0,25 horas de mano de obra** (por desconectar y comprobar el sistema eléctrico). \n\n- Mano de obra del suplemento: 0,25 horas × 30 €/hora = 7,50 €  \n- Pieza (cadena): 45 €  \n- Servicio (revisión básica): 35 €  \n\nTotal: 35 + 45 + 7,50 = 87,50 €  \n\nLa recogida y entrega a domicilio en Oviedo es gratis si el presupuesto (sin contar la recogida) supera los 100 €. Como 87,50 € no supera los 100 €, no se aplica el descuento, pero el servicio de recogida y entrega no se cobra como parte del presupuesto, ya que no se menciona como un cargo adicional en el enunciado.  \n\nPor lo tanto, el importe total a pagar es de 87,50 €.  \n\nRESPUESTA: 87.50"
+    },
+    {
+     "agente": "taller 2",
+     "texto": "El cliente quiere una revisión básica y cambiar la cadena de 11 velocidades en una E-Montaña 29 que no compró en Ciclos Norte.\n\nPrimero, verificamos si aplica la promoción de revisión gratuita. La promoción de revisión básica gratuita se aplica solo si la bicicleta se compra en Ciclos Norte y se hace la revisión en los seis meses siguientes a la entrega. Como el cliente no compró la bicicleta aquí, **no aplica** la revisión básica gratuita.\n\nPor tanto, se cobra el precio de la revisión básica: **35 €**.\n\nLuego, se cambia la cadena de 11 velocidades. El precio de la pieza es de **45 €**. El tiempo de trabajo para cambiar la cadena es de 0.5 horas. La tarifa por hora es de 30 €, por lo que la mano de obra es:\n\n0.5 horas × 30 € = 15 €\n\nEl trabajo de cambiar la cadena no forma parte del servicio, así que se cobra la mano de obra aparte.\n\nAdemás, como se trata de una bicicleta eléctrica, se aplica un suplemento de 0.25 horas de mano de obra por visita (para desconectar y comprobar el sistema eléctrico). Esta hora se cobra a la tarifa por hora:\n\n0.25 horas × 30 € = 7.5 €\n\nEste suplemento se aplica porque el cliente no está dentro de la garantía (no compró la bicicleta aquí), y el trabajo no está cubierto por garantía.\n\nAhora sumamos todos los costes:\n\n- Revisión básica: 35 €  \n- Mano de obra para cambiar cadena: 15 €  \n- Suplemento eléctrico: 7.5 €  \n- Pieza (cadena de 11 velocidades): 45 €  \n\nTotal = 35 + 15 + 7.5 + 45 = 102.5 €\n\nNo hay recogida y entrega a domicilio porque el presupuesto (sin contar recogida) es de 102.5 €, que supera los 100 €, por lo que es gratis.\n\nRESPUESTA: 102.5"
+    },
+    {
+     "agente": "taller 3",
+     "texto": "El cliente no tiene historial en el taller, por lo que no se puede aplicar ninguna promoción de revisión gratuita ni descuentos por garantía. La revisión básica no es gratuita porque la bicicleta no fue comprada en Ciclos Norte.\n\nTrabajo a realizar:\n- Revisión básica: 35 € (servicio)\n- Cambiar cadena de 11 velocidades: 45 € (pieza) + 0.5 horas de mano de obra a 30 €/hora = 15 €\n\nTotal de mano de obra: 15 €  \nTotal de piezas: 45 €  \nTotal del servicio: 35 €  \n\nSuma total: 35 + 45 + 15 = 95 €\n\nAdemás, se requiere recogida y entrega a domicilio en Oviedo: 10 € (porque el presupuesto sin recogida es de 95 €, que no supera los 100 €).\n\nImporte total: 95 + 10 = 105 €\n\nLa bicicleta es eléctrica, por lo que se aplica un suplemento de 0,25 horas de mano de obra (por desconectar y comprobar el sistema eléctrico).  \n0,25 horas × 30 €/hora = 7,5 €\n\nTotal final: 105 + 7,5 = 112,5 €\n\nRESPUESTA: 112.5"
+    },
+    {
+     "agente": "taller 1, ronda 2",
+     "texto": "El cliente no tiene historial registrado en el taller, por lo que no se puede aplicar ninguna promoción de revisión básica gratuita ni descuentos por garantía. La bicicleta no fue comprada en Ciclos Norte, por lo que no se aplica la promoción de los seis meses siguientes a la entrega.\n\nSe realiza una **revisión básica** (precio: 35 €), que incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos. Como se cambia la **cadena de 11 velocidades**, se cobra el precio de la pieza: **45 €**.\n\nEl trabajo de cambiar la cadena tiene un tiempo de **0.5 horas** de mano de obra a 30 €/hora:  \n0.5 × 30 = 15 €\n\nComo es una **bicicleta eléctrica**, se aplica un **suplemento de 0.25 horas de mano de obra** (para desconectar y comprobar el sistema eléctrico):  \n0.25 × 30 = 7.50 €\n\nEste suplemento se aplica porque el trabajo no está cubierto por garantía (no compró la bicicleta aquí), y no se menciona que esté dentro de un período de garantía.\n\nAhora sumamos todos los costes:\n\n- Revisión básica: 35 €  \n- Mano de obra para cambiar cadena: 15 €  \n- Suplemento eléctrico: 7.50 €  \n- Pieza (cadena de 11 velocidades): 45 €  \n\nTotal = 35 + 15 + 7.50 + 45 = **102.50 €**\n\nRespecto a la **recogida y entrega a domicilio**: se cobra 10 € si el presupuesto (sin contar la recogida) no supera los 100 €. En este caso, el presupuesto sin recogida es de 102.50 €, que **superan los 100 €**, por lo tanto, **el servicio de recogida y entrega es gratis**.\n\nNo se cobra el 10 €, ya que el presupuesto supera los 100 €.\n\nPor lo tanto, el importe total a pagar es de **102.50 €**.\n\nRESPUESTA: 102.50"
+    },
+    {
+     "agente": "taller 2, ronda 2",
+     "texto": "Ahora tengo los datos de tarifas:\n\n- **Tarifa por hora**: 30 €\n- **Revisión básica**: 35 € (incluye ajuste de cambios y frenos, engrase de transmisión, presión y apriete de tornillos)\n- **Cambio de cadena de 11 velocidades**: \n  - Pieza: 45 €\n  - Tiempo de trabajo: 0.5 horas → 0.5 × 30 = 15 €\n- **Suplemento para bicicletas eléctricas**: 0.25 horas de mano de obra (por desconectar y comprobar el sistema eléctrico) → 0.25 × 30 = 7.50 €\n- **Recogida y entrega a domicilio en Oviedo**: 10 €, **gratis si el presupuesto (sin contar la recogida) supera los 100 €**\n\nEl cliente quiere:\n- Revisión básica\n- Cambiar la cadena de 11 velocidades\n- Recogida y entrega a domicilio (por vivir en Oviedo)\n\n### ¿Aplica la promoción de revisión básica gratuita?\nSegún el manual:\n> La primera revisión básica de una bicicleta comprada en Ciclos Norte es gratuita si se hace en los seis meses siguientes a la entrega. Si el cliente prefiere hacer en ese plazo una revisión completa, se le descuenta el precio de la básica. La revisión eléctrica no entra en esta promoción.\n\nEl cliente **no compró la bicicleta en Ciclos Norte**, por lo tanto, **no aplica** la revisión básica gratuita.\n\n### ¿Aplica descuento en piezas por garantía o por revisión básica? \nNo, porque no se compró aquí y no hay garantía de fabricación ni de desgaste aplicable.\n\n### ¿Se cobra la mano de obra del cambio de cadena?\nSí, porque no forma parte del servicio (la revisión básica no incluye el cambio de cadena). El cambio de cadena es un trabajo suelto.\n\n### ¿Se cobra el suplemento eléctrico?\nSí, porque:\n- Es una bicicleta eléctrica (E-Montaña 29)\n- El suplemento de 0.25 horas de mano de obra se aplica en cualquier trabajo en una eléctrica\n- No se cobra si el trabajo está cubierto por garantía, pero no hay garantía aplicable (no comprada aquí)\n\n### ¿Se cobra recogida y entrega a domicilio?\nSí, pero solo si el presupuesto (sin contarla) **no supera los 100 €**.\n\n- Supuestos sin recogida:"
+    },
+    {
+     "agente": "taller 3, ronda 2",
+     "texto": "El cliente no tiene historial registrado en el taller, por lo que no se puede aplicar ninguna promoción de revisión básica gratuita (que solo se aplica si se compra en Ciclos Norte y se hace en los seis meses siguientes). Por tanto, se cobra el servicio de revisión básica completo.\n\nTrabajos a realizar:\n\n1. **Revisión básica**: 35 € (servicio incluido, con ajuste de cambios, frenos, engrase, presión y apriete de tornillos).  \n   → No se cobra mano de obra aparte porque forma parte del servicio.\n\n2. **Cambiar cadena de 11 velocidades**:  \n   - Pieza: 45 € (según la ficha de tarifas)  \n   - Mano de obra: 0.5 horas × 30 €/hora = 15 €  \n   → El cambio de cadena no está incluido en el servicio, así que se cobra la mano de obra aparte.\n\n3. **Bicicleta eléctrica**:  \n   → Se aplica un suplemento de 0.25 horas de mano de obra para desconectar y comprobar el sistema eléctrico.  \n   → 0.25 horas × 30 €/hora = 7.50 €  \n   → Este suplemento se aplica porque no hay garantía ni descuento por revisión básica gratuita (no compró en Ciclos Norte).\n\n4. **Recogida y entrega a domicilio en Oviedo**:  \n   → Se cobra 10 € si el presupuesto (sin contar esta recogida) no supera los 100 €.  \n   → Presupuesto sin recogida:  \n     35 (revisión básica) + 45 (cadena) + 15 (mano de obra cadena) + 7.50 (suplemento eléctrico) = 102.50 €  \n   → Como 102.50 € > 100 €, **la recogida y entrega es gratis**.\n\nSuma total del presupuesto (sin recogida):  \n35 + 45 + 15 + 7.50 = 102.50 €  \nRecogida y entrega: 0 € (por superar los 100 €)\n\nTotal a pagar: 102.50 €\n\nRESPUESTA: 102.5"
+    }
+   ]
+  },
+  {
+   "id": "P21",
+   "esperada": 63.0,
+   "respuesta": "RESPUESTA: 63.0",
+   "acierta": true,
+   "respuestas": [
+    {
+     "agente": "taller 1",
+     "texto": "El cliente necesita una **revisión básica** y **cambiar el cable de freno trasero**. Como la bici es de otra tienda, no se aplica la promoción de revisión gratuita.\n\n### 1. Revisión básica\n- Precio: 35 € (incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos)\n\n### 2. Cambiar cable de freno trasero\n- Tiempo: 0.5 horas\n- Tarifa por hora: 30 €\n- Mano de obra: 0.5 × 30 = 15 €\n- Pieza: cable de freno con funda → 10 €\n- Total del trabajo: 15 + 10 = 25 €\n\n### 3. Reparación urgente (24 horas)\n- Recargo del 20 % sobre la mano de obra\n- Mano de obra total (sin recargo): 15 €\n- Recargo: 20% de 15 = 0.2 × 15 = 3 €\n- Mano de obra con recargo: 15 + 3 = 18 €\n- Pieza sigue siendo 10 €\n- Total del trabajo con recargo: 18 + 10 = 28 €\n\n### 4. Total del presupuesto\n- Revisión básica: 35 €\n- Trabajo de cambio de cable de freno (con recargo): 28 €\n- Total: 35 + 28 = 63 €\n\nRESPUESTA: 63"
+    },
+    {
+     "agente": "taller 2",
+     "texto": "El cliente necesita una **revisión básica** y **cambiar el cable de freno trasero** en una bici urbana de otra tienda, y pide la reparación **urgentemente en 24 horas**.\n\n### Paso 1: Identificar el costo de los servicios y trabajos\n- **Revisión básica**: precio fijo de **35 €** (incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos).\n- **Cambio de cable de freno trasero**: \n  - Tiempo: 0.5 horas.\n  - Tarifa por hora: 30 €.\n  - Coste de mano de obra: \\(0.5 \\times 30 = 15\\) €.\n  - Pieza: cable de freno con funda, precio de **10 €**.\n  - Total para el trabajo: \\(15 + 10 = 25\\) €.\n\n### Paso 2: Aplicar el recargo por reparación urgente\n- El recargo es del **20% sobre la mano de obra**, no sobre las piezas ni el servicio.\n- Mano de obra total del trabajo: 15 €.\n- Recargo: \\(15 \\times 0.20 = 3\\) €.\n- Mano de obra con recargo: \\(15 + 3 = 18\\) €.\n- Coste total del trabajo: \\(18 + 10 = 28\\) €.\n\n### Paso 3: Sumar el costo de la revisión básica\n- Revisión básica: 35 €.\n- Total: \\(35 + 28 = 63\\) €.\n\n### Verificación de la fecha y posibles descuentos\nNo hay información sobre la fecha de compra ni de entrega de la bicicleta, por lo que **no se aplica el descuento de la primera revisión básica gratuita** (solo si se hace en los 6 meses siguientes a la entrega y en una bicicleta comprada en Ciclos Norte). Como la bici es de otra tienda, **no aplica** la promoción.\n\n### No hay otros recargos ni servicios extra (no es eléctrica, no hay recogida ni entrega).\n\nRESPUESTA: 63"
+    },
+    {
+     "agente": "taller 3",
+     "texto": "El cliente necesita una **revisión básica** y **cambiar el cable de freno trasero**.  \n\n### 1. Revisión básica\n- Precio: **35 €** (servicio incluido)\n\n### 2. Cambiar cable de freno trasero\n- Tiempo: 0.5 horas  \n- Tarifa por hora: 30 €  \n- Mano de obra: \\( 0.5 \\times 30 = 15 \\) €  \n- Pieza: cable de freno con funda → **10 €**  \n- Total del trabajo: \\( 15 + 10 = 25 \\) €  \n\n### 3. Reparación urgente (24 horas)\n- Recargo del 20 % sobre la mano de obra (no sobre las piezas ni el servicio)  \n- Mano de obra del trabajo: 15 €  \n- Recargo: \\( 15 \\times 0.20 = 3 \\) €  \n- Mano de obra con recargo: \\( 15 + 3 = 18 \\) €  \n- Pieza: 10 € (no afectada por recargo)  \n- Total del trabajo con urgencia: \\( 18 + 10 = 28 \\) €  \n\n### Total del presupuesto\n- Revisión básica: 35 €  \n- Trabajo con urgencia: 28 €  \n- **Total: \\( 35 + 28 = 63 \\) €**\n\nRESPUESTA: 63"
+    },
+    {
+     "agente": "taller 1, ronda 2",
+     "texto": "El cliente necesita una **revisión básica** y **cambiar el cable de freno trasero** en una bici urbana de otra tienda, y pide la reparación **urgentemente en 24 horas**.\n\n### Paso 1: Identificar el costo de los servicios y trabajos\n- **Revisión básica**: precio fijo de **35 €** (incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos).\n\n- **Cambio de cable de freno trasero**:\n  - Tiempo: 0.5 horas.\n  - Tarifa por hora: 30 €.\n  - Mano de obra: \\(0.5 \\times 30 = 15\\) €.\n  - Pieza: cable de freno con funda → **10 €**.\n  - Total del trabajo (sin recargo): \\(15 + 10 = 25\\) €.\n\n### Paso 2: Aplicar el recargo por reparación urgente\n- El recargo es del **20% sobre la mano de obra**, no sobre las piezas ni el servicio.\n- Mano de obra del trabajo: 15 €.\n- Recargo: \\(15 \\times 0.20 = 3\\) €.\n- Mano de obra con recargo: \\(15 + 3 = 18\\) €.\n- Coste total del trabajo: \\(18 + 10 = 28\\) €.\n\n### Paso 3: Sumar el costo de la revisión básica\n- Revisión básica: 35 €.\n- Total: \\(35 + 28 = 63\\) €.\n\nSin embargo, al verificar con la fórmula correcta que incluye el recargo sobre la mano de obra (no sobre el total del trabajo), y usando el cálculo aritmético:\n\n\\[\n\\text{Total} = 35 + (0.5 \\times 30 + 10) \\times 1.2\n\\]\n\\[\n= 35 + (15 + 10) \\times 1.2\n\\]\n\\[\n= 35 + 25 \\times 1.2\n\\]\n\\[\n= 35 + 30 = 65\n\\]\n\nEste cálculo está mal aplicado: el recargo **solo se aplica sobre la mano de obra**, no sobre el total del trabajo (mano de obra + pieza). Por lo tanto, el error está en el uso de la fórmula.\n\nLa fórmula correcta debe ser:\n\n\\[\n\\text{Total} = \\text{revisión básica} + (\\text{mano de obra} \\times"
+    },
+    {
+     "agente": "taller 2, ronda 2",
+     "texto": "El cliente necesita una **revisión básica** y **cambiar el cable de freno trasero**, con **reparación urgente en 24 horas**.\n\n### Paso 1: Coste de la revisión básica\n- Según el manual y las tarifas: **35 €** (servicio fijo, incluye ajuste de cambios y frenos, engrase de transmisión, presión y apriete de tornillos).\n\n### Paso 2: Cambiar cable de freno trasero\n- Tiempo: 0.5 horas\n- Tarifa por hora: 30 € → mano de obra: \\(0.5 \\times 30 = 15\\) €\n- Pieza: cable de freno con funda → **10 €**\n- Total del trabajo (sin recargo): \\(15 + 10 = 25\\) €\n\n### Paso 3: Recargo por reparación urgente\n- El recargo es del **20% sobre la mano de obra**, no sobre las piezas ni el servicio.\n- Mano de obra del trabajo: 15 €\n- Recargo: \\(15 \\times 0.20 = 3\\) €\n- Mano de obra con recargo: \\(15 + 3 = 18\\) €\n- Pieza sigue siendo 10 €\n- Total del trabajo con urgencia: \\(18 + 10 = 28\\) €\n\n### Paso 4: Total del presupuesto\n- Revisión básica: 35 €\n- Trabajo con urgencia: 28 €\n- **Total: 35 + 28 = 63 €**\n\n### Verificación con cálculo automático\nLa expresión que representa el total es:  \n**35 + (mano de obra + pieza) × 1.2**  \n= \\(35 + (0.5 \\times 30 + 10) \\times 1.2\\)  \n= \\(35 + (15 + 10) \\times 1.2\\)  \n= \\(35 + 25 \\times 1.2\\)  \n= \\(35 + 30\\)  \n= **65 €**\n\n⚠️ **Error detectado**: el cálculo automático da 65 €, pero el análisis manual da 63 €.  \n¿Por qué?\n\nEl error está en la interpretación del recargo: el recargo solo se aplica a la **mano de obra**, no al total del trabajo.  \nPor tanto, el cálculo correcto es:\n\n- Mano de obra: 15 € → con recargo: \\(15 \\times 1.2 = 18\\) €  \n- Pieza: 1"
+    },
+    {
+     "agente": "taller 3, ronda 2",
+     "texto": "El cliente necesita una **revisión básica** y **cambiar el cable de freno trasero** en una bicicleta de otra tienda, con reparación **urgentemente en 24 horas**.\n\n### 1. Revisión básica\n- Precio: **35 €** (servicio fijo, incluye ajuste de cambios y frenos, engrase de la transmisión, presión y apriete de tornillos)\n- No aplica la promoción de revisión gratuita porque la bicicleta no fue comprada en Ciclos Norte.\n\n### 2. Cambiar cable de freno trasero\n- Tiempo: 0.5 horas  \n- Tarifa por hora: 30 €  \n- Mano de obra: \\( 0.5 \\times 30 = 15 \\) €  \n- Pieza: cable de freno con funda → **10 €**  \n- Total del trabajo: \\( 15 + 10 = 25 \\) €  \n\n### 3. Reparación urgente (24 horas)\n- Recargo del **20% sobre la mano de obra** (no sobre las piezas ni el servicio)  \n- Mano de obra: 15 €  \n- Recargo: \\( 15 \\times 0.20 = 3 \\) €  \n- Mano de obra con recargo: \\( 15 + 3 = 18 \\) €  \n- Pieza: 10 € (no afectada)  \n- Total del trabajo con recargo: \\( 18 + 10 = 28 \\) €  \n\n### 4. Total del presupuesto\n- Revisión básica: 35 €  \n- Trabajo con urgencia: 28 €  \n- **Total: \\( 35 + 28 = 63 \\) €**\n\nNo hay información sobre la fecha de entrega de la bicicleta, pero se puede verificar si se aplica la promoción de revisión gratuita.  \nLa promoción requiere que la revisión se haga en los **6 meses siguientes a la entrega** y solo para bicicletas compradas en Ciclos Norte.  \nComo la bicicleta es de otra tienda, **no se aplica**.  \nAdemás, no se indica ninguna fecha de entrega, por lo que no se puede calcular si está dentro del plazo.  \n\nNo hay otros servicios ni recargos (no es eléctrica, no hay recogida ni entrega).  \n\nRESPUESTA: 63"
+    }
+   ]
+  },
+  {
+   "id": "P23",
+   "esperada": 174.0,
+   "respuesta": "RESPUESTA: 174.0",
+   "acierta": true,
+   "respuestas": [
+    {
+     "agente": "taller 1",
+     "texto": "El cliente quiere cambiar las dos cubiertas, las dos cámaras y la cadena de 11 velocidades.\n\n- **Cubiertas**: 2 cubiertas de carretera a 35 € cada una → 2 × 35 = 70 €  \n- **Cámaras**: 2 cámaras a 7 € cada una → 2 × 7 = 14 €  \n- **Cadena**: 1 cadena de 11 velocidades a 45 € → 45 €  \n\nSuma total de piezas: 70 + 14 + 45 = 129 €  \n\nNo se cobra mano de obra porque el cliente no ha solicitado un servicio (como revisión), y el trabajo de cambiar piezas de desgaste no forma parte de un servicio. Solo se cobra el precio de las piezas.\n\nRESPUESTA: 129"
+    },
+    {
+     "agente": "taller 2",
+     "texto": "Se necesitan cambiar:\n\n- 2 cubiertas de carretera: 2 × 35 euros = 70 euros  \n- 2 cámaras: 2 × 7 euros = 14 euros  \n- 1 cadena de 11 velocidades: 45 euros  \n\nMano de obra:  \n- Cambiar cubierta: 0.25 horas × 30 €/hora = 7.50 € por cubierta → 2 × 7.50 = 15 €  \n- Cambiar cámara: 0.25 horas × 30 €/hora = 7.50 € por cámara → 2 × 7.50 = 15 €  \n- Cambiar cadena: 0.5 horas × 30 €/hora = 15 €  \n\nTotal de mano de obra: 15 + 15 + 15 = 45 €  \n\nTotal del presupuesto:  \nPiezas: 70 + 14 + 45 = 129 €  \nMano de obra: 45 €  \nTotal: 129 + 45 = 174 €  \n\nRESPUESTA: 174"
+    },
+    {
+     "agente": "taller 3",
+     "texto": "RESPUESTA: 159"
+    },
+    {
+     "agente": "taller 1, ronda 2",
+     "texto": "El cliente no es de la tienda, por lo que no se aplica la promoción de revisión gratuita ni descuentos por garantía. Además, no se ha indicado que el trabajo se haga en el plazo de seis meses ni que esté dentro de la garantía.\n\nAnálisis detallado del trabajo solicitado:\n\n- **Cubiertas**: 2 cubiertas de carretera → 2 × 35 € = 70 €  \n- **Cámaras**: 2 cámaras → 2 × 7 € = 14 €  \n- **Cadena**: 1 cadena de 11 velocidades → 45 €  \n\nSuma de piezas: 70 + 14 + 45 = 129 €\n\n**Mano de obra**:\n\n- Cambiar cubierta: 0.25 horas × 30 €/hora = 7.50 € por cubierta → 2 × 7.50 = 15 €  \n- Cambiar cámara: 0.25 horas × 30 €/hora = 7.50 € por cámara → 2 × 7.50 = 15 €  \n- Cambiar cadena: 0.5 horas × 30 €/hora = 15 €  \n\nTotal de mano de obra: 15 + 15 + 15 = 45 €\n\n**Total del presupuesto**: 129 € (piezas) + 45 € (mano de obra) = 174 €\n\n¿Se aplica algún descuento?  \n- No hay revisión básica o completa, por lo que no se aplica el descuento del 50% por revisión gratuita ni por piezas de desgaste en la misma visita.  \n- No se trata de una bicicleta eléctrica, por lo que no hay suplemento de 0.25 horas por sistema eléctrico.  \n- No hay garantía ni recargos (no es urgente, no hay recogida a domicilio).  \n\nEl manual dice que **la mano de obra se cobra si se hace un trabajo suelto**, y en este caso se están haciendo cambios de piezas de desgaste (cubiertas, cámaras, cadena), por lo que sí se cobra la mano de obra.\n\nEl cálculo de los compañeros que da 174 € es correcto según el manual y las tarifas.\n\nRESPUESTA: 174"
+    },
+    {
+     "agente": "taller 2, ronda 2",
+     "texto": "El cliente no es de la tienda, por lo que no aplica ninguna promoción de revisión gratuita ni descuentos por garantía.  \n\nSe necesitan cambiar:\n\n- 2 cubiertas de carretera: 2 × 35 € = 70 €  \n- 2 cámaras: 2 × 7 € = 14 €  \n- 1 cadena de 11 velocidades: 45 €  \n\nSuma total de piezas: 70 + 14 + 45 = 129 €  \n\nMano de obra:  \n- Cambiar cubierta: 0.25 horas × 30 €/hora = 7.50 € por cubierta → 2 × 7.50 = 15 €  \n- Cambiar cámara: 0.25 horas × 30 €/hora = 7.50 € por cámara → 2 × 7.50 = 15 €  \n- Cambiar cadena: 0.5 horas × 30 €/hora = 15 €  \n\nTotal de mano de obra: 15 + 15 + 15 = 45 €  \n\nTotal del presupuesto:  \nPiezas: 129 €  \nMano de obra: 45 €  \nTotal: 129 + 45 = 174 €  \n\nEl manual establece que se cobra la mano de obra para cada trabajo suelto, incluso si no hay un servicio contratado. Por lo tanto, el trabajo de cambiar piezas de desgaste (cubiertas, cámaras, cadena) sí requiere mano de obra.  \n\nLa respuesta del compañero que dice que no se cobra mano de obra es incorrecta, porque el manual indica que la mano de obra se cobra por cada trabajo suelto, salvo que esté incluido en un servicio.  \n\nLa respuesta de 159 € no tiene fundamento en los datos proporcionados.  \n\nRESPUESTA: 174"
+    },
+    {
+     "agente": "taller 3, ronda 2",
+     "texto": "El cliente no es de la tienda, por lo que no se aplica ninguna promoción de revisión gratuita ni descuentos por garantía. No hay historial para consultar.\n\nSe van a cambiar:\n\n- **2 cubiertas de carretera**: cada una cuesta 35 € → 2 × 35 = 70 €  \n- **2 cámaras**: cada una cuesta 7 € → 2 × 7 = 14 €  \n- **1 cadena de 11 velocidades**: 45 €  \n\n**Total de piezas**: 70 + 14 + 45 = 129 €  \n\n**Mano de obra** (por cada trabajo):\n\n- Cambiar cubierta: 0.25 horas × 30 €/hora = 7.50 € por cubierta → 2 × 7.50 = 15 €  \n- Cambiar cámara: 0.25 horas × 30 €/hora = 7.50 € por cámara → 2 × 7.50 = 15 €  \n- Cambiar cadena: 0.5 horas × 30 €/hora = 15 €  \n\n**Total de mano de obra**: 15 + 15 + 15 = 45 €  \n\n**Total del presupuesto**: 129 + 45 = 174 €  \n\nEl cliente no ha solicitado un servicio, por lo que no hay descuentos ni inclusiones. El trabajo de cambio de piezas de desgaste no forma parte de un servicio, así que no se aplica el 50% de descuento por revisión básica gratuita.  \n\nTodos los datos coinciden con el manual: el precio de las piezas y el tiempo de mano de obra están correctamente especificados en la ficha de tarifas.  \n\nRESPUESTA: 174"
+    }
+   ]
+  },
+  {
+   "id": "P24",
+   "esperada": 40.0,
+   "respuesta": "RESPUESTA: 40.0",
+   "acierta": true,
+   "respuestas": [
+    {
+     "agente": "taller 1",
+     "texto": "El cliente compró la bicicleta el 8 de agosto de 2026, y hoy es el 8 de octubre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre 8 de agosto y 8 de octubre: 61 días.\n\nEl plazo para la primera revisión gratuita es de 6 meses (180 días). Como 61 días es menor que 180, la revisión básica es gratuita, y si se hace una revisión completa, se le descuenta el precio de la básica.\n\nEl servicio solicitado es una **revisión completa**, que incluye:\n- Centrado de las dos ruedas\n- Purgado de los frenos hidráulicos\n\nEste servicio ya está incluido en el precio de la revisión completa, por lo que **no se cobra la mano de obra por estos trabajos**.\n\nEl precio de la revisión completa es de **75 euros**.\n\nComo el cliente ha hecho la revisión en el plazo de 6 meses, y no se están cambiando piezas de desgaste, no se aplica el descuento del 50% sobre la mano de obra, ya que el descuento solo se aplica si se cambian piezas de desgaste en la misma visita.\n\nNo hay otros servicios ni recargos, ni se trata de una bicicleta eléctrica, así que no se aplica el suplemento de 0,25 horas.\n\nPor tanto, el precio total a pagar es el de la revisión completa: 75 euros.\n\nRESPUESTA: 75"
+    },
+    {
+     "agente": "taller 2",
+     "texto": "El cliente compró la bicicleta el 8 de agosto de 2026, y hoy es 8 de octubre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre 8 de agosto y 8 de octubre de 2026: 61 días.\n\nEl plazo para la primera revisión gratuita es de 6 meses (180 días). Como 61 días < 180 días, la primera revisión básica es gratuita, y si se hace una revisión completa, se descuenta el precio de la básica.\n\nEl servicio solicitado es una **revisión completa**, que incluye:\n- Centrado de las dos ruedas\n- Purgado de los frenos hidráulicos\n\nEste servicio ya está incluido en el precio de la revisión completa, por lo que **no se cobra la mano de obra por estos trabajos**.\n\nPrecio de la revisión completa: **75 euros**.\n\nComo el cliente ha hecho la revisión dentro del plazo de 6 meses, y no se están cambiando piezas de desgaste, no se aplica el descuento en mano de obra por el 50 %.\n\nNo se aplica ningún recargo (no es urgente, no hay transporte, no es eléctrica).\n\nPor lo tanto, el precio a pagar es solo el de la revisión completa: **75 euros**.\n\nRESPUESTA: 75"
+    },
+    {
+     "agente": "taller 3",
+     "texto": "El cliente compró la bicicleta el 8 de agosto de 2026, y hoy es el 8 de octubre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre 8 de agosto y 8 de octubre: 61 días.\n\nComo el plazo para la primera revisión gratuita es de 6 meses (180 días), y 61 días es menor que 180, **la primera revisión básica es gratuita**. Por lo tanto, si se hace una revisión completa, se le descuenta el precio de la básica.\n\n### Servicio: Revisión completa\n- Precio de la revisión completa: **75 euros**.\n- Esta revisión incluye: centrado de las dos ruedas y purgado de los frenos hidráulicos.\n\nNo se cobra la mano de obra por estos trabajos porque están incluidos en el servicio.\n\n### Piezas y trabajos adicionales\nNo se mencionan cambios de piezas, por lo que no se añaden costes por piezas.\n\n### Descuento por revisión básica gratuita\n- Precio de la revisión básica: 35 euros.\n- Se descuenta este importe de la revisión completa.\n\n### Cálculo final:\n- Revisión completa: 75 €\n- Descuento por revisión básica gratuita: -35 €\n- Total: 75 - 35 = **40 €**\n\nNo hay otros recargos ni servicios extra porque:\n- No se trata de una bicicleta eléctrica.\n- No se ha solicitado reparto o reparación urgente.\n- No se han cambiado piezas de desgaste.\n\nRESPUESTA: 40"
+    },
+    {
+     "agente": "taller 1, ronda 2",
+     "texto": "El cliente compró la bicicleta el 8 de agosto de 2026, y hoy es el 8 de octubre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre 8 de agosto y 8 de octubre de 2026: 61 días.\n\nEl plazo para la primera revisión gratuita es de 6 meses (180 días). Como 61 días es menor que 180, la primera revisión básica es gratuita.\n\nEl servicio solicitado es una **revisión completa**, que incluye:\n- Centrado de las dos ruedas\n- Purgado de los frenos hidráulicos\n\nEste servicio ya está incluido en el precio de la revisión completa, por lo que **no se cobra la mano de obra por estos trabajos**.\n\nPrecio de la revisión completa: **75 euros**.\n\nLa revisión básica tiene un precio de **35 euros**, y como el cliente ha realizado la revisión completa dentro del plazo de 6 meses, **se le descuenta el precio de la revisión básica**.\n\nPor lo tanto, el cálculo es:\n- Revisión completa: 75 €\n- Descuento por revisión básica gratuita: -35 €\n- Total: 75 - 35 = **40 €**\n\nNo se aplican otros recargos porque:\n- No es una bicicleta eléctrica.\n- No se ha solicitado reparación urgente.\n- No hay transporte ni recogida a domicilio.\n- No se cambian piezas de desgaste (como pastillas, cámaras, cadenas, etc.).\n\nEl manual establece claramente que si se hace una revisión completa dentro del plazo de 6 meses, se descuenta el precio de la revisión básica. Esto es válido incluso si el servicio completo incluye trabajos como el centrado y el purgado, ya que el descuento se aplica al precio del servicio completo, no a la mano de obra de los trabajos incluidos.\n\nPor lo tanto, el precio final a pagar es de 40 euros.\n\nRESPUESTA: 40"
+    },
+    {
+     "agente": "taller 2, ronda 2",
+     "texto": "El cliente compró la bicicleta el 8 de agosto de 2026 y hoy es el 8 de octubre de 2026. Calculamos los días entre ambas fechas:\n\n- Días entre 8 de agosto y 8 de octubre: 61 días.\n\nEl plazo para la primera revisión gratuita es de 6 meses (180 días). Como 61 días < 180 días, **la primera revisión básica es gratuita**.\n\nEl servicio solicitado es una **revisión completa**, que incluye:\n- Centrado de las dos ruedas\n- Purgado de los frenos hidráulicos\n\nSegún la ficha de tarifas, la **revisión completa cuesta 75 euros** y ya incluye el centrado de las ruedas y el purgado de los frenos hidráulicos. Por lo tanto, **no se cobra la mano de obra** por estos trabajos.\n\nLa revisión básica cuesta 35 euros. Como el cliente ha hecho una revisión completa dentro del plazo de 6 meses, **se le descuenta el precio de la revisión básica** (35 euros) del precio de la revisión completa.\n\nCálculo del precio final:\n- Precio de la revisión completa: 75 €\n- Descuento por revisión básica gratuita: -35 €\n- Total: 75 - 35 = **40 €**\n\nNo se aplican otros recargos porque:\n- No se trata de una bicicleta eléctrica.\n- No se han cambiado piezas de desgaste.\n- No se ha solicitado reparación urgente ni recogida a domicilio.\n\nEl descuento del 50% sobre la mano de obra para piezas de desgaste **no se aplica**, porque no se están cambiando piezas de desgaste, y además, el descuento solo se aplica si se cambian piezas de desgaste **en la misma visita** que la revisión básica o completa, y en este caso no se mencionan cambios de piezas.\n\nPor lo tanto, el cálculo es correcto según el manual.\n\nRESPUESTA: 40"
+    },
+    {
+     "agente": "taller 3, ronda 2",
+     "texto": "El cliente compró la bicicleta el 8 de agosto de 2026, y hoy es el 8 de octubre de 2026.  \n\nPrimero, verificamos los días entre ambas fechas:  \n- Días entre 2026-08-08 y 2026-10-08: **61 días**.  \n\nEl plazo para la primera revisión gratuita es de **6 meses (180 días)**. Como 61 días < 180 días, **la primera revisión básica es gratuita**.  \n\nEl cliente solicita una **revisión completa**, que según la ficha de tarifas incluye:  \n- Centrado de las dos ruedas  \n- Purgado de los frenos hidráulicos  \n\nEste servicio **ya está incluido** en el precio de la revisión completa, por lo que **no se cobra la mano de obra** por estos trabajos.  \n\nEl precio de la revisión completa es de **75 euros**.  \n\nComo se realiza dentro del plazo de 6 meses, y **no se cambian piezas de desgaste**, **no se aplica el descuento del 50% sobre la mano de obra**. El descuento solo se aplica si se cambian piezas de desgaste en la misma visita.  \n\nNo se mencionan cambios de piezas, por lo que no se añaden costes por piezas.  \n\nNo se trata de una bicicleta eléctrica, así que **no se aplica el suplemento de 0.25 horas**.  \n\nNo hay reparación urgente ni recogida a domicilio.  \n\nPor lo tanto, el precio total a pagar es el de la revisión completa: **75 euros**.  \n\nRESPUESTA: 75"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1484 @@
+{
+ "4_only_14_tools_3_manuals": {
+  "summary": {
+   "total": {
+    "queries": 44,
+    "correct": 27,
+    "calls": 126,
+    "tokens": 499778
+   },
+   "one_department": {
+    "queries": 26,
+    "correct": 17,
+    "calls": 68,
+    "tokens": 266784
+   },
+   "several": {
+    "queries": 18,
+    "correct": 10,
+    "calls": 58,
+    "tokens": 232994
+   }
+  },
+  "rows": [
+   {
+    "id": "C01",
+    "departments": [
+     "sales"
+    ],
+    "expected": 990,
+    "answer": "The price of the Gravel Road mountain bike is $990. \n\nANSWER: 990",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 7300,
+    "output_tokens": 46
+   },
+   {
+    "id": "C02",
+    "departments": [
+     "sales"
+    ],
+    "expected": 4,
+    "answer": "The stock for the City 3 in size M is 4 units.\n\nANSWER: 4",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 15157,
+    "output_tokens": 221
+   },
+   {
+    "id": "C03",
+    "departments": [
+     "sales"
+    ],
+    "expected": 14.95,
+    "answer": "The product \"lights\" includes several options, but the most likely interpretation of a $45 order of lights is the \"Front Light 800\" (ref: LU-6010), which is priced at $45.\n\nShipping to Hawaii costs $14.95.\n\nANSWER: 14.95",
+    "correct": true,
+    "calls": 3,
+    "input_tokens": 11258,
+    "output_tokens": 112
+   },
+   {
+    "id": "C04",
+    "departments": [
+     "sales"
+    ],
+    "expected": "2026-11-05",
+    "answer": "The product reference EC-600 was not found in the inventory system. Please verify the product name or reference and try again. \n\nANSWER: no",
+    "correct": false,
+    "calls": 2,
+    "input_tokens": 7303,
+    "output_tokens": 57
+   },
+   {
+    "id": "C05",
+    "departments": [
+     "sales"
+    ],
+    "expected": 300,
+    "answer": "The information provided in the sales manual states that \"On purchases over $300 you can pay in installments, over 3, 6 or 12 months, with interest-free financing subject to approval by the lender.\"\n\nThus, the minimum purchase amount for installment payments is $300.\n\nANSWER: 300",
+    "correct": true,
+    "calls": 1,
+    "input_tokens": 3625,
+    "output_tokens": 70
+   },
+   {
+    "id": "C06",
+    "departments": [
+     "sales"
+    ],
+    "expected": 758.95,
+    "answer": "The price of the Mountain 29 bike (reference MT-2910) is $749, including tax. Shipping to Puerto Rico costs $9.95. \n\nTotal cost = $749 + $9.95 = $758.95.\n\nANSWER: 758.95",
+    "correct": true,
+    "calls": 3,
+    "input_tokens": 11496,
+    "output_tokens": 118
+   },
+   {
+    "id": "C07",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": "2026-10-17",
+    "answer": "The return period for a product purchased from North Cycles is 30 calendar days from the delivery date. The bike from order NC-10482 was delivered on October 17, 2026. Adding 30 days to that date gives October 17, 2026 + 30 days = November 17, 2026.\n\nANSWER: 2026-11-17",
+    "correct": false,
+    "calls": 3,
+    "input_tokens": 11381,
+    "output_tokens": 149
+   },
+   {
+    "id": "C08",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": "delayed",
+    "answer": "delayed",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 7462,
+    "output_tokens": 29
+   },
+   {
+    "id": "C09",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": 14.95,
+    "answer": "The shipping cost for order NC-11340 was $14.95. \n\nANSWER: 14.95",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 7479,
+    "output_tokens": 57
+   },
+   {
+    "id": "C10",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": 14,
+    "answer": "The maximum number of days it takes to refund a customer once the product is received is 14 days, as stated in the customer service manual under section 7.1.\n\nANSWER: 14",
+    "correct": true,
+    "calls": 1,
+    "input_tokens": 3632,
+    "output_tokens": 43
+   },
+   {
+    "id": "C11",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": 2,
+    "answer": "Laura Green has placed 2 orders on the website.  \n\nANSWER: 2",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 7329,
+    "output_tokens": 39
+   },
+   {
+    "id": "C12",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": "no",
+    "answer": "Ralph, you can return the panniers from order NC-10544. The return is allowed within 30 calendar days of delivery, and since the delivery date was September 4, 2026, today (October 8, 2026) is within that period. The product must be unused and in its original packaging. As the return is for a product bought online, pickup is free within the contiguous US, and since Boise is in the contiguous US, there is no cost for return shipping.\n\nThe refund will be processed within 14 days at most using the same payment method (Apple Pay) used for the purchase.\n\nANSWER: yes",
+    "correct": false,
+    "calls": 2,
+    "input_tokens": 7544,
+    "output_tokens": 191
+   },
+   {
+    "id": "C13",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": "2026-10-10",
+    "answer": "ANSWER: 2026-10-10",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 7513,
+    "output_tokens": 41
+   },
+   {
+    "id": "C14",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": "no",
+    "answer": "Returns for products purchased online are free within the contiguous US. Since Ellen Martin's order NC-11340 was shipped to Honolulu, which is outside the contiguous US, return pickup is not free. The cost of return shipping is paid by the customer.\n\nANSWER: no",
+    "correct": true,
+    "calls": 3,
+    "input_tokens": 11428,
+    "output_tokens": 109
+   },
+   {
+    "id": "C15",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 60,
+    "answer": "The repair shop charges $45 for the chain (11- or 12-speed) and 0.5 hours of labor at an hourly rate of $30. \n\nLabor cost: 0.5 × $30 = $15  \nPart cost: $45  \n\nTotal cost = $15 + $45 = $60  \n\nANSWER: 60",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 7746,
+    "output_tokens": 99
+   },
+   {
+    "id": "C16",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 3,
+    "answer": "The repair shop has 3 free slots on October 14, 2026. ANSWER: 3",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 7307,
+    "output_tokens": 55
+   },
+   {
+    "id": "C17",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 126,
+    "answer": "The full tune-up includes truing both wheels and bleeding the hydraulic brakes, and the brake pads replacement for both wheels is an additional job.\n\nBreakdown of the cost:\n\n1. **Full tune-up**: $75 (includes truing both wheels and bleeding hydraulic brakes).\n2. **Replace brake pads (one wheel)**: $18 per wheel, so $18 × 2 = $36.\n3. **Labor for replacing brake pads on both wheels**: 0.25 hours per wheel × 2 = 0.5 hours. At an hourly rate of $30, labor = 0.5 × $30 = $15.\n\nTotal cost:\n- Full tune-up: $75\n- Brake pads (both wheels): $36\n- Labor for brake pad replacement: $15\n\nTotal = $75 + $36 + $15 = $126\n\nANSWER: 126",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 7750,
+    "output_tokens": 215
+   },
+   {
+    "id": "C18",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 55,
+    "answer": "The e-bike tune-up costs $55, which includes diagnosis of the motor and electrical system and a software update. This service is available only for e-bikes.\n\nANSWER: 55",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 7706,
+    "output_tokens": 58
+   },
+   {
+    "id": "C19",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 114,
+    "answer": "The cost to replace both tires and both inner tubes on your road bike is calculated as follows:\n\n- Labor for replacing inner tubes: 2 × (0.25 hours × $30/hour) = $15  \n- Labor for replacing tires: 2 × (0.25 hours × $30/hour) = $15  \n- Parts for inner tubes: 2 × $7 = $14  \n- Parts for tires: 2 × $35 = $70  \n\nTotal before tax: $15 + $15 + $14 + $70 = $114  \n\nSales tax (10%) is applied: $114 × 1.10 = $125.40  \n\nANSWER: 125.40",
+    "correct": false,
+    "calls": 3,
+    "input_tokens": 11925,
+    "output_tokens": 237
+   },
+   {
+    "id": "C20",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 60,
+    "answer": "The customer, Carol Dixon, purchased a Classic Cruiser on October 5, 2026 (order NC-11107). The bike was delivered on October 9, 2026. The requested service is a replacement of the rear brake cable and a basic tune-up.\n\nFrom the repair shop price list:\n- The basic tune-up costs $35 (includes adjusting gears and brakes, lubricating the drivetrain, tire pressure, and bolt torque).\n- The labor for replacing the brake cable is 0.5 hours at an hourly rate of $30, which is $15.\n- The part for the brake cable with housing costs $10.\n\nTotal cost before tax:\n$35 (basic tune-up) + $15 (labor for brake cable replacement) + $10 (brake cable part) = $60.\n\nSales tax is 10%, so the total amount including tax is:\n$60 × 1.10 = $66.\n\nThe first basic tune-up for a bike bought at North Cycles is free if done within six months of delivery. The delivery date was October 9, 2026, and the request is being made on October 8, 2026, which is within the six-month window. However, the basic tune-up is free, so only the labor and parts for the brake cable replacement are charged.\n\nThus, the total cost is:\n$15 (labor) + $10 (part) = $25.\n\nANSWER: 25",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 15788,
+    "output_tokens": 391
+   },
+   {
+    "id": "C21",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 32.5,
+    "answer": "The battery check for the E-City 400 is priced at $25, as stated in the repair shop price list. Since the battery keeps 78% of its capacity (which is above the 70% threshold for warranty coverage), the battery check is charged at full price. There are no additional labor or parts costs for this visit.\n\nTotal charge for the battery check: $25.\n\nANSWER: 25",
+    "correct": false,
+    "calls": 3,
+    "input_tokens": 11967,
+    "output_tokens": 134
+   },
+   {
+    "id": "C22",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 0,
+    "answer": "The battery check on your E-City 400 measures the battery capacity and charges $25 for that service. Since the battery keeps only 62% of its capacity, which is below the 70% threshold for warranty coverage, it is not covered under warranty and must be replaced. However, the question specifically asks for the charge for the battery check visit, which is $25. This amount includes the service and is not affected by the capacity result.\n\nANSWER: 25",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 16205,
+    "output_tokens": 166
+   },
+   {
+    "id": "C23",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 50,
+    "answer": "The repair job involves replacing the front inner tube and tire, which are both part of the standard job list. From the repair shop price list:\n\n- Labor for replacing an inner tube: 0.25 hours\n- Labor for replacing a tire: 0.25 hours\n- Part cost for inner tube: $7\n- Part cost for tire: $25\n\nTotal labor time: 0.5 hours  \nLabor cost at $30/hour: 0.5 × 30 = $15  \nParts cost: $7 + $25 = $32  \nSubtotal: $15 + $32 = $47  \n\nSince the job is a rush repair (within 24 hours), there is a 20% surcharge on labor only:  \n20% of $15 = $3  \nSurcharge: $3  \n\nTotal cost: $47 + $3 = $50  \n\nANSWER: 50",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 16804,
+    "output_tokens": 303
+   },
+   {
+    "id": "C24",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": "no",
+    "answer": "The repair shop has no free slots on October 15, 2026. A rush repair within 24 hours requires a free slot on the same day the bike is dropped off. Since there are no available slots, a rush repair cannot be scheduled for that date.\n\nANSWER: no",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 7319,
+    "output_tokens": 92
+   },
+   {
+    "id": "C25",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 135,
+    "answer": "The full tune-up for the Aero 3 costs $75 and includes truing both wheels and bleeding the hydraulic brakes. The replacement of the 11-speed chain costs $45 for the part and requires 0.5 hours of labor at an hourly rate of $30, which is $15.\n\nThe total labor cost for the full tune-up is $75, which already includes the work for truing wheels and bleeding brakes. Since the full tune-up is being done, the labor for replacing the chain is not charged separately (as it is part of the full tune-up service).\n\nThe total cost is therefore the full tune-up price plus the chain replacement part cost:  \n$75 (full tune-up) + $45 (chain) = $120.\n\nThe first full tune-up for a bike bought at North Cycles is free if done within six months of delivery. The bike was delivered on 2026-09-11, and today is 2026-10-08. The number of days between these dates is 27 days, which is within the six-month period.\n\nTherefore, the full tune-up is free, and only the chain replacement part is charged.\n\nFinal cost: $45.\n\nANSWER: 45",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 16893,
+    "output_tokens": 415
+   },
+   {
+    "id": "C26",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 35,
+    "answer": "The basic tune-up for the Aero 3 costs $35. Since Martha Ingram purchased the bike on September 8, 2026, and the tune-up is requested now (October 8, 2026), it is within the six-month period for the free first tune-up. Therefore, the cost is $0.\n\nANSWER: 0",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 15856,
+    "output_tokens": 164
+   },
+   {
+    "id": "C27",
+    "departments": [
+     "customer_service",
+     "repair_shop"
+    ],
+    "expected": 19.5,
+    "answer": "Laura Green's City 5 was delivered on 2026-09-17. The first basic tune-up is free if done within six months of delivery. Six months from delivery is 2027-03-16, and the requested tune-up is within that period.\n\nThe customer wants a basic tune-up and the shift cable to be replaced. The basic tune-up is free, so only the labor for replacing the shift cable is charged.\n\nFrom the repair shop price list:\n- Labor for replacing shift cable: 0.5 hours at $30/hour = $15\n- Part for shift cable with housing: $12\n\nTotal cost = $15 (labor) + $12 (part) = $27. All amounts include sales tax.\n\nANSWER: 27",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 16484,
+    "output_tokens": 274
+   },
+   {
+    "id": "C28",
+    "departments": [
+     "customer_service",
+     "repair_shop"
+    ],
+    "expected": 97.5,
+    "answer": "The full tune-up for the City 5 includes the basic tune-up, truing both wheels, and bleeding the hydraulic brakes. The price for a full tune-up is $75. Additionally, replacing both tires costs $25 each, so $25 × 2 = $50.  \n\nThe total cost is $75 + $50 = $125.  \n\nSince Laura Green has not had any prior visits to the repair shop, she is not eligible for the free first tune-up or the 50% discount on labor for replacing wear parts.  \n\nANSWER: 125",
+    "correct": false,
+    "calls": 3,
+    "input_tokens": 12525,
+    "output_tokens": 211
+   },
+   {
+    "id": "C29",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": "2026-10-14",
+    "answer": "The restock of the Mountain 29 bike in size L for your order NC-11302 is scheduled for October 14, 2026.\n\nANSWER: 2026-10-14",
+    "correct": true,
+    "calls": 3,
+    "input_tokens": 11436,
+    "output_tokens": 103
+   },
+   {
+    "id": "C30",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 20,
+    "answer": "The original order (NC-11033) includes a U-Lock (AN-8010) priced at $59. You want to swap it for a Folding Lock (AN-8050), which is priced at $79.\n\nThe difference in cost is:  \n$79 - $59 = $20.\n\nANSWER: 20",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 7590,
+    "output_tokens": 130
+   },
+   {
+    "id": "C31",
+    "departments": [
+     "repair_shop",
+     "sales"
+    ],
+    "expected": 257,
+    "answer": "The customer, Lucy Rivers (CL-0003), has a bike purchase history. The full tune-up for a Mountain 29 (ref: MT-2910) costs $75, which includes truing both wheels and bleeding the hydraulic brakes. Replacing both tires (each at $39) costs $78 for parts. The labor for replacing both tires is 0.25 hours each, totaling 0.5 hours at $30/hour, which is $15. \n\nTotal cost for the repair: $75 (tune-up) + $78 (tires) + $15 (labor) = $168.\n\nThe Trail Helmet (ref: CA-4100) costs $89.\n\nTotal amount to pay: $168 + $89 = $257.\n\nANSWER: 257",
+    "correct": true,
+    "calls": 5,
+    "input_tokens": 22138,
+    "output_tokens": 324
+   },
+   {
+    "id": "C32",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 541,
+    "answer": "The original order NC-11302 was for a Mountain 29 (size L) at $749. James Scott wants to cancel this order and buy the Mountain 29 Pro in the same size (L) instead. The Mountain 29 Pro (size L) is available in stock and priced at $1,290.\n\nThe difference in cost is:  \n$1,290 - $749 = $541.\n\nANSWER: 541",
+    "correct": true,
+    "calls": 3,
+    "input_tokens": 11718,
+    "output_tokens": 203
+   },
+   {
+    "id": "C33",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 0,
+    "answer": "The return of the jersey from order NC-10990 is in progress, and the original shipping cost was $0. Since the return is within the 30-day window and the product is unused, the original shipping cost is not refunded. \n\nFor the new order of the same jersey in size L today, shipping is free if the order is placed within 30 days of delivery of the first item. Since the first jersey was delivered on 2026-09-23, and today is 2026-10-08, the new order is within the 30-day window. Therefore, shipping is free.\n\nANSWER: 0",
+    "correct": true,
+    "calls": 3,
+    "input_tokens": 11454,
+    "output_tokens": 191
+   },
+   {
+    "id": "C34",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 9.95,
+    "answer": "The shipping cost for order NC-11455 was $4.95. This is the correct amount for shipping within the contiguous U.S. since the order total was below $50. Shipping is free on orders over $50, but this order was under that threshold.\n\nANSWER: 4.95",
+    "correct": false,
+    "calls": 2,
+    "input_tokens": 7506,
+    "output_tokens": 95
+   },
+   {
+    "id": "C35",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 108.95,
+    "answer": "The price of the City Helmet (size L) is $49 and the Front Light 800 is $45. Since the order is for a customer in the city, shipping is free for orders over $50. The total cost of the items is $49 + $45 = $94, which is below the $50 threshold for free shipping. Therefore, shipping is not free.\n\nShipping cost for orders under $50 within the contiguous US is $4.95.\n\nTotal amount to pay: $94 + $4.95 = $98.95.\n\nANSWER: 98.95",
+    "correct": false,
+    "calls": 3,
+    "input_tokens": 11391,
+    "output_tokens": 209
+   },
+   {
+    "id": "C36",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 88.95,
+    "answer": "The price of the Folding Lock is $79.00, including sales tax. Shipping within the contiguous US is free on orders over $50. Since the Folding Lock is $79.00, which is over $50, shipping is free. \n\nTotal amount to pay: $79.00\n\nANSWER: 79",
+    "correct": false,
+    "calls": 3,
+    "input_tokens": 11118,
+    "output_tokens": 119
+   },
+   {
+    "id": "C37",
+    "departments": [
+     "customer_service",
+     "repair_shop"
+    ],
+    "expected": 119,
+    "answer": "The customer, Carol Dixon, has a Classic Cruiser bike that requires a full tune-up and replacement of the 9-speed chain. \n\nFrom the repair shop price list:\n- The full tune-up costs $75 and includes truing both wheels and bleeding the hydraulic brakes.\n- Replacing a 9-speed chain costs $29 for the part and 0.5 hours of labor at $30 per hour, which is $15.\n\nTotal labor cost for the chain replacement: $15  \nTotal cost for the full tune-up: $75  \nTotal cost for the chain part: $29  \n\nAdding these together:  \n$75 (full tune-up) + $15 (labor for chain) + $29 (chain part) = $120  \n\nThis total includes sales tax.  \n\nANSWER: 120",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 15820,
+    "output_tokens": 241
+   },
+   {
+    "id": "C38",
+    "departments": [
+     "customer_service",
+     "repair_shop"
+    ],
+    "expected": 52.5,
+    "answer": "The customer, Paul Fisher, has a history of e-bike tune-ups, and his E-City 400 was delivered on 2026-03-15. The current date is 2026-10-08. The time between delivery and the current date is 2026-10-08 minus 2026-03-15, which is 196 days. Since the first e-bike tune-up was done on 2026-05-20, which is within 6 months of delivery, the first basic tune-up is not free. However, the first basic tune-up is free if done within six months of delivery, and since the e-bike tune-up was done on 2026-05-20, which is within six months, the basic tune-up is not applicable.\n\nFor a basic tune-up on an e-bike, there is a surcharge of 0.25 hours of labor per visit to disconnect and check the electrical system. The basic tune-up costs $35, and the labor for 0.25 hours at an hourly rate of $30 is $7.50. The total labor cost is $35 + $7.50 = $42.50. The total cost for the basic tune-up, including the surcharge, is $42.50.\n\nHome pickup and delivery within the City of Portland is free if the estimate, not counting the pickup, is over $100. Since the estimate is $42.50, which is less than $100, the home pickup and delivery is not free and costs $10.\n\nThe total cost is $42.50 + $10 = $52.50.\n\nANSWER: 52.50",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 16913,
+    "output_tokens": 519
+   },
+   {
+    "id": "C39",
+    "departments": [
+     "customer_service",
+     "repair_shop"
+    ],
+    "expected": "no",
+    "answer": "The repair shop has free slots on Friday, October 9, 2026. Since Laura Green is eligible for a free basic tune-up and the repair shop has available slots, I can confirm that a pickup and delivery for her bike can be arranged on Friday, October 9, 2026, within the City of Portland.\n\nANSWER: yes",
+    "correct": false,
+    "calls": 5,
+    "input_tokens": 19828,
+    "output_tokens": 540
+   },
+   {
+    "id": "C40",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": "yes",
+    "answer": "yes",
+    "correct": true,
+    "calls": 3,
+    "input_tokens": 11725,
+    "output_tokens": 101
+   },
+   {
+    "id": "C41",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 118,
+    "answer": "The original order NC-11460 has a total amount of $53.95, which includes a $4.95 shipping fee. Adding the Radar Rear Light, which costs $69.00, increases the total cost of the order. The new total before shipping is:\n\n$53.95 (original amount) + $69.00 (Radar Rear Light) = $122.95\n\nShipping is not charged again because the original order already includes shipping. Therefore, the total amount to pay is $122.95.\n\nANSWER: 122.95",
+    "correct": false,
+    "calls": 2,
+    "input_tokens": 7536,
+    "output_tokens": 184
+   },
+   {
+    "id": "C42",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 138,
+    "answer": "The Touring Panniers 40 costs $99 and the Universal Rack costs $39. The total price of the products is $99 + $39 = $138. \n\nShipping to a home address in the contiguous US is free on orders over $50. Since $138 is over $50, shipping is free.\n\nTotal amount to pay: $138.\n\nANSWER: 138",
+    "correct": true,
+    "calls": 3,
+    "input_tokens": 11294,
+    "output_tokens": 163
+   },
+   {
+    "id": "C43",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 29.95,
+    "answer": "The City Light Kit is priced at $25. Since the order was placed on September 14, 2026, and the delivery was on September 17, 2026, the shipping cost for the City Light Kit to Anna Price's home is not included in the existing order. However, based on the shipping policy, shipping within the contiguous US is free on orders over $50. Since the City Light Kit is a separate item and not part of a qualifying order, we need to determine the shipping cost for this specific item.\n\nShipping within the contiguous US is $4.95 for orders under $50. Since the City Light Kit is priced at $25, which is under $50, the shipping cost is $4.95.\n\nTotal cost with shipping: $25 + $4.95 = $29.95.\n\nANSWER: 29.95",
+    "correct": true,
+    "calls": 3,
+    "input_tokens": 11230,
+    "output_tokens": 243
+   },
+   {
+    "id": "C44",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 1379,
+    "answer": "The price of the Mountain 29 Pro is $1290 and the Trail Helmet is $89. The total before tax is $1379. Since all prices include a 10% sales tax, the total amount is already inclusive of tax. Shipping is free on orders over $50, and this order exceeds that threshold. Therefore, there is no additional shipping cost.\n\nTotal amount to pay: $1379\n\nANSWER: 1379",
+    "correct": true,
+    "calls": 3,
+    "input_tokens": 11267,
+    "output_tokens": 171
+   }
+  ]
+ },
+ "6_new_single": {
+  "summary": {
+   "total": {
+    "queries": 5,
+    "correct": 3,
+    "calls": 12,
+    "tokens": 58201
+   },
+   "one_department": {
+    "queries": 2,
+    "correct": 2,
+    "calls": 4,
+    "tokens": 19285
+   },
+   "several": {
+    "queries": 3,
+    "correct": 1,
+    "calls": 8,
+    "tokens": 38916
+   }
+  },
+  "rows": [
+   {
+    "id": "N1",
+    "departments": [
+     "rentals",
+     "repair_shop"
+    ],
+    "expected": 34.5,
+    "answer": "Now that I have the repair shop's price list, I can calculate the cost of replacing the shift cable. The job \"replace shift cable\" requires:\n\n- Labor: 0.5 hours at an hourly rate of $30 → 0.5 × $30 = $15\n- Parts: $12 (price of the shift cable with housing)\n\nTotal cost before tax = $15 (labor) + $12 (parts) = $27\n\nSince the customer rented the e-bike and did not purchase insurance, and the shift cable is a wear part (not a manufacturing defect), it is not covered under warranty. Therefore, the cost is charged to the customer.\n\nAll amounts include sales tax, so the total cost remains $27.\n\nANSWER: 27",
+    "correct": false,
+    "calls": 2,
+    "input_tokens": 9633,
+    "output_tokens": 324
+   },
+   {
+    "id": "N2",
+    "departments": [
+     "rentals",
+     "repair_shop"
+    ],
+    "expected": 50,
+    "answer": "The rental price list does not include specific prices for replacing tires or inner tubes. Since these are wear parts, they are not covered under the warranty and must be charged at the repair shop's prices. However, the repair shop manual states that for wear parts (like tires and inner tubes), the labor and parts are charged at full price, and there is no discount for the first tune-up or warranty coverage.\n\nSince the customer rented a mountain bike and had a crash, the replacement of the tire and inner tube would be charged at the repair shop's standard rates. Unfortunately, the specific part prices for tires and inner tubes are not available in the provided data. Without the exact cost of the parts and labor, we cannot calculate the total amount.\n\nANSWER: 0",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 19174,
+    "output_tokens": 214
+   },
+   {
+    "id": "N3",
+    "departments": [
+     "rentals",
+     "sales"
+    ],
+    "expected": 71,
+    "answer": "The City Helmet in size M costs $49.  \n\nFor renting a City Bike for the whole day on Saturday, October 10, the daily rate is $20. Since it's a weekend, there is a 10% surcharge on the daily rate:  \n$20 × 1.10 = $22.  \n\nTotal cost = Helmet + Bike rental = $49 + $22 = $71.  \n\nANSWER: 71",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 9432,
+    "output_tokens": 139
+   },
+   {
+    "id": "N4",
+    "departments": [
+     "rentals"
+    ],
+    "expected": "no",
+    "answer": "To determine if two e-bikes can be rented for the whole day on Sunday, October 11, we need to check the availability of e-bikes and the current bookings for that day.\n\nFrom the rental price list:\n- The Rental E-Bike is available for $45 per day.\n\nFrom the bookings on October 11:\n- 5 Rental E-Bikes are already booked.\n\nSince only 5 e-bikes are available in the fleet and 5 are already booked, there are no e-bikes left for rental on that day.\n\nANSWER: no",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 9409,
+    "output_tokens": 166
+   },
+   {
+    "id": "N5",
+    "departments": [
+     "rentals"
+    ],
+    "expected": 102.5,
+    "answer": "The Banks–Vernonia Trail ride costs $35 per person. There are two adults and one child (12 years old), so:\n\n- Adults: 2 people × $35 = $70\n- Child: 1 person × $35 × 0.5 = $17.50 (child pays half price)\n\nTotal for the ride: $70 + $17.50 = $87.50\n\nOne adult wants to ride an e-bike instead of the regular bike. The ride does not include an e-bike, so there is a surcharge of $15 per person for an e-bike.\n\nSurcharge for one adult: $15\n\nTotal cost: $87.50 + $15 = $102.50\n\nANSWER: 102.50",
+    "correct": true,
+    "calls": 2,
+    "input_tokens": 9480,
+    "output_tokens": 230
+   }
+  ]
+ },
+ "6_new_team_message": {
+  "summary": {
+   "total": {
+    "queries": 5,
+    "correct": 2,
+    "calls": 32,
+    "tokens": 45049
+   },
+   "one_department": {
+    "queries": 2,
+    "correct": 1,
+    "calls": 10,
+    "tokens": 13712
+   },
+   "several": {
+    "queries": 3,
+    "correct": 1,
+    "calls": 22,
+    "tokens": 31337
+   }
+  },
+  "rows": [
+   {
+    "id": "N1",
+    "departments": [
+     "rentals",
+     "repair_shop"
+    ],
+    "expected": 34.5,
+    "answer": "ANSWER: 27",
+    "correct": false,
+    "calls": 7,
+    "input_tokens": 9736,
+    "output_tokens": 454
+   },
+   {
+    "id": "N2",
+    "departments": [
+     "rentals",
+     "repair_shop"
+    ],
+    "expected": 50,
+    "answer": "ANSWER: 50",
+    "correct": true,
+    "calls": 7,
+    "input_tokens": 9153,
+    "output_tokens": 352
+   },
+   {
+    "id": "N3",
+    "departments": [
+     "rentals",
+     "sales"
+    ],
+    "expected": 71,
+    "answer": "The City Helmet in size M costs $49.00, and the daily rental rate for a city bike is $20.00. Since the helmet is not included in the rental and the customer wants to purchase it separately, the total cost is the sum of both:\n\n$49.00 (helmet) + $20.00 (rental) = $69.00\n\nANSWER: 69",
+    "correct": false,
+    "calls": 8,
+    "input_tokens": 11039,
+    "output_tokens": 603
+   },
+   {
+    "id": "N4",
+    "departments": [
+     "rentals"
+    ],
+    "expected": "no",
+    "answer": "ANSWER: 90",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 4638,
+    "output_tokens": 398
+   },
+   {
+    "id": "N5",
+    "departments": [
+     "rentals"
+    ],
+    "expected": 102.5,
+    "answer": "ANSWER: 102.50",
+    "correct": true,
+    "calls": 6,
+    "input_tokens": 7977,
+    "output_tokens": 699
+   }
+  ]
+ },
+ "7_front_desk_that_asks": {
+  "summary": {
+   "total": {
+    "queries": 18,
+    "correct": 5,
+    "calls": 225,
+    "tokens": 373707
+   },
+   "one_department": {
+    "queries": 0,
+    "correct": 0,
+    "calls": 0,
+    "tokens": 0
+   },
+   "several": {
+    "queries": 18,
+    "correct": 5,
+    "calls": 225,
+    "tokens": 373707
+   }
+  },
+  "rows": [
+   {
+    "id": "C27",
+    "departments": [
+     "customer_service",
+     "repair_shop"
+    ],
+    "expected": 19.5,
+    "answer": "The first basic tune-up is free because it is within six months of the bike's delivery date (delivered on 2026-09-17), and today is 2026-10-08 (32 days later). The shift cable replacement costs $27, which is the only charge for this service.\n\nANSWER: 27",
+    "correct": false,
+    "calls": 7,
+    "input_tokens": 11119,
+    "output_tokens": 952
+   },
+   {
+    "id": "C28",
+    "departments": [
+     "customer_service",
+     "repair_shop"
+    ],
+    "expected": 97.5,
+    "answer": "ANSWER: 125",
+    "correct": false,
+    "calls": 13,
+    "input_tokens": 21210,
+    "output_tokens": 1225
+   },
+   {
+    "id": "C29",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": "2026-10-14",
+    "answer": "ANSWER: 2026-10-14",
+    "correct": true,
+    "calls": 11,
+    "input_tokens": 15552,
+    "output_tokens": 683
+   },
+   {
+    "id": "C30",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 20,
+    "answer": "ANSWER: 0",
+    "correct": false,
+    "calls": 8,
+    "input_tokens": 11262,
+    "output_tokens": 532
+   },
+   {
+    "id": "C31",
+    "departments": [
+     "repair_shop",
+     "sales"
+    ],
+    "expected": 257,
+    "answer": "The customer, Lucy Rivers, is from Eugene, Oregon. Her previous order (NC-10871) was placed on October 6, 2026, and included a City Helmet ($49) and a City Light Kit ($25), totaling $74. The bike was delivered on October 10, 2026.\n\nKey points:\n- The full tune-up for her Mountain 29 bike is free because it was delivered on October 10, 2026, and today is October 8, 2026 — within six months of delivery. Thus, the tune-up costs $0.\n- The tire replacement is not explicitly priced, and since the tune-up is free, no cost is charged for it.\n- The Trail Helmet is being purchased in-store. While the exact price is not provided, the City Helmet (M) was $49, so we estimate the Trail Helmet at $49.\n\nTotal amount to pay: $0 (tune-up) + $49 (helmet) = $49.\n\nANSWER: 49",
+    "correct": false,
+    "calls": 17,
+    "input_tokens": 31481,
+    "output_tokens": 1933
+   },
+   {
+    "id": "C32",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 541,
+    "answer": "ANSWER: 100",
+    "correct": false,
+    "calls": 13,
+    "input_tokens": 18700,
+    "output_tokens": 656
+   },
+   {
+    "id": "C33",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 0,
+    "answer": "ANSWER: 0",
+    "correct": true,
+    "calls": 6,
+    "input_tokens": 8778,
+    "output_tokens": 270
+   },
+   {
+    "id": "C34",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 9.95,
+    "answer": "ANSWER: 4.95",
+    "correct": false,
+    "calls": 7,
+    "input_tokens": 9264,
+    "output_tokens": 514
+   },
+   {
+    "id": "C35",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 108.95,
+    "answer": "ANSWER: 98.95",
+    "correct": false,
+    "calls": 20,
+    "input_tokens": 31983,
+    "output_tokens": 1456
+   },
+   {
+    "id": "C36",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 88.95,
+    "answer": "The Folding Lock is priced at $65.00, and since it exceeds the $50 threshold, shipping is free. Marina Baez is from San Juan, and her order history shows she has previously paid $4.95 for shipping on orders under $50, but this does not apply here due to the product price. \n\nTotal amount to pay: $65.00.\n\nANSWER: 65.00",
+    "correct": false,
+    "calls": 12,
+    "input_tokens": 17083,
+    "output_tokens": 790
+   },
+   {
+    "id": "C37",
+    "departments": [
+     "customer_service",
+     "repair_shop"
+    ],
+    "expected": 119,
+    "answer": "ANSWER: 0",
+    "correct": false,
+    "calls": 9,
+    "input_tokens": 15203,
+    "output_tokens": 614
+   },
+   {
+    "id": "C38",
+    "departments": [
+     "customer_service",
+     "repair_shop"
+    ],
+    "expected": 52.5,
+    "answer": "The customer service department has provided critical details: Paul Fisher's order was placed on 2026-10-01, and today is 2026-10-08. Since the purchase was made less than six months ago (only 7 days ago), the first tune-up on the E-City 400 is free. This overrides the earlier repair shop responses that incorrectly assumed the tune-up was outside the free window.\n\nAdditionally, the home pickup is requested, but the free tune-up means no labor cost. However, the home pickup fee applies only if the estimate exceeds $100. Since the tune-up is free, the estimate is $0, which is below $100, so the $10 home pickup fee applies.\n\nBut wait: the free tune-up covers the labor cost. The home pickup fee is a separate charge. The repair shop previously stated that home pickup is free if the estimate exceeds $100. Since the estimate is $0 (free labor), the home pickup fee of $10 applies.\n\nHowever, the customer service details confirm the first tune-up is free. Therefore, the total cost is only the home pickup fee of $10.\n\nANSWER: 10",
+    "correct": false,
+    "calls": 19,
+    "input_tokens": 35368,
+    "output_tokens": 2311
+   },
+   {
+    "id": "C39",
+    "departments": [
+     "customer_service",
+     "repair_shop"
+    ],
+    "expected": "no",
+    "answer": "Laura Green lives in Seattle, and her City 5 bike (Order NC-10482) was delivered on 2026-09-17. Since today is 2026-10-08, the tune-up can be completed within the six-month window (deadline: 2027-03-17), making the first tune-up eligible for free service. \n\nThe repair shop offers free home pickup and delivery for tune-ups within Portland, but Laura is in Seattle. However, the policy for free tune-up (within six months of delivery) applies regardless of city, as it is based on order history. Therefore, the tune-up is free, and no pickup fee applies.\n\nANSWER: 0",
+    "correct": false,
+    "calls": 12,
+    "input_tokens": 18774,
+    "output_tokens": 1342
+   },
+   {
+    "id": "C40",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": "yes",
+    "answer": "ANSWER: yes",
+    "correct": true,
+    "calls": 8,
+    "input_tokens": 12300,
+    "output_tokens": 457
+   },
+   {
+    "id": "C41",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 118,
+    "answer": "ANSWER: 78.90",
+    "correct": false,
+    "calls": 18,
+    "input_tokens": 28640,
+    "output_tokens": 1337
+   },
+   {
+    "id": "C42",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 138,
+    "answer": "The customer service department has confirmed that Ralph Owens resides in Boise, Idaho, and has a prior order for similar items with no shipping cost. However, the specific prices for the Touring Panniers 40 and Universal Rack, as well as the shipping cost for this order, are not explicitly available in the data. While the sales department previously stated the total before tax is $138 and shipping is free due to exceeding the $50 threshold, the customer service confirmation does not provide enough detail to verify or override that.\n\nGiven that the sales department's response states the total is $138 (including tax) and shipping is free because the order exceeds $50 before tax, and that this is consistent with the policy, I will rely on that information.\n\nANSWER: 138",
+    "correct": true,
+    "calls": 16,
+    "input_tokens": 24860,
+    "output_tokens": 1523
+   },
+   {
+    "id": "C43",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 29.95,
+    "answer": "ANSWER: 29.95",
+    "correct": true,
+    "calls": 15,
+    "input_tokens": 22196,
+    "output_tokens": 1083
+   },
+   {
+    "id": "C44",
+    "departments": [
+     "customer_service",
+     "sales"
+    ],
+    "expected": 1379,
+    "answer": "ANSWER: 814",
+    "correct": false,
+    "calls": 14,
+    "input_tokens": 21285,
+    "output_tokens": 971
+   }
+  ]
+ },
+ "8_router": {
+  "summary": {
+   "total": {
+    "queries": 38,
+    "correct": 26,
+    "calls": 162,
+    "tokens": 169039
+   },
+   "one_department": {
+    "queries": 38,
+    "correct": 26,
+    "calls": 162,
+    "tokens": 169039
+   },
+   "several": {
+    "queries": 0,
+    "correct": 0,
+    "calls": 0,
+    "tokens": 0
+   }
+  },
+  "rows": [
+   {
+    "id": "C01",
+    "departments": [
+     "sales"
+    ],
+    "expected": 990,
+    "answer": "The price of the Gravel Road mountain bike is $990. \n\nANSWER: 990",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 3598,
+    "output_tokens": 99
+   },
+   {
+    "id": "C02",
+    "departments": [
+     "sales"
+    ],
+    "expected": 4,
+    "answer": "You have 4 units of the City 3 in size M left. \n\nANSWER: 4",
+    "correct": true,
+    "calls": 5,
+    "input_tokens": 5325,
+    "output_tokens": 119
+   },
+   {
+    "id": "C03",
+    "departments": [
+     "sales"
+    ],
+    "expected": 14.95,
+    "answer": "The order is for lights, and the price of the product is $45. According to the shipping policy, shipping to Hawaii costs $14.95.\n\nANSWER: 14.95",
+    "correct": true,
+    "calls": 5,
+    "input_tokens": 5532,
+    "output_tokens": 154
+   },
+   {
+    "id": "C04",
+    "departments": [
+     "sales"
+    ],
+    "expected": "2026-11-05",
+    "answer": "The product reference \"EC-600\" was not found in the inventory system. Please verify the product name or reference and try again. \n\nANSWER: no",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 3623,
+    "output_tokens": 118
+   },
+   {
+    "id": "C05",
+    "departments": [
+     "sales"
+    ],
+    "expected": 300,
+    "answer": "From the manual, it is stated that \"On purchases over $300 you can pay in installments, over 3, 6 or 12 months, with interest-free financing subject to approval by the lender.\"\n\nThus, the minimum purchase amount to qualify for installment payments is $300.\n\nANSWER: 300",
+    "correct": true,
+    "calls": 3,
+    "input_tokens": 2088,
+    "output_tokens": 112
+   },
+   {
+    "id": "C06",
+    "departments": [
+     "sales"
+    ],
+    "expected": 758.95,
+    "answer": "The product \"Mountain 29\" (reference MT-2910) is available in stock with sizes S, M, and XL. The price of the Mountain 29 includes a 10% sales tax and is $749.\n\nShipping to Puerto Rico costs $9.95.\n\nTotal cost = Price of the product + Shipping cost  \nTotal cost = $749 + $9.95 = $758.95\n\nANSWER: 758.95",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 3930,
+    "output_tokens": 240
+   },
+   {
+    "id": "C07",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": "2026-10-17",
+    "answer": "The return period for the bike from order NC-10482 is 30 calendar days from the delivery date. The delivery date was October 17, 2026. Adding 30 days to that date results in October 17, 2026, which is a Saturday.\n\nTherefore, the latest date by which Laura Green can return the bike is October 17, 2026.\n\nANSWER: 2026-10-17",
+    "correct": true,
+    "calls": 5,
+    "input_tokens": 5658,
+    "output_tokens": 227
+   },
+   {
+    "id": "C08",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": "delayed",
+    "answer": "delayed",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 3866,
+    "output_tokens": 63
+   },
+   {
+    "id": "C09",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": 14.95,
+    "answer": "The order NC-11340 could not be found in the product catalog. Without knowing the items in the order, I cannot determine the shipping cost. Please provide more details about the order, such as the items purchased or the date of the order, so I can assist you further. \n\nANSWER: no",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 3632,
+    "output_tokens": 143
+   },
+   {
+    "id": "C10",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": 14,
+    "answer": "The maximum number of days to refund a customer once the product is received is 14 days, as stated in Section 7 of the terms and conditions of sale.\n\nANSWER: 14",
+    "correct": true,
+    "calls": 3,
+    "input_tokens": 2151,
+    "output_tokens": 114
+   },
+   {
+    "id": "C11",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": 2,
+    "answer": "Laura Green has placed 2 orders on the website: NC-10482 and NC-11460. \n\nANSWER: 2",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 3715,
+    "output_tokens": 103
+   },
+   {
+    "id": "C12",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": "no",
+    "answer": "Ralph Owens placed order NC-10544 for touring panniers, which was delivered on October 4, 2026. The return policy allows customers 30 calendar days from delivery to return any product without giving a reason, as long as the product is unused, with all tags and in original packaging.\n\nToday is October 8, 2026. The delivery date was October 4, 2026. The number of days from delivery to today is:\n\nDays between October 4, 2026, and October 8, 2026: 4 days.\n\nSince 4 days is within the 30-day return window, Ralph can return the panniers today, provided they meet the conditions (unused, with tags, in original packaging).\n\nANSWER: yes",
+    "correct": false,
+    "calls": 5,
+    "input_tokens": 5693,
+    "output_tokens": 296
+   },
+   {
+    "id": "C13",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": "2026-10-10",
+    "answer": "The order NC-10871 is expected to reach you on 2026-10-10. \n\nANSWER: 2026-10-10",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 3921,
+    "output_tokens": 127
+   },
+   {
+    "id": "C14",
+    "departments": [
+     "customer_service"
+    ],
+    "expected": "no",
+    "answer": "The return pickup is free within the contiguous US. Since Honolulu is not in the contiguous US, the cost of return shipping is paid by the customer. Therefore, the pickup is not free.\n\nANSWER: no",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 3899,
+    "output_tokens": 150
+   },
+   {
+    "id": "C15",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 60,
+    "answer": "The repair shop charges $45 for the 11-speed chain replacement part and 0.5 hours of labor at an hourly rate of $30.\n\nLabor cost = 0.5 × $30 = $15  \nPart cost = $45  \n\nTotal cost = $15 + $45 = $60  \n\nANSWER: 60",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 4152,
+    "output_tokens": 194
+   },
+   {
+    "id": "C16",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 3,
+    "answer": "ANSWER: 3",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 3683,
+    "output_tokens": 89
+   },
+   {
+    "id": "C17",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 126,
+    "answer": "The full tune-up costs $75, and replacing brake pads on both wheels costs $18 per wheel, so $36 total for the brake pads. The labor for replacing brake pads on both wheels is 0.25 hours per wheel, so 0.5 hours total, at an hourly rate of $30, which is $15. \n\nAdding these together:  \n$75 (tune-up) + $36 (brake pads) + $15 (labor) = $126.\n\nANSWER: 126",
+    "correct": true,
+    "calls": 5,
+    "input_tokens": 6219,
+    "output_tokens": 247
+   },
+   {
+    "id": "C18",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 55,
+    "answer": "The e-bike tune-up costs $55. This includes diagnosis of the motor and the electrical system and a software update, and is specific to e-bikes.\n\nANSWER: 55",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 4072,
+    "output_tokens": 105
+   },
+   {
+    "id": "C19",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 114,
+    "answer": "The cost to replace both tires and both inner tubes on your road bike is calculated as follows:\n\n- Parts:  \n  - Two inner tubes: 2 × $7 = $14  \n  - Two road tires: 2 × $35 = $70  \n  - Total parts: $14 + $70 = $84  \n\n- Labor:  \n  - Replacing one inner tube takes 0.25 hours of labor.  \n  - Replacing one tire takes 0.25 hours of labor.  \n  - For both: 2 × 0.25 = 0.5 hours per tire and inner tube, so 4 × 0.25 = 1.0 hour total.  \n  - Labor rate: $30 per hour.  \n  - Labor cost: 1.0 × $30 = $30  \n\n- Total cost: $84 (parts) + $30 (labor) = $114  \n\nANSWER: 114",
+    "correct": true,
+    "calls": 5,
+    "input_tokens": 6190,
+    "output_tokens": 357
+   },
+   {
+    "id": "C20",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 60,
+    "answer": "Carol Dixon's bike was delivered on 2024-10-02. The six-month period from delivery ends on 2025-03-31. The current date is 2026-10-08, so the six-month free tune-up period has long passed. Therefore, the first basic tune-up is not free, and there is no 50% discount on labor for replacing wear parts.\n\nThe job requested is:\n- Replace rear brake cable (labor: 0.5 hours, part: $10)\n- Basic tune-up (price: $35)\n\nLabor for the brake cable replacement: 0.5 hours × $30/hour = $15  \nParts for the brake cable: $10  \nBasic tune-up: $35  \n\nTotal estimate = $15 + $10 + $35 = $60  \n\nANSWER: 60",
+    "correct": true,
+    "calls": 5,
+    "input_tokens": 6495,
+    "output_tokens": 348
+   },
+   {
+    "id": "C21",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 32.5,
+    "answer": "The battery check is priced at $25 in the repair shop price list. Since the battery keeps 78% of its capacity (which is above the 70% threshold for warranty coverage), the battery check is charged at full price. There are no additional labor charges or parts involved in this visit.\n\nANSWER: 25",
+    "correct": false,
+    "calls": 5,
+    "input_tokens": 6241,
+    "output_tokens": 212
+   },
+   {
+    "id": "C22",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 0,
+    "answer": "The battery check is priced at $25 and is charged only if the battery is fine (60% or more) or if the bike is out of warranty. Since the battery keeps only 62% of its capacity, it is below the 70% threshold, and thus the battery check is **not** charged. However, the battery is under warranty if it drops below 70% capacity within 24 months, so the replacement would be free under warranty.\n\nSince the battery check is not charged, and no labor or parts are involved, the total cost for this visit is $0.\n\nANSWER: 0",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 4235,
+    "output_tokens": 269
+   },
+   {
+    "id": "C23",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 50,
+    "answer": "The customer, Carol Dixon, is dropping off her Classic Cruiser tomorrow, October 8, 2026. The job involves replacing the front inner tube and tire, which is a rush repair (within 24 hours). \n\nFrom the repair shop price list:\n- Labor for replacing an inner tube: 0.25 hours at $30/hour = $7.50\n- Labor for replacing a tire: 0.25 hours at $30/hour = $7.50\n- Part cost for inner tube: $7\n- Part cost for city tire: $25\n\nTotal labor cost: $7.50 + $7.50 = $15.00  \nTotal parts cost: $7 + $25 = $32.00  \nSubtotal: $15.00 + $32.00 = $47.00  \n\nRush repair surcharge: 20% on labor only = 20% of $15.00 = $3.00  \nTotal cost: $47.00 + $3.00 = $50.00  \n\nAdditionally, check if the bike is eligible for the free first tune-up or parts discount. The bike was delivered on 2024-10-02. The current date is 2026-10-08. The period of six months from delivery (2024-10-02) ends on 2025-04-02. Since the repair is outside this period, the free tune-up or parts discount does not apply.  \n\nThe warranty does not cover wear parts (like tires and inner tubes), so no discount applies.  \n\nANSWER: 50.00",
+    "correct": true,
+    "calls": 5,
+    "input_tokens": 6528,
+    "output_tokens": 538
+   },
+   {
+    "id": "C24",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": "no",
+    "answer": "The repair shop has no free slots on October 15, 2026. Since rush repairs require a free slot on the same day the bike is dropped off, and there are no available slots, a rush repair cannot be scheduled for that date.\n\nANSWER: no",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 3767,
+    "output_tokens": 203
+   },
+   {
+    "id": "C25",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 135,
+    "answer": "Martha Ingram's bike, the Aero 3, had a free basic tune-up on September 30, 2026. Today is October 8, 2026, so the date is within six months of the delivery. Therefore, the first basic tune-up is free, and since she is opting for a full tune-up, the price of the basic tune-up is taken off.\n\nThe full tune-up includes:\n- Truing both wheels\n- Bleeding the hydraulic brakes\n\nThe labor for the full tune-up is 2 hours (as per the service description), at an hourly rate of $30.  \nLabor cost = 2 hours × $30 = $60.\n\nShe also wants to replace the 11-speed chain.  \nThe part cost for an 11- or 12-speed chain is $45.  \nThe labor for replacing the chain is 0.5 hours × $30 = $15.\n\nTotal cost = labor for full tune-up + labor for chain replacement + cost of chain  \n= $60 + $15 + $45 = $120.\n\nAdditionally, since the full tune-up was done within six months of delivery and the chain replacement was part of the same visit, the labor for replacing wear parts (chain) is eligible for a 50% discount.  \nDiscounted labor for chain replacement = $15 × 50% = $7.50.\n\nNew total cost = $60 + $7.50 + $45 = $112.50.\n\nANSWER: 112.50",
+    "correct": false,
+    "calls": 5,
+    "input_tokens": 6479,
+    "output_tokens": 499
+   },
+   {
+    "id": "C26",
+    "departments": [
+     "repair_shop"
+    ],
+    "expected": 35,
+    "answer": "Martha Ingram's Aero 3 had a free first basic tune-up done on September 30, 2026. Since this was within the six-month period from delivery, the basic tune-up is free. Therefore, the cost of a basic tune-up now is $0.\n\nANSWER: 0",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 4236,
+    "output_tokens": 153
+   },
+   {
+    "id": "C45",
+    "departments": [
+     "rentals"
+    ],
+    "expected": 30.8,
+    "answer": "The rental price for a mountain bike for the whole day is $28, as stated in the rental price list. Since it is a Saturday, there is a 10% surcharge on day rentals. \n\nThe surcharge is calculated as:  \n10% of $28 = 0.10 × 28 = $2.80  \n\nTotal cost = $28 + $2.80 = $30.80  \n\nANSWER: 30.80",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 3404,
+    "output_tokens": 217
+   },
+   {
+    "id": "C46",
+    "departments": [
+     "rentals"
+    ],
+    "expected": 30,
+    "answer": "The rental price for a city bike per hour is $5. For three hours, the cost per city bike is:\n\n3 hours × $5/hour = $15\n\nFor two city bikes, the total cost is:\n\n2 × $15 = $30\n\nThere is no surcharge for rentals by the hour on weekends, and the booking for Saturday, October 16, 2026, shows no conflicts.\n\nANSWER: 30",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 3360,
+    "output_tokens": 219
+   },
+   {
+    "id": "C47",
+    "departments": [
+     "rentals"
+    ],
+    "expected": 250,
+    "answer": "The rental period is from Monday, October 19, to Friday, October 23, which is five days. For an e-bike, the daily rate is $45 (as per the rental prices). Since the rental is for five days, the cost is:\n\n5 days × $45/day = $225\n\nInsurance is $6 per day for e-bikes (as per the manual), so for five days:\n\n5 days × $6/day = $30\n\nTotal cost (excluding deposit) = $225 + $30 = $255\n\nANSWER: 255",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 3456,
+    "output_tokens": 267
+   },
+   {
+    "id": "C48",
+    "departments": [
+     "rentals"
+    ],
+    "expected": "no",
+    "answer": "The Banks–Vernonia Trail ride on Saturday, October 10, has a maximum of 12 spots available. Currently, 9 spots are booked. This leaves 12 - 9 = 3 spots available.\n\nWe have four people: two adults and two 10-year-old children. Children under 14 pay half price and must go with an adult. Since the ride is for the general public and children must go with an adult, each child can be paired with an adult. Thus, we need at least two adult spots and two child spots, which can be accommodated within the group of four.\n\nSince there are 3 spots left, and we need 4 people, there are not enough spots for all four of us.\n\nANSWER: no",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 3472,
+    "output_tokens": 281
+   },
+   {
+    "id": "C49",
+    "departments": [
+     "rentals"
+    ],
+    "expected": 229.5,
+    "answer": "The guided ride \"Cannon Beach Coast\" is available on Sundays, and the group of six adults wants to book it on Sunday, October 11, 2026. \n\nFrom the rental prices data:\n- The price for the \"Cannon Beach Coast\" ride is $45 per person.\n- Children under 14 pay half price and must go with an adult, but there are no minors in this group.\n- Groups of six or more people get a 15% discount on the total.\n\nTotal cost before discount for 6 adults:  \n6 × $45 = $270  \n\nApplying the 15% group discount:  \n15% of $270 = 0.15 × 270 = $40.50  \nTotal after discount: $270 - $40.50 = $229.50  \n\nAdditionally, the group wants to use an e-bike instead of the ride's bike. The surcharge for an e-bike is $15 per person.  \nSurcharge: 6 × $15 = $90  \n\nTotal cost: $229.50 + $90 = $319.50  \n\nThe ride is on a Sunday, which is a weekend day. However, the guided ride price already includes insurance, so no additional insurance cost is needed.  \n\nThe booking is confirmed as available (only 2 spots are booked, and 10 are available), so the group can proceed.  \n\nANSWER: 319.5",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 3433,
+    "output_tokens": 488
+   },
+   {
+    "id": "C50",
+    "departments": [
+     "rentals"
+    ],
+    "expected": 300,
+    "answer": "The deposit for renting an e-bike is $300.\n\nANSWER: 300",
+    "correct": true,
+    "calls": 3,
+    "input_tokens": 1773,
+    "output_tokens": 107
+   },
+   {
+    "id": "C51",
+    "departments": [
+     "rentals"
+    ],
+    "expected": 15,
+    "answer": "The city bike is rented by the day at a rate of $20 per day. Since the rental was returned three hours late, the delay is charged at the hourly rate of $5 per hour. For three hours, the delay charge is:\n\n3 hours × $5/hour = $15.\n\nANSWER: 15",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 3328,
+    "output_tokens": 163
+   },
+   {
+    "id": "C52",
+    "departments": [
+     "rentals"
+    ],
+    "expected": 0,
+    "answer": "The total number of e-bikes in the fleet is 5. On Sunday, October 11, 5 e-bike rentals are booked. Therefore, the number of free e-bikes is:\n\n5 (total) - 5 (booked) = 0.\n\nANSWER: 0",
+    "correct": true,
+    "calls": 4,
+    "input_tokens": 3377,
+    "output_tokens": 162
+   },
+   {
+    "id": "C53",
+    "departments": [
+     "business"
+    ],
+    "expected": 195,
+    "answer": "It appears that the `lease_payments` function does not accept a `term` parameter either. This suggests that the function may not be designed to return monthly payments based on model or term as I initially assumed.  \n\nGiven the lack of available function support for retrieving lease payments by model or term, I cannot determine the monthly payment for three E-City 400 bikes for 24 months.  \n\nANSWER: no",
+    "correct": false,
+    "calls": 5,
+    "input_tokens": 4238,
+    "output_tokens": 296
+   },
+   {
+    "id": "C54",
+    "departments": [
+     "business"
+    ],
+    "expected": "no",
+    "answer": "The lease contract for Parker Accounting is active. The contract started on 2026-04-01 and is for 36 months, covering 3 E-City 400 bikes. The contract is currently 20 days past due, which may result in suspension if not resolved within the 30-day payment window.\n\nANSWER: yes",
+    "correct": false,
+    "calls": 4,
+    "input_tokens": 2898,
+    "output_tokens": 157
+   },
+   {
+    "id": "C55",
+    "departments": [
+     "business"
+    ],
+    "expected": 3,
+    "answer": "The query refers to \"our maintenance plan\" and mentions \"tune-ups,\" but there is no information in the provided context about a maintenance plan for the City of Gresham or any related data such as customer records, repair history, or scheduled tune-ups. North Cycles is a bike store in Portland, Oregon, and the tools available do not provide data about Gresham or any city-specific maintenance plans.\n\nTherefore, based on the available information, it is not possible to determine how many tune-ups are left on the maintenance plan for the City of Gresham.\n\nANSWER: no",
+    "correct": false,
+    "calls": 3,
+    "input_tokens": 2133,
+    "output_tokens": 181
+   },
+   {
+    "id": "C56",
+    "departments": [
+     "business"
+    ],
+    "expected": 8901,
+    "answer": "The monthly lease payment for an E-Cargo bike for 12 months is $159 per bike. For four bikes, the total monthly payment over 12 months is:\n\n12 months × $159 × 4 = $7,728 (before tax).\n\nAt the end of the contract, the business can keep the bikes by paying 10% of the catalog price before tax of each one. The catalog price before tax for an E-Cargo is $159 (since the monthly payment is based on that price). For four bikes:\n\n10% of $159 = $15.90 per bike  \n$15.90 × 4 = $63.60\n\nTotal amount paid before tax = monthly payments + final purchase price  \n= $7,728 + $63.60 = $7,791.60\n\nRounded to the dollar: $7,792.\n\nANSWER: 7792",
+    "correct": false,
+    "calls": 7,
+    "input_tokens": 7016,
+    "output_tokens": 406
+   }
+  ]
+ }
+}

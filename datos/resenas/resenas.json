@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "R001",
+  "texto": "Me decidí por la Urbana 5 después de probar varias. En la tienda me tuvieron veinte minutos esperando sin hacerme caso. El color es igual que en las fotos. No sé si repetiré.",
+  "producto": "Urbana 5",
+  "queja": "atencion"
+ },
+ {
+  "id": "R002",
+  "texto": "Uso la E-Carga casi todos los días. Llegó en dos días, muy bien embalada. Solo tuve que poner los pedales; todo lo demás venía listo. Para la ciudad va de maravilla. Estoy encantado.",
+  "producto": "E-Carga",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R003",
+  "texto": "Compré la Montaña 29 para ir al trabajo. Tiene muy buena relación calidad-precio. El envío fue rapidísimo. La uso sobre todo los fines de semana. Nada que objetar, todo correcto.",
+  "producto": "Montaña 29",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R004",
+  "texto": "Compré la E-Trekking para ir al trabajo. Solo tuve que poner los pedales; todo lo demás venía listo. Me contestaron el correo en una hora. La uso sobre todo los fines de semana. Muy contento con la compra.",
+  "producto": "E-Trekking",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R005",
+  "texto": "Me decidí por la E-Urbana 600 después de probar varias. La caja llegó abollada y con una esquina abierta; el repartidor ni se paró. Se nota en las cuestas. Así no se trata a un cliente.",
+  "producto": "E-Urbana 600",
+  "queja": "entrega"
+ },
+ {
+  "id": "R006",
+  "texto": "Pedí la Chaqueta Lluvia por la web. Vino perfectamente montada y ajustada. En la tienda me aconsejaron muy bien. Pesa algo más de lo que pensaba, pero no me molesta. La recomiendo sin dudarlo.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R007",
+  "texto": "Le regalé a mi pareja la Infantil 20. Me contestaron el correo en una hora. En el taller me la dejaron como nueva. Estoy encantado.",
+  "producto": "Infantil 20",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R008",
+  "texto": "Me decidí por la Plegable 20 después de probar varias. Los accesorios que te recomiendan con la compra disparan la cuenta. El color es igual que en las fotos. Una pena, porque el producto en sí está bien.",
+  "producto": "Plegable 20",
+  "queja": "precio"
+ },
+ {
+  "id": "R009",
+  "texto": "Uso la E-Trekking casi todos los días. La llevé a la revisión y me la devolvieron con el mismo ruido que tenía. Espero que lo mejoren.",
+  "producto": "E-Trekking",
+  "queja": "taller"
+ },
+ {
+  "id": "R010",
+  "texto": "Compré la Plegable 20 para ir al trabajo. Pedí que me lo trajeran antes del puente y no llegó a tiempo. Tiene muy buena relación calidad-precio. La uso sobre todo los fines de semana. Me ha dejado mal sabor de boca.",
+  "producto": "Plegable 20",
+  "queja": "entrega"
+ },
+ {
+  "id": "R011",
+  "texto": "Compré el Casco Ciudad junto con la bici. Pedí que me lo trajeran antes del puente y no llegó a tiempo. Se nota en las cuestas. Así no se trata a un cliente.",
+  "producto": "Casco Ciudad",
+  "queja": "entrega"
+ },
+ {
+  "id": "R012",
+  "texto": "Le regalé a mi pareja la E-Urbana 600. Pedí que me lo trajeran antes del puente y no llegó a tiempo. La revisión fue rápida y me explicaron todo lo que hicieron. Para la ciudad va de maravilla. Espero que lo mejoren.",
+  "producto": "E-Urbana 600",
+  "queja": "entrega"
+ },
+ {
+  "id": "R013",
+  "texto": "Tengo la Aero 3 desde junio. Faltaban dos tornillos del portabultos y las instrucciones no se entienden. Para la ciudad va de maravilla. Espero que lo mejoren.",
+  "producto": "Aero 3",
+  "queja": "montaje"
+ },
+ {
+  "id": "R014",
+  "texto": "Pedí la Chaqueta Lluvia por la web. El seguimiento del pedido estuvo una semana sin moverse. Para la ciudad va de maravilla. Una pena, porque el producto en sí está bien.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "entrega"
+ },
+ {
+  "id": "R015",
+  "texto": "Pedí la Chaqueta Lluvia por la web. En el taller me la dejaron como nueva. Llegó en dos días, muy bien embalada. La uso sobre todo los fines de semana. Repetiré seguro.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R016",
+  "texto": "Me decidí por la Plegable 20 después de probar varias. Llegó en dos días, muy bien embalada. El cambio saltaba de piñón desde el primer kilómetro; venía mal regulado. El color es igual que en las fotos. Me ha dejado mal sabor de boca.",
+  "producto": "Plegable 20",
+  "queja": "montaje"
+ },
+ {
+  "id": "R017",
+  "texto": "Uso la Montaña 29 casi todos los días. Llegó en dos días, muy bien embalada. Solo tuve que poner los pedales; todo lo demás venía listo. Pesa algo más de lo que pensaba, pero no me molesta. Estoy encantado.",
+  "producto": "Montaña 29",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R018",
+  "texto": "Compré la Chaqueta Lluvia para las salidas de invierno. Aproveché una oferta y salió muy bien de precio. El envío fue rapidísimo. Se nota en las cuestas. Muy contento con la compra.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R019",
+  "texto": "Le regalé a mi pareja la E-Urbana 600. El envío fue rapidísimo. La llevé a la revisión y me la devolvieron con el mismo ruido que tenía. Pesa algo más de lo que pensaba, pero no me molesta. No sé si repetiré.",
+  "producto": "E-Urbana 600",
+  "queja": "taller"
+ },
+ {
+  "id": "R020",
+  "texto": "Compré la Gravel Ruta para ir al trabajo. La llevé a la revisión y me la devolvieron con el mismo ruido que tenía. Pesa algo más de lo que pensaba, pero no me molesta. Espero que lo mejoren.",
+  "producto": "Gravel Ruta",
+  "queja": "taller"
+ },
+ {
+  "id": "R021",
+  "texto": "Le regalé a mi pareja la Montaña 29. Tras pasar por el taller, el freno trasero quedó peor que antes. En la tienda me aconsejaron muy bien. Pesa algo más de lo que pensaba, pero no me molesta. Me ha dejado mal sabor de boca.",
+  "producto": "Montaña 29",
+  "queja": "taller"
+ },
+ {
+  "id": "R022",
+  "texto": "Le regalé a mi pareja la Infantil 20. Me contestaron el correo en una hora. Solo tuve que poner los pedales; todo lo demás venía listo. El color es igual que en las fotos. Estoy encantado.",
+  "producto": "Infantil 20",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R023",
+  "texto": "Compré la Montaña 29 para ir al trabajo. Para devolverlo me pusieron todas las pegas del mundo. En el taller me la dejaron como nueva. Se nota en las cuestas. Así no se trata a un cliente.",
+  "producto": "Montaña 29",
+  "queja": "atencion"
+ },
+ {
+  "id": "R024",
+  "texto": "Uso la E-Urbana 600 casi todos los días. En la tienda me aconsejaron muy bien. Vino perfectamente montada y ajustada. El color es igual que en las fotos. Repetiré seguro.",
+  "producto": "E-Urbana 600",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R025",
+  "texto": "Compré la E-Trekking para ir al trabajo. El cambio saltaba de piñón desde el primer kilómetro; venía mal regulado. Para la ciudad va de maravilla. No sé si repetiré.",
+  "producto": "E-Trekking",
+  "queja": "montaje"
+ },
+ {
+  "id": "R026",
+  "texto": "Tengo la Plegable 20 desde junio. La persona del teléfono fue bastante borde y me colgó a mitad de la consulta. Una pena, porque el producto en sí está bien.",
+  "producto": "Plegable 20",
+  "queja": "atencion"
+ },
+ {
+  "id": "R027",
+  "texto": "Compré la Montaña 29 para ir al trabajo. El envío fue rapidísimo. Llegó en dos días, muy bien embalada. Para la ciudad va de maravilla. Nada que objetar, todo correcto.",
+  "producto": "Montaña 29",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R028",
+  "texto": "Me decidí por la Montaña 29 después de probar varias. Para devolverlo me pusieron todas las pegas del mundo. Una pena, porque el producto en sí está bien.",
+  "producto": "Montaña 29",
+  "queja": "atencion"
+ },
+ {
+  "id": "R029",
+  "texto": "Me decidí por la E-Carga después de probar varias. Faltaban dos tornillos del portabultos y las instrucciones no se entienden. Se nota en las cuestas. Espero que lo mejoren.",
+  "producto": "E-Carga",
+  "queja": "montaje"
+ },
+ {
+  "id": "R030",
+  "texto": "Compré la Chaqueta Lluvia para las salidas de invierno. Me parece carísimo para lo que es; no lo volvería a comprar a ese precio. Se nota en las cuestas. Una pena, porque el producto en sí está bien.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "precio"
+ },
+ {
+  "id": "R031",
+  "texto": "Tengo la Infantil 20 desde junio. Tres semanas esperando el paquete, y nadie sabía decirme dónde estaba. Pesa algo más de lo que pensaba, pero no me molesta. Así no se trata a un cliente.",
+  "producto": "Infantil 20",
+  "queja": "entrega"
+ },
+ {
+  "id": "R032",
+  "texto": "Compré la E-Carga para ir al trabajo. Pedí cita para la revisión y me la dieron para dentro de un mes. Aproveché una oferta y salió muy bien de precio. Se nota en las cuestas. Me ha dejado mal sabor de boca.",
+  "producto": "E-Carga",
+  "queja": "taller"
+ },
+ {
+  "id": "R033",
+  "texto": "Tengo la E-Trekking desde junio. En el taller me la dejaron como nueva. El envío fue rapidísimo. Nada que objetar, todo correcto.",
+  "producto": "E-Trekking",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R034",
+  "texto": "Compré el Casco Ciudad junto con la bici. La revisión fue rápida y me explicaron todo lo que hicieron. Tres semanas esperando el paquete, y nadie sabía decirme dónde estaba. Se nota en las cuestas. Así no se trata a un cliente.",
+  "producto": "Casco Ciudad",
+  "queja": "entrega"
+ },
+ {
+  "id": "R035",
+  "texto": "Pedí la Chaqueta Lluvia por la web. El envío fue rapidísimo. Llegó en dos días, muy bien embalada. Pesa algo más de lo que pensaba, pero no me molesta. Repetiré seguro.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R036",
+  "texto": "Uso la Gravel Ruta casi todos los días. La revisión fue rápida y me explicaron todo lo que hicieron. Pagué el envío urgente y tardó lo mismo que el normal. Espero que lo mejoren.",
+  "producto": "Gravel Ruta",
+  "queja": "entrega"
+ },
+ {
+  "id": "R037",
+  "texto": "Compré la Plegable 20 para ir al trabajo. Solo tuve que poner los pedales; todo lo demás venía listo. El envío fue rapidísimo. Pesa algo más de lo que pensaba, pero no me molesta. Muy contento con la compra.",
+  "producto": "Plegable 20",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R038",
+  "texto": "Me decidí por la Gravel Ruta después de probar varias. Tres semanas esperando el paquete, y nadie sabía decirme dónde estaba.",
+  "producto": "Gravel Ruta",
+  "queja": "entrega"
+ },
+ {
+  "id": "R039",
+  "texto": "Compré la Infantil 20 para ir al trabajo. La revisión fue rápida y me explicaron todo lo que hicieron. Los pedales estaban cruzados de lado y me costó una tarde arreglarlo. La uso sobre todo los fines de semana. No sé si repetiré.",
+  "producto": "Infantil 20",
+  "queja": "montaje"
+ },
+ {
+  "id": "R040",
+  "texto": "Uso la Gravel Ruta casi todos los días. Solo tuve que poner los pedales; todo lo demás venía listo. El envío fue rapidísimo. Se nota en las cuestas. Muy contento con la compra.",
+  "producto": "Gravel Ruta",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R041",
+  "texto": "Tengo la Infantil 20 desde junio. Los accesorios que te recomiendan con la compra disparan la cuenta. En el taller me la dejaron como nueva. La uso sobre todo los fines de semana. Espero que lo mejoren.",
+  "producto": "Infantil 20",
+  "queja": "precio"
+ },
+ {
+  "id": "R042",
+  "texto": "Compré la Montaña 29 para ir al trabajo. Cada vez que llamo me cuentan una cosa distinta sobre la garantía. Se nota en las cuestas. Espero que lo mejoren.",
+  "producto": "Montaña 29",
+  "queja": "atencion"
+ },
+ {
+  "id": "R043",
+  "texto": "Compré la E-Urbana 600 para ir al trabajo. Vino perfectamente montada y ajustada. La revisión fue rápida y me explicaron todo lo que hicieron. Muy contento con la compra.",
+  "producto": "E-Urbana 600",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R044",
+  "texto": "Le regalé a mi pareja la Montaña 29. Aproveché una oferta y salió muy bien de precio. Solo tuve que poner los pedales; todo lo demás venía listo. Pesa algo más de lo que pensaba, pero no me molesta. Muy contento con la compra.",
+  "producto": "Montaña 29",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R045",
+  "texto": "Uso la E-Urbana 600 casi todos los días. El envío fue rapidísimo. La rueda delantera venía descentrada y rozaba con la zapata. Pesa algo más de lo que pensaba, pero no me molesta. No sé si repetiré.",
+  "producto": "E-Urbana 600",
+  "queja": "montaje"
+ },
+ {
+  "id": "R046",
+  "texto": "Uso la Plegable 20 casi todos los días. Me contestaron el correo en una hora. Tiene muy buena relación calidad-precio. El color es igual que en las fotos. Cumple todo lo que prometía.",
+  "producto": "Plegable 20",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R047",
+  "texto": "Uso la E-Trekking casi todos los días. Tiene muy buena relación calidad-precio. El envío se retrasó dos veces y tuve que llamar yo para enterarme. Para la ciudad va de maravilla. Me ha dejado mal sabor de boca.",
+  "producto": "E-Trekking",
+  "queja": "entrega"
+ },
+ {
+  "id": "R048",
+  "texto": "Compré el Candado en U junto con la bici. Me contestaron el correo en una hora. Solo tuve que poner los pedales; todo lo demás venía listo. Pesa algo más de lo que pensaba, pero no me molesta. Repetiré seguro.",
+  "producto": "Candado en U",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R049",
+  "texto": "Compré el Candado en U junto con la bici. Me contestaron el correo en una hora. El envío fue rapidísimo. El color es igual que en las fotos. Cumple todo lo que prometía.",
+  "producto": "Candado en U",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R050",
+  "texto": "Tengo la E-Urbana 600 desde junio. La revisión fue rápida y me explicaron todo lo que hicieron. Me contestaron el correo en una hora. La uso sobre todo los fines de semana. Muy contento con la compra.",
+  "producto": "E-Urbana 600",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R051",
+  "texto": "Compré la Gravel Ruta para ir al trabajo. Me dijeron que llegaba el martes y apareció doce días después. La revisión fue rápida y me explicaron todo lo que hicieron. La uso sobre todo los fines de semana. Espero que lo mejoren.",
+  "producto": "Gravel Ruta",
+  "queja": "entrega"
+ },
+ {
+  "id": "R052",
+  "texto": "Compré la Chaqueta Lluvia para las salidas de invierno. En la tienda me aconsejaron muy bien. Lo dejaron en el portal sin avisar y casi me lo quedo sin ver. Me ha dejado mal sabor de boca.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "entrega"
+ },
+ {
+  "id": "R053",
+  "texto": "Uso la Plegable 20 casi todos los días. La llevé a la revisión y me la devolvieron con el mismo ruido que tenía. En la tienda me aconsejaron muy bien. Se nota en las cuestas. Espero que lo mejoren.",
+  "producto": "Plegable 20",
+  "queja": "taller"
+ },
+ {
+  "id": "R054",
+  "texto": "Uso la Aero 3 casi todos los días. El envío fue rapidísimo. Me contestaron el correo en una hora. El color es igual que en las fotos. Estoy encantado.",
+  "producto": "Aero 3",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R055",
+  "texto": "Le regalé a mi pareja la Urbana 5. La caja llegó abollada y con una esquina abierta; el repartidor ni se paró. El color es igual que en las fotos. Espero que lo mejoren.",
+  "producto": "Urbana 5",
+  "queja": "entrega"
+ },
+ {
+  "id": "R056",
+  "texto": "Compré el Candado en U junto con la bici. Pedí que me lo trajeran antes del puente y no llegó a tiempo. Para la ciudad va de maravilla. Me ha dejado mal sabor de boca.",
+  "producto": "Candado en U",
+  "queja": "entrega"
+ },
+ {
+  "id": "R057",
+  "texto": "Compré la Infantil 20 para ir al trabajo. Solo tuve que poner los pedales; todo lo demás venía listo. En la tienda me aconsejaron muy bien. Se nota en las cuestas. Cumple todo lo que prometía.",
+  "producto": "Infantil 20",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R058",
+  "texto": "Compré el Casco Ciudad junto con la bici. En la tienda me aconsejaron muy bien. El envío fue rapidísimo. El color es igual que en las fotos. Nada que objetar, todo correcto.",
+  "producto": "Casco Ciudad",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R059",
+  "texto": "Compré la Gravel Ruta para ir al trabajo. Me parece carísimo para lo que es; no lo volvería a comprar a ese precio. En el taller me la dejaron como nueva. El color es igual que en las fotos. No sé si repetiré.",
+  "producto": "Gravel Ruta",
+  "queja": "precio"
+ },
+ {
+  "id": "R060",
+  "texto": "Compré el Candado en U junto con la bici. Pagué el envío urgente y tardó lo mismo que el normal. Me contestaron el correo en una hora. Una pena, porque el producto en sí está bien.",
+  "producto": "Candado en U",
+  "queja": "entrega"
+ },
+ {
+  "id": "R061",
+  "texto": "Me decidí por la Infantil 20 después de probar varias. Pedí que me lo trajeran antes del puente y no llegó a tiempo. Pesa algo más de lo que pensaba, pero no me molesta. No sé si repetiré.",
+  "producto": "Infantil 20",
+  "queja": "entrega"
+ },
+ {
+  "id": "R062",
+  "texto": "Compré la E-Carga para ir al trabajo. En la tienda me aconsejaron muy bien. La revisión fue rápida y me explicaron todo lo que hicieron. Repetiré seguro.",
+  "producto": "E-Carga",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R063",
+  "texto": "Uso la Aero 3 casi todos los días. El envío fue rapidísimo. La revisión fue rápida y me explicaron todo lo que hicieron. El color es igual que en las fotos. Repetiré seguro.",
+  "producto": "Aero 3",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R064",
+  "texto": "Me llevé el Casco Ciudad en la tienda de Oviedo. Cada vez que llamo me cuentan una cosa distinta sobre la garantía. Pesa algo más de lo que pensaba, pero no me molesta. Así no se trata a un cliente.",
+  "producto": "Casco Ciudad",
+  "queja": "atencion"
+ },
+ {
+  "id": "R065",
+  "texto": "Pedí el Casco Ciudad por la web. El envío fue rapidísimo. En el taller me la dejaron como nueva. Se nota en las cuestas. Repetiré seguro.",
+  "producto": "Casco Ciudad",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R066",
+  "texto": "Uso la Montaña 29 casi todos los días. En el taller me la dejaron como nueva. Aproveché una oferta y salió muy bien de precio. El color es igual que en las fotos. Nada que objetar, todo correcto.",
+  "producto": "Montaña 29",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R067",
+  "texto": "Tengo la Montaña 29 desde junio. Lo dejaron en el portal sin avisar y casi me lo quedo sin ver. Aproveché una oferta y salió muy bien de precio. La uso sobre todo los fines de semana. Espero que lo mejoren.",
+  "producto": "Montaña 29",
+  "queja": "entrega"
+ },
+ {
+  "id": "R068",
+  "texto": "Tengo la E-Urbana 600 desde junio. Llegó en dos días, muy bien embalada. Me parece carísimo para lo que es; no lo volvería a comprar a ese precio. Pesa algo más de lo que pensaba, pero no me molesta. Una pena, porque el producto en sí está bien.",
+  "producto": "E-Urbana 600",
+  "queja": "precio"
+ },
+ {
+  "id": "R069",
+  "texto": "Uso la Plegable 20 casi todos los días. Por lo que cuesta, esperaba bastante más calidad. Solo tuve que poner los pedales; todo lo demás venía listo. La uso sobre todo los fines de semana. Espero que lo mejoren.",
+  "producto": "Plegable 20",
+  "queja": "precio"
+ },
+ {
+  "id": "R070",
+  "texto": "Compré la Urbana 5 para ir al trabajo. Vino perfectamente montada y ajustada. En el taller me la dejaron como nueva. Se nota en las cuestas. Nada que objetar, todo correcto.",
+  "producto": "Urbana 5",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R071",
+  "texto": "Tengo la Gravel Ruta desde junio. Llegó en dos días, muy bien embalada. Aproveché una oferta y salió muy bien de precio. Pesa algo más de lo que pensaba, pero no me molesta. Nada que objetar, todo correcto.",
+  "producto": "Gravel Ruta",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R072",
+  "texto": "Compré el Candado en U junto con la bici. En la tienda me aconsejaron muy bien. Solo tuve que poner los pedales; todo lo demás venía listo. Se nota en las cuestas. Cumple todo lo que prometía.",
+  "producto": "Candado en U",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R073",
+  "texto": "Compré la E-Carga para ir al trabajo. La persona del teléfono fue bastante borde y me colgó a mitad de la consulta. Aproveché una oferta y salió muy bien de precio. El color es igual que en las fotos. No sé si repetiré.",
+  "producto": "E-Carga",
+  "queja": "atencion"
+ },
+ {
+  "id": "R074",
+  "texto": "Tengo la E-Urbana 600 desde junio. En la tienda me aconsejaron muy bien. Vino con los frenos sin ajustar: el primer día casi me doy un susto. Se nota en las cuestas.",
+  "producto": "E-Urbana 600",
+  "queja": "montaje"
+ },
+ {
+  "id": "R075",
+  "texto": "Uso la E-Urbana 600 casi todos los días. Me dijeron que llegaba el martes y apareció doce días después. Pesa algo más de lo que pensaba, pero no me molesta.",
+  "producto": "E-Urbana 600",
+  "queja": "entrega"
+ },
+ {
+  "id": "R076",
+  "texto": "Uso la Infantil 20 casi todos los días. El cambio saltaba de piñón desde el primer kilómetro; venía mal regulado. Espero que lo mejoren.",
+  "producto": "Infantil 20",
+  "queja": "montaje"
+ },
+ {
+  "id": "R077",
+  "texto": "Me decidí por la Aero 3 después de probar varias. El envío fue rapidísimo. En la tienda me aconsejaron muy bien. Pesa algo más de lo que pensaba, pero no me molesta. La recomiendo sin dudarlo.",
+  "producto": "Aero 3",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R078",
+  "texto": "Uso la E-Trekking casi todos los días. Los pedales estaban cruzados de lado y me costó una tarde arreglarlo. La uso sobre todo los fines de semana. Una pena, porque el producto en sí está bien.",
+  "producto": "E-Trekking",
+  "queja": "montaje"
+ },
+ {
+  "id": "R079",
+  "texto": "Uso la Plegable 20 casi todos los días. Tiene muy buena relación calidad-precio. Llegó en dos días, muy bien embalada. La uso sobre todo los fines de semana. Muy contento con la compra.",
+  "producto": "Plegable 20",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R080",
+  "texto": "Compré la Chaqueta Lluvia para las salidas de invierno. La revisión fue rápida y me explicaron todo lo que hicieron. El envío fue rapidísimo. Para la ciudad va de maravilla. Muy contento con la compra.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R081",
+  "texto": "Compré la E-Urbana 600 para ir al trabajo. Para devolverlo me pusieron todas las pegas del mundo. Así no se trata a un cliente.",
+  "producto": "E-Urbana 600",
+  "queja": "atencion"
+ },
+ {
+  "id": "R082",
+  "texto": "Compré el Casco Ciudad junto con la bici. La persona del teléfono fue bastante borde y me colgó a mitad de la consulta. Para la ciudad va de maravilla.",
+  "producto": "Casco Ciudad",
+  "queja": "atencion"
+ },
+ {
+  "id": "R083",
+  "texto": "Uso la Plegable 20 casi todos los días. Llegó en dos días, muy bien embalada. El manillar estaba torcido y el sillín flojo, se nota que la montaron con prisa. Se nota en las cuestas. Así no se trata a un cliente.",
+  "producto": "Plegable 20",
+  "queja": "montaje"
+ },
+ {
+  "id": "R084",
+  "texto": "Compré la Plegable 20 para ir al trabajo. El cambio saltaba de piñón desde el primer kilómetro; venía mal regulado. Se nota en las cuestas. Una pena, porque el producto en sí está bien.",
+  "producto": "Plegable 20",
+  "queja": "montaje"
+ },
+ {
+  "id": "R085",
+  "texto": "Le regalé a mi pareja la Aero 3. Me dijeron que llegaba el martes y apareció doce días después. Vino perfectamente montada y ajustada. Para la ciudad va de maravilla. Así no se trata a un cliente.",
+  "producto": "Aero 3",
+  "queja": "entrega"
+ },
+ {
+  "id": "R086",
+  "texto": "Me decidí por la Montaña 29 después de probar varias. A la semana de comprarlo lo pusieron un 20 % más barato y no me devolvieron la diferencia. Vino perfectamente montada y ajustada. Se nota en las cuestas. Me ha dejado mal sabor de boca.",
+  "producto": "Montaña 29",
+  "queja": "precio"
+ },
+ {
+  "id": "R087",
+  "texto": "Tengo la Infantil 20 desde junio. El envío fue rapidísimo. Aproveché una oferta y salió muy bien de precio. Nada que objetar, todo correcto.",
+  "producto": "Infantil 20",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R088",
+  "texto": "Tengo la Plegable 20 desde junio. Los accesorios que te recomiendan con la compra disparan la cuenta. Se nota en las cuestas. Espero que lo mejoren.",
+  "producto": "Plegable 20",
+  "queja": "precio"
+ },
+ {
+  "id": "R089",
+  "texto": "Compré la Aero 3 para ir al trabajo. Solo tuve que poner los pedales; todo lo demás venía listo. Me contestaron el correo en una hora. La uso sobre todo los fines de semana. Muy contento con la compra.",
+  "producto": "Aero 3",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R090",
+  "texto": "Tengo la Gravel Ruta desde junio. El seguimiento del pedido estuvo una semana sin moverse. El color es igual que en las fotos.",
+  "producto": "Gravel Ruta",
+  "queja": "entrega"
+ },
+ {
+  "id": "R091",
+  "texto": "Le regalé a mi pareja la E-Carga. Me cobraron una pieza que luego vi que no habían cambiado. Llegó en dos días, muy bien embalada. Pesa algo más de lo que pensaba, pero no me molesta. Espero que lo mejoren.",
+  "producto": "E-Carga",
+  "queja": "taller"
+ },
+ {
+  "id": "R092",
+  "texto": "Uso la E-Urbana 600 casi todos los días. Pedí que me lo trajeran antes del puente y no llegó a tiempo. La revisión fue rápida y me explicaron todo lo que hicieron. La uso sobre todo los fines de semana. No sé si repetiré.",
+  "producto": "E-Urbana 600",
+  "queja": "entrega"
+ },
+ {
+  "id": "R093",
+  "texto": "Compré el Casco Ciudad junto con la bici. La caja llegó abollada y con una esquina abierta; el repartidor ni se paró. Vino perfectamente montada y ajustada. Se nota en las cuestas. Me ha dejado mal sabor de boca.",
+  "producto": "Casco Ciudad",
+  "queja": "entrega"
+ },
+ {
+  "id": "R094",
+  "texto": "Compré la E-Trekking para ir al trabajo. La persona del teléfono fue bastante borde y me colgó a mitad de la consulta. Tiene muy buena relación calidad-precio. Se nota en las cuestas.",
+  "producto": "E-Trekking",
+  "queja": "atencion"
+ },
+ {
+  "id": "R095",
+  "texto": "Compré la Chaqueta Lluvia para las salidas de invierno. Escribí tres correos y nadie me contestó. Vino perfectamente montada y ajustada. Para la ciudad va de maravilla. Espero que lo mejoren.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "atencion"
+ },
+ {
+  "id": "R096",
+  "texto": "Uso la E-Carga casi todos los días. En el taller me la dejaron como nueva. Me dijeron que llegaba el martes y apareció doce días después.",
+  "producto": "E-Carga",
+  "queja": "entrega"
+ },
+ {
+  "id": "R097",
+  "texto": "Me decidí por la Urbana 5 después de probar varias. En la tienda me aconsejaron muy bien. Tiene muy buena relación calidad-precio. La uso sobre todo los fines de semana. Cumple todo lo que prometía.",
+  "producto": "Urbana 5",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R098",
+  "texto": "Me decidí por la E-Urbana 600 después de probar varias. Al sacarla de la caja, la tija no apretaba y el sillín se iba bajando. No sé si repetiré.",
+  "producto": "E-Urbana 600",
+  "queja": "montaje"
+ },
+ {
+  "id": "R099",
+  "texto": "Uso la Urbana 5 casi todos los días. Me contestaron el correo en una hora. Aproveché una oferta y salió muy bien de precio. Pesa algo más de lo que pensaba, pero no me molesta. La recomiendo sin dudarlo.",
+  "producto": "Urbana 5",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R100",
+  "texto": "Uso la Plegable 20 casi todos los días. En la reparación me rayaron el cuadro y nadie se hizo cargo. Tiene muy buena relación calidad-precio. Se nota en las cuestas.",
+  "producto": "Plegable 20",
+  "queja": "taller"
+ },
+ {
+  "id": "R101",
+  "texto": "Me decidí por la E-Trekking después de probar varias. Pedí cita para la revisión y me la dieron para dentro de un mes. Solo tuve que poner los pedales; todo lo demás venía listo. La uso sobre todo los fines de semana. Me ha dejado mal sabor de boca.",
+  "producto": "E-Trekking",
+  "queja": "taller"
+ },
+ {
+  "id": "R102",
+  "texto": "Compré la Chaqueta Lluvia para las salidas de invierno. Vino perfectamente montada y ajustada. En la tienda me aconsejaron muy bien. Pesa algo más de lo que pensaba, pero no me molesta. Repetiré seguro.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R103",
+  "texto": "Me llevé el Candado en U en la tienda de Oviedo. Para devolverlo me pusieron todas las pegas del mundo. Vino perfectamente montada y ajustada. Una pena, porque el producto en sí está bien.",
+  "producto": "Candado en U",
+  "queja": "atencion"
+ },
+ {
+  "id": "R104",
+  "texto": "Tengo la Urbana 5 desde junio. La revisión fue rápida y me explicaron todo lo que hicieron. Me contestaron el correo en una hora. Se nota en las cuestas. Muy contento con la compra.",
+  "producto": "Urbana 5",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R105",
+  "texto": "Tengo la Plegable 20 desde junio. Vino perfectamente montada y ajustada. El envío fue rapidísimo. Para la ciudad va de maravilla. Muy contento con la compra.",
+  "producto": "Plegable 20",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R106",
+  "texto": "Pedí la Chaqueta Lluvia por la web. El seguimiento del pedido estuvo una semana sin moverse. En la tienda me aconsejaron muy bien. Se nota en las cuestas.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "entrega"
+ },
+ {
+  "id": "R107",
+  "texto": "Pedí la Chaqueta Lluvia por la web. Solo tuve que poner los pedales; todo lo demás venía listo. Aproveché una oferta y salió muy bien de precio. El color es igual que en las fotos. La recomiendo sin dudarlo.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R108",
+  "texto": "Le regalé a mi pareja la Urbana 5. El envío fue rapidísimo. Me contestaron el correo en una hora. El color es igual que en las fotos. Cumple todo lo que prometía.",
+  "producto": "Urbana 5",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R109",
+  "texto": "Pedí el Candado en U por la web. La revisión fue rápida y me explicaron todo lo que hicieron. Tiene muy buena relación calidad-precio. La uso sobre todo los fines de semana. Estoy encantado.",
+  "producto": "Candado en U",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R110",
+  "texto": "Me llevé el Candado en U en la tienda de Oviedo. Me parece carísimo para lo que es; no lo volvería a comprar a ese precio. La uso sobre todo los fines de semana.",
+  "producto": "Candado en U",
+  "queja": "precio"
+ },
+ {
+  "id": "R111",
+  "texto": "Uso la Urbana 5 casi todos los días. Solo tuve que poner los pedales; todo lo demás venía listo. La revisión fue rápida y me explicaron todo lo que hicieron. Para la ciudad va de maravilla. La recomiendo sin dudarlo.",
+  "producto": "Urbana 5",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R112",
+  "texto": "Me decidí por la E-Trekking después de probar varias. Cada vez que llamo me cuentan una cosa distinta sobre la garantía. El color es igual que en las fotos. Así no se trata a un cliente.",
+  "producto": "E-Trekking",
+  "queja": "atencion"
+ },
+ {
+  "id": "R113",
+  "texto": "Tengo la Urbana 5 desde junio. Tres semanas esperando el paquete, y nadie sabía decirme dónde estaba. Se nota en las cuestas. No sé si repetiré.",
+  "producto": "Urbana 5",
+  "queja": "entrega"
+ },
+ {
+  "id": "R114",
+  "texto": "Me decidí por la Infantil 20 después de probar varias. Tiene muy buena relación calidad-precio. Llegó en dos días, muy bien embalada. El color es igual que en las fotos. La recomiendo sin dudarlo.",
+  "producto": "Infantil 20",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R115",
+  "texto": "Compré la Aero 3 para ir al trabajo. En la tienda me aconsejaron muy bien. Solo tuve que poner los pedales; todo lo demás venía listo. La uso sobre todo los fines de semana. Repetiré seguro.",
+  "producto": "Aero 3",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R116",
+  "texto": "Pedí la Chaqueta Lluvia por la web. En el taller me la dejaron como nueva. Pedí que me lo trajeran antes del puente y no llegó a tiempo. El color es igual que en las fotos.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "entrega"
+ },
+ {
+  "id": "R117",
+  "texto": "Tengo la Plegable 20 desde junio. Solo tuve que poner los pedales; todo lo demás venía listo. Lo dejaron en el portal sin avisar y casi me lo quedo sin ver. Me ha dejado mal sabor de boca.",
+  "producto": "Plegable 20",
+  "queja": "entrega"
+ },
+ {
+  "id": "R118",
+  "texto": "Me llevé el Casco Ciudad en la tienda de Oviedo. En la tienda me aconsejaron muy bien. Tiene muy buena relación calidad-precio. El color es igual que en las fotos. Repetiré seguro.",
+  "producto": "Casco Ciudad",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R119",
+  "texto": "Pedí el Candado en U por la web. Para devolverlo me pusieron todas las pegas del mundo. El envío fue rapidísimo. Pesa algo más de lo que pensaba, pero no me molesta. Una pena, porque el producto en sí está bien.",
+  "producto": "Candado en U",
+  "queja": "atencion"
+ },
+ {
+  "id": "R120",
+  "texto": "Compré la E-Carga para ir al trabajo. Me contestaron el correo en una hora. Vino perfectamente montada y ajustada. Pesa algo más de lo que pensaba, pero no me molesta. Repetiré seguro.",
+  "producto": "E-Carga",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R121",
+  "texto": "Uso la E-Carga casi todos los días. Tiene muy buena relación calidad-precio. Aproveché una oferta y salió muy bien de precio. Para la ciudad va de maravilla. Muy contento con la compra.",
+  "producto": "E-Carga",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R122",
+  "texto": "Le regalé a mi pareja la E-Urbana 600. Me cobraron una pieza que luego vi que no habían cambiado. Vino perfectamente montada y ajustada. Se nota en las cuestas. Espero que lo mejoren.",
+  "producto": "E-Urbana 600",
+  "queja": "taller"
+ },
+ {
+  "id": "R123",
+  "texto": "Compré la Plegable 20 para ir al trabajo. Escribí tres correos y nadie me contestó.",
+  "producto": "Plegable 20",
+  "queja": "atencion"
+ },
+ {
+  "id": "R124",
+  "texto": "Uso la Montaña 29 casi todos los días. Me contestaron el correo en una hora. En la tienda me aconsejaron muy bien. Repetiré seguro.",
+  "producto": "Montaña 29",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R125",
+  "texto": "Uso la E-Urbana 600 casi todos los días. Solo tuve que poner los pedales; todo lo demás venía listo. Para devolverlo me pusieron todas las pegas del mundo. La uso sobre todo los fines de semana. Me ha dejado mal sabor de boca.",
+  "producto": "E-Urbana 600",
+  "queja": "atencion"
+ },
+ {
+  "id": "R126",
+  "texto": "Compré la Plegable 20 para ir al trabajo. El envío fue rapidísimo. En el taller me la dejaron como nueva. El color es igual que en las fotos. La recomiendo sin dudarlo.",
+  "producto": "Plegable 20",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R127",
+  "texto": "Le regalé a mi pareja la E-Carga. A la semana de comprarlo lo pusieron un 20 % más barato y no me devolvieron la diferencia. La revisión fue rápida y me explicaron todo lo que hicieron. La uso sobre todo los fines de semana. Así no se trata a un cliente.",
+  "producto": "E-Carga",
+  "queja": "precio"
+ },
+ {
+  "id": "R128",
+  "texto": "Uso la E-Urbana 600 casi todos los días. Pedí la factura para la empresa y todavía la estoy esperando. Para la ciudad va de maravilla. Así no se trata a un cliente.",
+  "producto": "E-Urbana 600",
+  "queja": "atencion"
+ },
+ {
+  "id": "R129",
+  "texto": "Compré la Aero 3 para ir al trabajo. Me contestaron el correo en una hora. Tiene muy buena relación calidad-precio. Cumple todo lo que prometía.",
+  "producto": "Aero 3",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R130",
+  "texto": "Le regalé a mi pareja la E-Urbana 600. Solo tuve que poner los pedales; todo lo demás venía listo. La caja llegó abollada y con una esquina abierta; el repartidor ni se paró. Para la ciudad va de maravilla. Así no se trata a un cliente.",
+  "producto": "E-Urbana 600",
+  "queja": "entrega"
+ },
+ {
+  "id": "R131",
+  "texto": "Uso la Gravel Ruta casi todos los días. El envío fue rapidísimo. La revisión fue rápida y me explicaron todo lo que hicieron. Nada que objetar, todo correcto.",
+  "producto": "Gravel Ruta",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R132",
+  "texto": "Me decidí por la Gravel Ruta después de probar varias. Lo dejaron en el portal sin avisar y casi me lo quedo sin ver. Solo tuve que poner los pedales; todo lo demás venía listo. Se nota en las cuestas. Me ha dejado mal sabor de boca.",
+  "producto": "Gravel Ruta",
+  "queja": "entrega"
+ },
+ {
+  "id": "R133",
+  "texto": "Uso la E-Trekking casi todos los días. En la tienda me aconsejaron muy bien. En el taller me la dejaron como nueva. La uso sobre todo los fines de semana. Muy contento con la compra.",
+  "producto": "E-Trekking",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R134",
+  "texto": "Tengo la E-Carga desde junio. El envío se retrasó dos veces y tuve que llamar yo para enterarme. Así no se trata a un cliente.",
+  "producto": "E-Carga",
+  "queja": "entrega"
+ },
+ {
+  "id": "R135",
+  "texto": "Le regalé a mi pareja la E-Carga. A la semana de comprarlo lo pusieron un 20 % más barato y no me devolvieron la diferencia. No sé si repetiré.",
+  "producto": "E-Carga",
+  "queja": "precio"
+ },
+ {
+  "id": "R136",
+  "texto": "Le regalé a mi pareja la Gravel Ruta. En la tienda me aconsejaron muy bien. Tiene muy buena relación calidad-precio. El color es igual que en las fotos. Repetiré seguro.",
+  "producto": "Gravel Ruta",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R137",
+  "texto": "Uso la Montaña 29 casi todos los días. Llegó en dos días, muy bien embalada. Vino perfectamente montada y ajustada. La recomiendo sin dudarlo.",
+  "producto": "Montaña 29",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R138",
+  "texto": "Compré la Infantil 20 para ir al trabajo. Pedí la factura para la empresa y todavía la estoy esperando. La revisión fue rápida y me explicaron todo lo que hicieron. Se nota en las cuestas. Así no se trata a un cliente.",
+  "producto": "Infantil 20",
+  "queja": "atencion"
+ },
+ {
+  "id": "R139",
+  "texto": "Me llevé el Casco Ciudad en la tienda de Oviedo. Pagué el envío urgente y tardó lo mismo que el normal. Vino perfectamente montada y ajustada. La uso sobre todo los fines de semana.",
+  "producto": "Casco Ciudad",
+  "queja": "entrega"
+ },
+ {
+  "id": "R140",
+  "texto": "Compré la E-Urbana 600 para ir al trabajo. El envío fue rapidísimo. Tras pasar por el taller, el freno trasero quedó peor que antes. Una pena, porque el producto en sí está bien.",
+  "producto": "E-Urbana 600",
+  "queja": "taller"
+ },
+ {
+  "id": "R141",
+  "texto": "Compré la E-Carga para ir al trabajo. El manillar estaba torcido y el sillín flojo, se nota que la montaron con prisa. La uso sobre todo los fines de semana. No sé si repetiré.",
+  "producto": "E-Carga",
+  "queja": "montaje"
+ },
+ {
+  "id": "R142",
+  "texto": "Uso la E-Carga casi todos los días. Tres semanas esperando el paquete, y nadie sabía decirme dónde estaba. El color es igual que en las fotos. No sé si repetiré.",
+  "producto": "E-Carga",
+  "queja": "entrega"
+ },
+ {
+  "id": "R143",
+  "texto": "Uso la Urbana 5 casi todos los días. Pagué el envío urgente y tardó lo mismo que el normal. Se nota en las cuestas.",
+  "producto": "Urbana 5",
+  "queja": "entrega"
+ },
+ {
+  "id": "R144",
+  "texto": "Compré la Montaña 29 para ir al trabajo. Pagué el envío urgente y tardó lo mismo que el normal. Se nota en las cuestas. Así no se trata a un cliente.",
+  "producto": "Montaña 29",
+  "queja": "entrega"
+ },
+ {
+  "id": "R145",
+  "texto": "Me decidí por la Infantil 20 después de probar varias. En la tienda me aconsejaron muy bien. En la reparación me rayaron el cuadro y nadie se hizo cargo. Para la ciudad va de maravilla.",
+  "producto": "Infantil 20",
+  "queja": "taller"
+ },
+ {
+  "id": "R146",
+  "texto": "Me decidí por la Infantil 20 después de probar varias. Vino con los frenos sin ajustar: el primer día casi me doy un susto. Aproveché una oferta y salió muy bien de precio. Pesa algo más de lo que pensaba, pero no me molesta. Me ha dejado mal sabor de boca.",
+  "producto": "Infantil 20",
+  "queja": "montaje"
+ },
+ {
+  "id": "R147",
+  "texto": "Le regalé a mi pareja la Gravel Ruta. Vino con los frenos sin ajustar: el primer día casi me doy un susto. La uso sobre todo los fines de semana. Espero que lo mejoren.",
+  "producto": "Gravel Ruta",
+  "queja": "montaje"
+ },
+ {
+  "id": "R148",
+  "texto": "Me decidí por la Urbana 5 después de probar varias. Me contestaron el correo en una hora. El envío fue rapidísimo. Pesa algo más de lo que pensaba, pero no me molesta. Muy contento con la compra.",
+  "producto": "Urbana 5",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R149",
+  "texto": "Compré la E-Trekking para ir al trabajo. En la tienda me aconsejaron muy bien. Tiene muy buena relación calidad-precio. El color es igual que en las fotos. Estoy encantado.",
+  "producto": "E-Trekking",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R150",
+  "texto": "Le regalé a mi pareja la Plegable 20. Solo tuve que poner los pedales; todo lo demás venía listo. La llevé a la revisión y me la devolvieron con el mismo ruido que tenía. Pesa algo más de lo que pensaba, pero no me molesta. Me ha dejado mal sabor de boca.",
+  "producto": "Plegable 20",
+  "queja": "taller"
+ },
+ {
+  "id": "R151",
+  "texto": "Compré la Plegable 20 para ir al trabajo. Me cobraron una pieza que luego vi que no habían cambiado.",
+  "producto": "Plegable 20",
+  "queja": "taller"
+ },
+ {
+  "id": "R152",
+  "texto": "Pedí el Candado en U por la web. Lo dejaron en el portal sin avisar y casi me lo quedo sin ver. Pesa algo más de lo que pensaba, pero no me molesta. Me ha dejado mal sabor de boca.",
+  "producto": "Candado en U",
+  "queja": "entrega"
+ },
+ {
+  "id": "R153",
+  "texto": "Tengo la Plegable 20 desde junio. Una semana para cambiar una cámara; en otro sitio me lo hacen en el día. En la tienda me aconsejaron muy bien. El color es igual que en las fotos. Espero que lo mejoren.",
+  "producto": "Plegable 20",
+  "queja": "taller"
+ },
+ {
+  "id": "R154",
+  "texto": "Compré la Montaña 29 para ir al trabajo. Por lo que cuesta, esperaba bastante más calidad. Solo tuve que poner los pedales; todo lo demás venía listo. Para la ciudad va de maravilla. Así no se trata a un cliente.",
+  "producto": "Montaña 29",
+  "queja": "precio"
+ },
+ {
+  "id": "R155",
+  "texto": "Me decidí por la Gravel Ruta después de probar varias. Llegó en dos días, muy bien embalada. Vino perfectamente montada y ajustada. La uso sobre todo los fines de semana. La recomiendo sin dudarlo.",
+  "producto": "Gravel Ruta",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R156",
+  "texto": "Me decidí por la E-Urbana 600 después de probar varias. La persona del teléfono fue bastante borde y me colgó a mitad de la consulta. Para la ciudad va de maravilla. Espero que lo mejoren.",
+  "producto": "E-Urbana 600",
+  "queja": "atencion"
+ },
+ {
+  "id": "R157",
+  "texto": "Uso la E-Urbana 600 casi todos los días. El envío fue rapidísimo. Me contestaron el correo en una hora. El color es igual que en las fotos. Repetiré seguro.",
+  "producto": "E-Urbana 600",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R158",
+  "texto": "Me decidí por la Gravel Ruta después de probar varias. En la tienda me aconsejaron muy bien. La revisión fue rápida y me explicaron todo lo que hicieron. Pesa algo más de lo que pensaba, pero no me molesta. Estoy encantado.",
+  "producto": "Gravel Ruta",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R159",
+  "texto": "Compré el Casco Ciudad junto con la bici. En la tienda me aconsejaron muy bien. Aproveché una oferta y salió muy bien de precio. Cumple todo lo que prometía.",
+  "producto": "Casco Ciudad",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R160",
+  "texto": "Me decidí por la E-Trekking después de probar varias. El envío fue rapidísimo. Llegó en dos días, muy bien embalada. La uso sobre todo los fines de semana. Repetiré seguro.",
+  "producto": "E-Trekking",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R161",
+  "texto": "Le regalé a mi pareja la E-Trekking. Solo tuve que poner los pedales; todo lo demás venía listo. A la semana de comprarlo lo pusieron un 20 % más barato y no me devolvieron la diferencia. El color es igual que en las fotos. Una pena, porque el producto en sí está bien.",
+  "producto": "E-Trekking",
+  "queja": "precio"
+ },
+ {
+  "id": "R162",
+  "texto": "Tengo la Montaña 29 desde junio. El envío se retrasó dos veces y tuve que llamar yo para enterarme. La revisión fue rápida y me explicaron todo lo que hicieron. La uso sobre todo los fines de semana. Una pena, porque el producto en sí está bien.",
+  "producto": "Montaña 29",
+  "queja": "entrega"
+ },
+ {
+  "id": "R163",
+  "texto": "Tengo la Montaña 29 desde junio. El envío fue rapidísimo. En la tienda me aconsejaron muy bien. Estoy encantado.",
+  "producto": "Montaña 29",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R164",
+  "texto": "Compré la E-Urbana 600 para ir al trabajo. Me contestaron el correo en una hora. Pedí cita para la revisión y me la dieron para dentro de un mes. Se nota en las cuestas. No sé si repetiré.",
+  "producto": "E-Urbana 600",
+  "queja": "taller"
+ },
+ {
+  "id": "R165",
+  "texto": "Tengo la E-Trekking desde junio. La revisión fue rápida y me explicaron todo lo que hicieron. En el taller me la dejaron como nueva. Cumple todo lo que prometía.",
+  "producto": "E-Trekking",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R166",
+  "texto": "Uso la Aero 3 casi todos los días. La caja llegó abollada y con una esquina abierta; el repartidor ni se paró. Solo tuve que poner los pedales; todo lo demás venía listo. La uso sobre todo los fines de semana.",
+  "producto": "Aero 3",
+  "queja": "entrega"
+ },
+ {
+  "id": "R167",
+  "texto": "Le regalé a mi pareja la E-Urbana 600. El seguimiento del pedido estuvo una semana sin moverse. Aproveché una oferta y salió muy bien de precio. La uso sobre todo los fines de semana. Así no se trata a un cliente.",
+  "producto": "E-Urbana 600",
+  "queja": "entrega"
+ },
+ {
+  "id": "R168",
+  "texto": "Uso la Gravel Ruta casi todos los días. Vino perfectamente montada y ajustada. Solo tuve que poner los pedales; todo lo demás venía listo. Pesa algo más de lo que pensaba, pero no me molesta. Cumple todo lo que prometía.",
+  "producto": "Gravel Ruta",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R169",
+  "texto": "Compré la Aero 3 para ir al trabajo. Por lo que cuesta, esperaba bastante más calidad. Se nota en las cuestas. Espero que lo mejoren.",
+  "producto": "Aero 3",
+  "queja": "precio"
+ },
+ {
+  "id": "R170",
+  "texto": "Compré la E-Urbana 600 para ir al trabajo. Tiene muy buena relación calidad-precio. Llegó en dos días, muy bien embalada. Se nota en las cuestas. Estoy encantado.",
+  "producto": "E-Urbana 600",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R171",
+  "texto": "Tengo la Aero 3 desde junio. Tres semanas esperando el paquete, y nadie sabía decirme dónde estaba. El color es igual que en las fotos. Espero que lo mejoren.",
+  "producto": "Aero 3",
+  "queja": "entrega"
+ },
+ {
+  "id": "R172",
+  "texto": "Compré la Aero 3 para ir al trabajo. El envío fue rapidísimo. En el taller me la dejaron como nueva. La uso sobre todo los fines de semana. Muy contento con la compra.",
+  "producto": "Aero 3",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R173",
+  "texto": "Pedí el Casco Ciudad por la web. Me dijeron que llegaba el martes y apareció doce días después. Tiene muy buena relación calidad-precio. Espero que lo mejoren.",
+  "producto": "Casco Ciudad",
+  "queja": "entrega"
+ },
+ {
+  "id": "R174",
+  "texto": "Le regalé a mi pareja la Montaña 29. Aproveché una oferta y salió muy bien de precio. La revisión fue rápida y me explicaron todo lo que hicieron. El color es igual que en las fotos. La recomiendo sin dudarlo.",
+  "producto": "Montaña 29",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R175",
+  "texto": "Compré la E-Urbana 600 para ir al trabajo. Tres semanas esperando el paquete, y nadie sabía decirme dónde estaba. Aproveché una oferta y salió muy bien de precio. Espero que lo mejoren.",
+  "producto": "E-Urbana 600",
+  "queja": "entrega"
+ },
+ {
+  "id": "R176",
+  "texto": "Me decidí por la E-Urbana 600 después de probar varias. La rueda delantera venía descentrada y rozaba con la zapata. Tiene muy buena relación calidad-precio. Espero que lo mejoren.",
+  "producto": "E-Urbana 600",
+  "queja": "montaje"
+ },
+ {
+  "id": "R177",
+  "texto": "Uso la Urbana 5 casi todos los días. En la tienda me aconsejaron muy bien. Vino perfectamente montada y ajustada. Pesa algo más de lo que pensaba, pero no me molesta. Repetiré seguro.",
+  "producto": "Urbana 5",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R178",
+  "texto": "Pedí el Candado en U por la web. Escribí tres correos y nadie me contestó. La uso sobre todo los fines de semana. Espero que lo mejoren.",
+  "producto": "Candado en U",
+  "queja": "atencion"
+ },
+ {
+  "id": "R179",
+  "texto": "Uso la E-Carga casi todos los días. La revisión fue rápida y me explicaron todo lo que hicieron. Al sacarla de la caja, la tija no apretaba y el sillín se iba bajando. El color es igual que en las fotos.",
+  "producto": "E-Carga",
+  "queja": "montaje"
+ },
+ {
+  "id": "R180",
+  "texto": "Uso la E-Carga casi todos los días. La revisión fue rápida y me explicaron todo lo que hicieron. Llegó en dos días, muy bien embalada. Repetiré seguro.",
+  "producto": "E-Carga",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R181",
+  "texto": "Uso la Plegable 20 casi todos los días. Llegó en dos días, muy bien embalada. Por lo que cuesta, esperaba bastante más calidad. Pesa algo más de lo que pensaba, pero no me molesta. Espero que lo mejoren.",
+  "producto": "Plegable 20",
+  "queja": "precio"
+ },
+ {
+  "id": "R182",
+  "texto": "Uso la Urbana 5 casi todos los días. Tiene muy buena relación calidad-precio. El envío fue rapidísimo. Pesa algo más de lo que pensaba, pero no me molesta. Nada que objetar, todo correcto.",
+  "producto": "Urbana 5",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R183",
+  "texto": "Me llevé el Candado en U en la tienda de Oviedo. Tiene muy buena relación calidad-precio. En el taller me la dejaron como nueva. La uso sobre todo los fines de semana. Cumple todo lo que prometía.",
+  "producto": "Candado en U",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R184",
+  "texto": "Me decidí por la Montaña 29 después de probar varias. Tiene muy buena relación calidad-precio. Solo tuve que poner los pedales; todo lo demás venía listo. Pesa algo más de lo que pensaba, pero no me molesta. Repetiré seguro.",
+  "producto": "Montaña 29",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R185",
+  "texto": "Le regalé a mi pareja la Aero 3. En la reparación me rayaron el cuadro y nadie se hizo cargo. Solo tuve que poner los pedales; todo lo demás venía listo. La uso sobre todo los fines de semana. No sé si repetiré.",
+  "producto": "Aero 3",
+  "queja": "taller"
+ },
+ {
+  "id": "R186",
+  "texto": "Compré el Casco Ciudad junto con la bici. Tiene muy buena relación calidad-precio. Llegó en dos días, muy bien embalada. La recomiendo sin dudarlo.",
+  "producto": "Casco Ciudad",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R187",
+  "texto": "Compré el Casco Ciudad junto con la bici. En otras tiendas está cincuenta euros más barato, y aquí no lo igualan. Me contestaron el correo en una hora. Pesa algo más de lo que pensaba, pero no me molesta.",
+  "producto": "Casco Ciudad",
+  "queja": "precio"
+ },
+ {
+  "id": "R188",
+  "texto": "Tengo la Urbana 5 desde junio. Escribí tres correos y nadie me contestó. Se nota en las cuestas.",
+  "producto": "Urbana 5",
+  "queja": "atencion"
+ },
+ {
+  "id": "R189",
+  "texto": "Compré la Montaña 29 para ir al trabajo. Me contestaron el correo en una hora. En el taller me la dejaron como nueva. La uso sobre todo los fines de semana. La recomiendo sin dudarlo.",
+  "producto": "Montaña 29",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R190",
+  "texto": "Me llevé el Casco Ciudad en la tienda de Oviedo. El envío fue rapidísimo. Llegó en dos días, muy bien embalada. Muy contento con la compra.",
+  "producto": "Casco Ciudad",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R191",
+  "texto": "Uso la Gravel Ruta casi todos los días. Una semana para cambiar una cámara; en otro sitio me lo hacen en el día. Me contestaron el correo en una hora. La uso sobre todo los fines de semana.",
+  "producto": "Gravel Ruta",
+  "queja": "taller"
+ },
+ {
+  "id": "R192",
+  "texto": "Uso la Infantil 20 casi todos los días. Pedí que me lo trajeran antes del puente y no llegó a tiempo. Para la ciudad va de maravilla. Espero que lo mejoren.",
+  "producto": "Infantil 20",
+  "queja": "entrega"
+ },
+ {
+  "id": "R193",
+  "texto": "Tengo la Urbana 5 desde junio. Aproveché una oferta y salió muy bien de precio. El seguimiento del pedido estuvo una semana sin moverse. Para la ciudad va de maravilla. No sé si repetiré.",
+  "producto": "Urbana 5",
+  "queja": "entrega"
+ },
+ {
+  "id": "R194",
+  "texto": "Le regalé a mi pareja la Urbana 5. Una semana para cambiar una cámara; en otro sitio me lo hacen en el día. Pesa algo más de lo que pensaba, pero no me molesta. Me ha dejado mal sabor de boca.",
+  "producto": "Urbana 5",
+  "queja": "taller"
+ },
+ {
+  "id": "R195",
+  "texto": "Tengo la E-Urbana 600 desde junio. Los pedales estaban cruzados de lado y me costó una tarde arreglarlo. El color es igual que en las fotos. Me ha dejado mal sabor de boca.",
+  "producto": "E-Urbana 600",
+  "queja": "montaje"
+ },
+ {
+  "id": "R196",
+  "texto": "Compré la Urbana 5 para ir al trabajo. En el taller me la dejaron como nueva. En la tienda me aconsejaron muy bien. Se nota en las cuestas. Estoy encantado.",
+  "producto": "Urbana 5",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R197",
+  "texto": "Compré la Chaqueta Lluvia para las salidas de invierno. Tiene muy buena relación calidad-precio. Solo tuve que poner los pedales; todo lo demás venía listo. La recomiendo sin dudarlo.",
+  "producto": "Chaqueta Lluvia",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R198",
+  "texto": "Le regalé a mi pareja la Aero 3. Aproveché una oferta y salió muy bien de precio. El envío fue rapidísimo. Para la ciudad va de maravilla. Cumple todo lo que prometía.",
+  "producto": "Aero 3",
+  "queja": "ninguna"
+ },
+ {
+  "id": "R199",
+  "texto": "Uso la Urbana 5 casi todos los días. En la tienda me aconsejaron muy bien. Pedí que me lo trajeran antes del puente y no llegó a tiempo. El color es igual que en las fotos.",
+  "producto": "Urbana 5",
+  "queja": "entrega"
+ },
+ {
+  "id": "R200",
+  "texto": "Me decidí por la Plegable 20 después de probar varias. Aproveché una oferta y salió muy bien de precio. Me contestaron el correo en una hora. Pesa algo más de lo que pensaba, pero no me molesta. Repetiré seguro.",
+  "producto": "Plegable 20",
+  "queja": "ninguna"
+ }
+]

@@ -1,0 +1,643 @@
+[
+ {
+  "id": "P01",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 86.0,
+  "peticion": "Tengo una bici urbana que no compré aquí. Quiero una revisión básica y cambiar las pastillas de freno de las dos ruedas. ¿Cuánto es?",
+  "caso": {
+   "tipo": "urbana",
+   "servicio": "revisión básica",
+   "trabajos": [
+    [
+     "cambiar pastillas de freno (una rueda)",
+     2
+    ]
+   ]
+  },
+  "normas": []
+ },
+ {
+  "id": "P02",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 36.5,
+  "peticion": "Compré aquí una Urbana 3 y me la entregasteis el 20 de agosto de 2026. Quiero hacerle la primera revisión básica y cambiar la cadena, que es de 9 velocidades. ¿Cuánto pago?",
+  "caso": {
+   "tipo": "urbana",
+   "velocidades": 9,
+   "entrega": "2026-08-20",
+   "servicio": "revisión básica",
+   "trabajos": [
+    [
+     "cambiar cadena",
+     1
+    ]
+   ]
+  },
+  "normas": [
+   "revisión gratuita",
+   "descuento de desgaste"
+  ]
+ },
+ {
+  "id": "P03",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 125.5,
+  "peticion": "Compré aquí una Montaña 29 que me entregasteis el 2 de junio de 2026 y todavía no le he hecho ninguna revisión. Quiero la revisión completa y cambiar las dos cubiertas. ¿Cuánto es?",
+  "caso": {
+   "tipo": "montaña",
+   "entrega": "2026-06-02",
+   "servicio": "revisión completa",
+   "trabajos": [
+    [
+     "cambiar cubierta",
+     2
+    ]
+   ]
+  },
+  "normas": [
+   "revisión gratuita",
+   "descuento de desgaste"
+  ]
+ },
+ {
+  "id": "P04",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 35.0,
+  "peticion": "Compré aquí mi Aero 5 el 10 de enero de 2026 y nunca la he traído al taller. Quiero una revisión básica. ¿Cuánto me cuesta?",
+  "caso": {
+   "tipo": "carretera",
+   "entrega": "2026-01-10",
+   "servicio": "revisión básica"
+  },
+  "normas": []
+ },
+ {
+  "id": "P05",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 62.5,
+  "peticion": "Tengo una E-Urbana 600 comprada aquí y entregada el 5 de mayo de 2026, sin ninguna revisión hecha. Quiero hacerle la revisión eléctrica. ¿Cuánto pago?",
+  "caso": {
+   "tipo": "urbana",
+   "electrica": true,
+   "entrega": "2026-05-05",
+   "servicio": "revisión eléctrica"
+  },
+  "normas": [
+   "suplemento eléctrico"
+  ]
+ },
+ {
+  "id": "P06",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 33.0,
+  "peticion": "Mi E-Montaña 29 es de otra tienda. Quiero cambiarle las pastillas de freno de la rueda delantera. ¿Cuánto es?",
+  "caso": {
+   "tipo": "montaña",
+   "electrica": true,
+   "trabajos": [
+    [
+     "cambiar pastillas de freno (una rueda)",
+     1
+    ]
+   ]
+  },
+  "normas": [
+   "suplemento eléctrico"
+  ]
+ },
+ {
+  "id": "P07",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 60.0,
+  "peticion": "Tengo una bici de carretera de otra tienda. Necesito que me la tengáis en 24 horas: hay que cambiar la cubierta trasera y la cámara. ¿Cuánto me cobráis?",
+  "caso": {
+   "tipo": "carretera",
+   "urgente": true,
+   "trabajos": [
+    [
+     "cambiar cubierta",
+     1
+    ],
+    [
+     "cambiar cámara",
+     1
+    ]
+   ]
+  },
+  "normas": [
+   "urgencia"
+  ]
+ },
+ {
+  "id": "P08",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 37.0,
+  "peticion": "Vivo en Oviedo. Quiero que recojáis en casa mi bici urbana, que no es de vuestra tienda, para cambiarle el cable del cambio. ¿Cuánto pago en total?",
+  "caso": {
+   "tipo": "urbana",
+   "recogida": true,
+   "trabajos": [
+    [
+     "cambiar cable de cambio",
+     1
+    ]
+   ]
+  },
+  "normas": [
+   "recogida"
+  ]
+ },
+ {
+  "id": "P09",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 199.0,
+  "peticion": "Vivo en Oviedo y quiero que recojáis en casa mi bici de montaña, que compré en otro sitio, para una revisión completa y cambiar la cadena de 12 velocidades y el piñón. ¿Cuánto es en total?",
+  "caso": {
+   "tipo": "montaña",
+   "velocidades": 12,
+   "recogida": true,
+   "servicio": "revisión completa",
+   "trabajos": [
+    [
+     "cambiar cadena",
+     1
+    ],
+    [
+     "cambiar piñón",
+     1
+    ]
+   ]
+  },
+  "normas": []
+ },
+ {
+  "id": "P10",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 75.0,
+  "peticion": "Mi bici de montaña, de otra tienda, tiene frenos hidráulicos. Quiero una revisión completa y que me purguéis los dos frenos. ¿Cuánto es?",
+  "caso": {
+   "tipo": "montaña",
+   "servicio": "revisión completa",
+   "trabajos": [
+    [
+     "purgar freno hidráulico (uno)",
+     2
+    ]
+   ]
+  },
+  "normas": [
+   "incluido en la completa"
+  ]
+ },
+ {
+  "id": "P11",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 45.0,
+  "peticion": "Tengo una bici de montaña que no compré aquí. Solo quiero que me purguéis los dos frenos hidráulicos y me centréis la rueda trasera. ¿Cuánto me cuesta?",
+  "caso": {
+   "tipo": "montaña",
+   "trabajos": [
+    [
+     "purgar freno hidráulico (uno)",
+     2
+    ],
+    [
+     "centrar rueda (una)",
+     1
+    ]
+   ]
+  },
+  "normas": []
+ },
+ {
+  "id": "P12",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 0.0,
+  "peticion": "Tengo una E-Trekking que compré aquí y me entregasteis el 1 de diciembre de 2025. El diagnóstico de la batería dice que conserva el 64 % de su capacidad. ¿Cuánto me cobráis por esa visita?",
+  "caso": {
+   "tipo": "urbana",
+   "electrica": true,
+   "entrega": "2025-12-01",
+   "bateria": 64
+  },
+  "normas": [
+   "garantía de la batería"
+  ]
+ },
+ {
+  "id": "P13",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 32.5,
+  "peticion": "Mi E-Plegable la compré aquí y me la entregasteis el 15 de septiembre de 2024. Quiero que le hagáis el diagnóstico de batería, porque creo que conserva menos del 70 %. Si sale el 61 %, ¿cuánto pago por esa visita, sin contar la batería nueva?",
+  "caso": {
+   "tipo": "urbana",
+   "electrica": true,
+   "entrega": "2024-09-15",
+   "bateria": 61
+  },
+  "normas": [
+   "suplemento eléctrico"
+  ]
+ },
+ {
+  "id": "P14",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 32.5,
+  "peticion": "Tengo una E-Carga de otra tienda. Si el diagnóstico de la batería dice que conserva el 55 %, ¿cuánto me cobráis por esa visita, sin contar la batería nueva?",
+  "caso": {
+   "tipo": "urbana",
+   "electrica": true,
+   "bateria": 55
+  },
+  "normas": [
+   "suplemento eléctrico"
+  ]
+ },
+ {
+  "id": "P15",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 44.0,
+  "peticion": "Compré aquí mi Urbana 5 y me la entregasteis el 3 de marzo de 2025. La cadena está gastada: ¿me la cambiáis gratis por la garantía? Si no, ¿cuánto cuesta cambiarla? Es de 9 velocidades.",
+  "caso": {
+   "tipo": "urbana",
+   "velocidades": 9,
+   "entrega": "2025-03-03",
+   "trabajos": [
+    [
+     "cambiar cadena",
+     1
+    ]
+   ]
+  },
+  "normas": []
+ },
+ {
+  "id": "P16",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 93.0,
+  "peticion": "Compré aquí una Gravel Ruta, entregada el 12 de julio de 2026, y ya le hicisteis la primera revisión gratuita en septiembre. Ahora quiero cambiar las dos cubiertas, que son de montaña. ¿Cuánto es?",
+  "caso": {
+   "tipo": "montaña",
+   "entrega": "2026-07-12",
+   "revision_usada": true,
+   "trabajos": [
+    [
+     "cambiar cubierta",
+     2
+    ]
+   ]
+  },
+  "normas": []
+ },
+ {
+  "id": "P17",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 65.0,
+  "peticion": "Compré aquí una Plegable 20 el 25 de mayo de 2026 y aún no le he hecho ninguna revisión. Quiero hacerle ya la primera revisión básica y cambiarle las dos cámaras y las pastillas de las dos ruedas. ¿Cuánto pago?",
+  "caso": {
+   "tipo": "urbana",
+   "entrega": "2026-05-25",
+   "servicio": "revisión básica",
+   "trabajos": [
+    [
+     "cambiar cámara",
+     2
+    ],
+    [
+     "cambiar pastillas de freno (una rueda)",
+     2
+    ]
+   ]
+  },
+  "normas": [
+   "revisión gratuita",
+   "descuento de desgaste"
+  ]
+ },
+ {
+  "id": "P18",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 135.0,
+  "peticion": "Compré aquí una Ruta Endurance el 30 de marzo de 2026. Nunca le he hecho una revisión. Quiero hacerle la revisión completa y cambiarle la cadena, que es de 11 velocidades. ¿Cuánto es?",
+  "caso": {
+   "tipo": "carretera",
+   "velocidades": 11,
+   "entrega": "2026-03-30",
+   "servicio": "revisión completa",
+   "trabajos": [
+    [
+     "cambiar cadena",
+     1
+    ]
+   ]
+  },
+  "normas": []
+ },
+ {
+  "id": "P19",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 127.5,
+  "peticion": "Tengo una E-Urbana 400 de otra tienda. Quiero la revisión eléctrica y cambiar las dos cubiertas. ¿Cuánto me cuesta?",
+  "caso": {
+   "tipo": "urbana",
+   "electrica": true,
+   "servicio": "revisión eléctrica",
+   "trabajos": [
+    [
+     "cambiar cubierta",
+     2
+    ]
+   ]
+  },
+  "normas": [
+   "suplemento eléctrico"
+  ]
+ },
+ {
+  "id": "P20",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 102.5,
+  "peticion": "Vivo en Oviedo. Tengo una E-Montaña 29 que no compré aquí y quiero que me la recojáis en casa para una revisión básica y cambiar la cadena de 11 velocidades. ¿Cuánto pago en total?",
+  "caso": {
+   "tipo": "montaña",
+   "electrica": true,
+   "velocidades": 11,
+   "recogida": true,
+   "servicio": "revisión básica",
+   "trabajos": [
+    [
+     "cambiar cadena",
+     1
+    ]
+   ]
+  },
+  "normas": [
+   "suplemento eléctrico"
+  ]
+ },
+ {
+  "id": "P21",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 63.0,
+  "peticion": "Tengo una bici urbana de otra tienda y necesito urgentemente, en 24 horas, una revisión básica y cambiar el cable de freno trasero. ¿Cuánto es?",
+  "caso": {
+   "tipo": "urbana",
+   "urgente": true,
+   "servicio": "revisión básica",
+   "trabajos": [
+    [
+     "cambiar cable de freno",
+     1
+    ]
+   ]
+  },
+  "normas": [
+   "urgencia"
+  ]
+ },
+ {
+  "id": "P22",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 10.0,
+  "peticion": "Vivo en Oviedo. Me compré aquí una Fixie Norte, que me entregasteis el 14 de septiembre de 2026, y quiero que la recojáis en casa para hacerle la primera revisión básica. ¿Cuánto pago?",
+  "caso": {
+   "tipo": "urbana",
+   "entrega": "2026-09-14",
+   "recogida": true,
+   "servicio": "revisión básica"
+  },
+  "normas": [
+   "revisión gratuita",
+   "recogida"
+  ]
+ },
+ {
+  "id": "P23",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 174.0,
+  "peticion": "Mi bici de carretera no es de vuestra tienda. Quiero cambiarle las dos cubiertas, las dos cámaras y la cadena de 11 velocidades. ¿Cuánto es en total?",
+  "caso": {
+   "tipo": "carretera",
+   "velocidades": 11,
+   "trabajos": [
+    [
+     "cambiar cubierta",
+     2
+    ],
+    [
+     "cambiar cámara",
+     2
+    ],
+    [
+     "cambiar cadena",
+     1
+    ]
+   ]
+  },
+  "normas": []
+ },
+ {
+  "id": "P24",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 40.0,
+  "peticion": "Compré aquí una Trail Enduro, entregada el 8 de agosto de 2026, y todavía no le he hecho la primera revisión. Quiero hacerle una revisión completa, purgar los dos frenos y centrar las dos ruedas. ¿Cuánto pago?",
+  "caso": {
+   "tipo": "montaña",
+   "entrega": "2026-08-08",
+   "servicio": "revisión completa",
+   "trabajos": [
+    [
+     "purgar freno hidráulico (uno)",
+     2
+    ],
+    [
+     "centrar rueda (una)",
+     2
+    ]
+   ]
+  },
+  "normas": [
+   "revisión gratuita",
+   "incluido en la completa"
+  ]
+ },
+ {
+  "id": "P25",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 114.0,
+  "peticion": "Tengo una Montaña 27 Sport de otra tienda. Necesito en 24 horas que me cambiéis la cadena, que es de 10 velocidades, y el piñón. ¿Cuánto me cobráis?",
+  "caso": {
+   "tipo": "montaña",
+   "velocidades": 10,
+   "urgente": true,
+   "trabajos": [
+    [
+     "cambiar cadena",
+     1
+    ],
+    [
+     "cambiar piñón",
+     1
+    ]
+   ]
+  },
+  "normas": [
+   "urgencia"
+  ]
+ },
+ {
+  "id": "P26",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 100.0,
+  "peticion": "Compré aquí una Infantil 20 el 6 de abril de 2026 y nunca la he traído. Quiero la primera revisión básica y cambiar las dos cubiertas, que son urbanas. ¿Cuánto es?",
+  "caso": {
+   "tipo": "urbana",
+   "entrega": "2026-04-06",
+   "servicio": "revisión básica",
+   "trabajos": [
+    [
+     "cambiar cubierta",
+     2
+    ]
+   ]
+  },
+  "normas": []
+ },
+ {
+  "id": "P27",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 58.5,
+  "peticion": "Tengo una E-Urbana 400 comprada aquí y entregada el 15 de marzo de 2026. Quiero cambiar las pastillas de freno de las dos ruedas. ¿Cuánto pago?",
+  "caso": {
+   "tipo": "urbana",
+   "electrica": true,
+   "entrega": "2026-03-15",
+   "trabajos": [
+    [
+     "cambiar pastillas de freno (una rueda)",
+     2
+    ]
+   ]
+  },
+  "normas": [
+   "suplemento eléctrico"
+  ]
+ },
+ {
+  "id": "P28",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 24.5,
+  "peticion": "Vivo en Oviedo y tengo una bici de carretera de otra tienda. Quiero que me la recojáis en casa para cambiar la cámara de la rueda trasera. ¿Cuánto es en total?",
+  "caso": {
+   "tipo": "carretera",
+   "recogida": true,
+   "trabajos": [
+    [
+     "cambiar cámara",
+     1
+    ]
+   ]
+  },
+  "normas": [
+   "recogida"
+  ]
+ },
+ {
+  "id": "P29",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 75.0,
+  "peticion": "Compré aquí una Junior 24 que me entregasteis el 22 de julio de 2026. Ya le hicisteis la primera revisión gratuita. Ahora quiero una revisión completa. ¿Cuánto cuesta?",
+  "caso": {
+   "tipo": "urbana",
+   "entrega": "2026-07-22",
+   "revision_usada": true,
+   "servicio": "revisión completa"
+  },
+  "normas": []
+ },
+ {
+  "id": "P30",
+  "deps": [
+   "taller"
+  ],
+  "respuesta": 77.0,
+  "peticion": "Compré aquí una Urbana 5 el 9 de septiembre de 2026 y no le he hecho ninguna revisión. Quiero hacerle la revisión completa y cambiarle el cable del cambio y el del freno delantero. ¿Cuánto pago?",
+  "caso": {
+   "tipo": "urbana",
+   "entrega": "2026-09-09",
+   "servicio": "revisión completa",
+   "trabajos": [
+    [
+     "cambiar cable de cambio",
+     1
+    ],
+    [
+     "cambiar cable de freno",
+     1
+    ]
+   ]
+  },
+  "normas": [
+   "revisión gratuita",
+   "descuento de desgaste"
+  ]
+ }
+]

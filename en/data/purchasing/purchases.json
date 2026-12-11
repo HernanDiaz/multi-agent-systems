@@ -1,0 +1,494 @@
+[
+ {
+  "id": "P01",
+  "product": "City Helmet",
+  "units": 30,
+  "max_days": 10,
+  "min_warranty": 12,
+  "suppliers": [
+   {
+    "name": "Pedalia Supply",
+    "list_price": 25.69,
+    "minimum": 20.89,
+    "delivery_days": 5,
+    "warranty_months": 12,
+    "committee_offer": 22.91,
+    "acceptable": true
+   },
+   {
+    "name": "Freewheel Wholesale",
+    "list_price": 27.57,
+    "minimum": 25.07,
+    "delivery_days": 21,
+    "warranty_months": 12,
+    "committee_offer": 25.74,
+    "acceptable": false
+   },
+   {
+    "name": "Northwest Components",
+    "list_price": 29.02,
+    "minimum": 24.19,
+    "delivery_days": 5,
+    "warranty_months": 24,
+    "committee_offer": 25.55,
+    "acceptable": false
+   }
+  ],
+  "max_price": 23.77,
+  "best_possible": {
+   "supplier": "Pedalia Supply",
+   "price": 20.89
+  }
+ },
+ {
+  "id": "P02",
+  "product": "U-Lock",
+  "units": 25,
+  "max_days": 15,
+  "min_warranty": 12,
+  "suppliers": [
+   {
+    "name": "Pacific Coast Distributors",
+    "list_price": 36.16,
+    "minimum": 28.48,
+    "delivery_days": 15,
+    "warranty_months": 24,
+    "committee_offer": 29.5,
+    "acceptable": false
+   },
+   {
+    "name": "Velo Cascadia",
+    "list_price": 31.28,
+    "minimum": 25.44,
+    "delivery_days": 5,
+    "warranty_months": 36,
+    "committee_offer": 28.36,
+    "acceptable": true
+   },
+   {
+    "name": "Pedalia Supply",
+    "list_price": 30.39,
+    "minimum": 26.96,
+    "delivery_days": 7,
+    "warranty_months": 12,
+    "committee_offer": 27.74,
+    "acceptable": true
+   }
+  ],
+  "max_price": 28.41,
+  "best_possible": {
+   "supplier": "Velo Cascadia",
+   "price": 25.44
+  }
+ },
+ {
+  "id": "P03",
+  "product": "Rain Jacket",
+  "units": 20,
+  "max_days": 10,
+  "min_warranty": 24,
+  "suppliers": [
+   {
+    "name": "Pedalia Supply",
+    "list_price": 46.27,
+    "minimum": 40.66,
+    "delivery_days": 7,
+    "warranty_months": 12,
+    "committee_offer": 42.88,
+    "acceptable": false
+   },
+   {
+    "name": "Northwest Components",
+    "list_price": 51.07,
+    "minimum": 40.14,
+    "delivery_days": 10,
+    "warranty_months": 36,
+    "committee_offer": 46.42,
+    "acceptable": false
+   },
+   {
+    "name": "Pacific Coast Distributors",
+    "list_price": 50.2,
+    "minimum": 43.13,
+    "delivery_days": 5,
+    "warranty_months": 24,
+    "committee_offer": 45.57,
+    "acceptable": true
+   }
+  ],
+  "max_price": 46.18,
+  "best_possible": {
+   "supplier": "Northwest Components",
+   "price": 40.14
+  }
+ },
+ {
+  "id": "P04",
+  "product": "City Light Kit",
+  "units": 40,
+  "max_days": 15,
+  "min_warranty": 12,
+  "suppliers": [
+   {
+    "name": "Velo Cascadia",
+    "list_price": 14.54,
+    "minimum": 11.88,
+    "delivery_days": 5,
+    "warranty_months": 36,
+    "committee_offer": 13.8,
+    "acceptable": false
+   },
+   {
+    "name": "Northwest Components",
+    "list_price": 12.96,
+    "minimum": 11.91,
+    "delivery_days": 15,
+    "warranty_months": 36,
+    "committee_offer": 12.3,
+    "acceptable": true
+   },
+   {
+    "name": "Freewheel Wholesale",
+    "list_price": 13.74,
+    "minimum": 11.73,
+    "delivery_days": 5,
+    "warranty_months": 36,
+    "committee_offer": 12.09,
+    "acceptable": true
+   }
+  ],
+  "max_price": 12.47,
+  "best_possible": {
+   "supplier": "Freewheel Wholesale",
+   "price": 11.73
+  }
+ },
+ {
+  "id": "P05",
+  "product": "Winter Gloves",
+  "units": 30,
+  "max_days": 10,
+  "min_warranty": 12,
+  "suppliers": [
+   {
+    "name": "Pacific Coast Distributors",
+    "list_price": 19.72,
+    "minimum": 18.08,
+    "delivery_days": 15,
+    "warranty_months": 12,
+    "committee_offer": 19.62,
+    "acceptable": false
+   },
+   {
+    "name": "Freewheel Wholesale",
+    "list_price": 17.88,
+    "minimum": 14.82,
+    "delivery_days": 7,
+    "warranty_months": 24,
+    "committee_offer": 15.96,
+    "acceptable": true
+   },
+   {
+    "name": "Northwest Components",
+    "list_price": 20.44,
+    "minimum": 16.49,
+    "delivery_days": 7,
+    "warranty_months": 12,
+    "committee_offer": 18.34,
+    "acceptable": false
+   }
+  ],
+  "max_price": 16.66,
+  "best_possible": {
+   "supplier": "Freewheel Wholesale",
+   "price": 14.82
+  }
+ },
+ {
+  "id": "P06",
+  "product": "Trail Helmet",
+  "units": 15,
+  "max_days": 15,
+  "min_warranty": 12,
+  "suppliers": [
+   {
+    "name": "Northwest Components",
+    "list_price": 54.74,
+    "minimum": 43.32,
+    "delivery_days": 5,
+    "warranty_months": 24,
+    "committee_offer": 48.75,
+    "acceptable": false
+   },
+   {
+    "name": "Velo Cascadia",
+    "list_price": 53.63,
+    "minimum": 46.96,
+    "delivery_days": 5,
+    "warranty_months": 24,
+    "committee_offer": 52.8,
+    "acceptable": false
+   },
+   {
+    "name": "Atlantic Bike Imports",
+    "list_price": 48.53,
+    "minimum": 42.0,
+    "delivery_days": 5,
+    "warranty_months": 36,
+    "committee_offer": 46.45,
+    "acceptable": false
+   }
+  ],
+  "max_price": 45.92,
+  "best_possible": {
+   "supplier": "Atlantic Bike Imports",
+   "price": 42.0
+  }
+ },
+ {
+  "id": "P07",
+  "product": "Touring Panniers 40",
+  "units": 12,
+  "max_days": 15,
+  "min_warranty": 12,
+  "suppliers": [
+   {
+    "name": "Pacific Coast Distributors",
+    "list_price": 52.4,
+    "minimum": 41.58,
+    "delivery_days": 15,
+    "warranty_months": 36,
+    "committee_offer": 44.08,
+    "acceptable": true
+   },
+   {
+    "name": "Velo Cascadia",
+    "list_price": 59.84,
+    "minimum": 49.94,
+    "delivery_days": 21,
+    "warranty_months": 36,
+    "committee_offer": 56.0,
+    "acceptable": false
+   },
+   {
+    "name": "Atlantic Bike Imports",
+    "list_price": 60.15,
+    "minimum": 51.2,
+    "delivery_days": 10,
+    "warranty_months": 24,
+    "committee_offer": 56.31,
+    "acceptable": false
+   }
+  ],
+  "max_price": 48.07,
+  "best_possible": {
+   "supplier": "Pacific Coast Distributors",
+   "price": 41.58
+  }
+ },
+ {
+  "id": "P08",
+  "product": "Inner Tube 700x28",
+  "units": 100,
+  "max_days": 15,
+  "min_warranty": 12,
+  "suppliers": [
+   {
+    "name": "Pacific Coast Distributors",
+    "list_price": 3.9,
+    "minimum": 3.33,
+    "delivery_days": 15,
+    "warranty_months": 12,
+    "committee_offer": 3.57,
+    "acceptable": true
+   },
+   {
+    "name": "Atlantic Bike Imports",
+    "list_price": 3.9,
+    "minimum": 3.12,
+    "delivery_days": 15,
+    "warranty_months": 24,
+    "committee_offer": 3.21,
+    "acceptable": true
+   },
+   {
+    "name": "Pedalia Supply",
+    "list_price": 4.22,
+    "minimum": 3.43,
+    "delivery_days": 10,
+    "warranty_months": 12,
+    "committee_offer": 3.96,
+    "acceptable": false
+   }
+  ],
+  "max_price": 3.59,
+  "best_possible": {
+   "supplier": "Atlantic Bike Imports",
+   "price": 3.12
+  }
+ },
+ {
+  "id": "P09",
+  "product": "City Tire 700x35",
+  "units": 60,
+  "max_days": 15,
+  "min_warranty": 24,
+  "suppliers": [
+   {
+    "name": "Pacific Coast Distributors",
+    "list_price": 15.81,
+    "minimum": 13.99,
+    "delivery_days": 7,
+    "warranty_months": 24,
+    "committee_offer": 14.67,
+    "acceptable": false
+   },
+   {
+    "name": "Freewheel Wholesale",
+    "list_price": 15.41,
+    "minimum": 12.46,
+    "delivery_days": 21,
+    "warranty_months": 24,
+    "committee_offer": 15.08,
+    "acceptable": false
+   },
+   {
+    "name": "Velo Cascadia",
+    "list_price": 14.75,
+    "minimum": 12.65,
+    "delivery_days": 5,
+    "warranty_months": 36,
+    "committee_offer": 13.57,
+    "acceptable": true
+   }
+  ],
+  "max_price": 13.91,
+  "best_possible": {
+   "supplier": "Velo Cascadia",
+   "price": 12.65
+  }
+ },
+ {
+  "id": "P10",
+  "product": "Disc Brake Pads",
+  "units": 80,
+  "max_days": 10,
+  "min_warranty": 12,
+  "suppliers": [
+   {
+    "name": "Northwest Components",
+    "list_price": 8.95,
+    "minimum": 7.95,
+    "delivery_days": 10,
+    "warranty_months": 36,
+    "committee_offer": 8.07,
+    "acceptable": false
+   },
+   {
+    "name": "Atlantic Bike Imports",
+    "list_price": 8.31,
+    "minimum": 6.71,
+    "delivery_days": 5,
+    "warranty_months": 36,
+    "committee_offer": 6.93,
+    "acceptable": true
+   },
+   {
+    "name": "Pedalia Supply",
+    "list_price": 9.23,
+    "minimum": 7.6,
+    "delivery_days": 5,
+    "warranty_months": 12,
+    "committee_offer": 7.64,
+    "acceptable": true
+   }
+  ],
+  "max_price": 7.67,
+  "best_possible": {
+   "supplier": "Atlantic Bike Imports",
+   "price": 6.71
+  }
+ },
+ {
+  "id": "P11",
+  "product": "11-Speed Chain",
+  "units": 40,
+  "max_days": 15,
+  "min_warranty": 12,
+  "suppliers": [
+   {
+    "name": "Atlantic Bike Imports",
+    "list_price": 20.68,
+    "minimum": 18.78,
+    "delivery_days": 21,
+    "warranty_months": 36,
+    "committee_offer": 19.56,
+    "acceptable": false
+   },
+   {
+    "name": "Pedalia Supply",
+    "list_price": 19.44,
+    "minimum": 17.18,
+    "delivery_days": 7,
+    "warranty_months": 12,
+    "committee_offer": 17.29,
+    "acceptable": true
+   },
+   {
+    "name": "Northwest Components",
+    "list_price": 19.52,
+    "minimum": 15.28,
+    "delivery_days": 15,
+    "warranty_months": 24,
+    "committee_offer": 15.67,
+    "acceptable": true
+   }
+  ],
+  "max_price": 17.78,
+  "best_possible": {
+   "supplier": "Northwest Components",
+   "price": 15.28
+  }
+ },
+ {
+  "id": "P12",
+  "product": "500 Wh Battery",
+  "units": 6,
+  "max_days": 10,
+  "min_warranty": 24,
+  "suppliers": [
+   {
+    "name": "Northwest Components",
+    "list_price": 316.67,
+    "minimum": 262.91,
+    "delivery_days": 7,
+    "warranty_months": 24,
+    "committee_offer": 263.53,
+    "acceptable": true
+   },
+   {
+    "name": "Freewheel Wholesale",
+    "list_price": 330.45,
+    "minimum": 278.66,
+    "delivery_days": 5,
+    "warranty_months": 24,
+    "committee_offer": 285.1,
+    "acceptable": true
+   },
+   {
+    "name": "Pacific Coast Distributors",
+    "list_price": 347.37,
+    "minimum": 306.45,
+    "delivery_days": 5,
+    "warranty_months": 36,
+    "committee_offer": 346.29,
+    "acceptable": false
+   }
+  ],
+  "max_price": 295.17,
+  "best_possible": {
+   "supplier": "Northwest Components",
+   "price": 262.91
+  }
+ }
+]

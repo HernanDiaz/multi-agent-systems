@@ -1,0 +1,643 @@
+[
+ {
+  "id": "P01",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 86.0,
+  "request": "I have a city bike that I didn't buy here. I want a basic tune-up and the brake pads replaced on both wheels. How much is it?",
+  "case": {
+   "type": "city",
+   "service": "basic tune-up",
+   "jobs": [
+    [
+     "replace brake pads (one wheel)",
+     2
+    ]
+   ]
+  },
+  "rules": []
+ },
+ {
+  "id": "P02",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 36.5,
+  "request": "I bought a City 3 here and you delivered it to me on August 20, 2026. I want to do its first basic tune-up and replace the chain, which is 9-speed. How much do I pay?",
+  "case": {
+   "type": "city",
+   "speeds": 9,
+   "delivered": "2026-08-20",
+   "service": "basic tune-up",
+   "jobs": [
+    [
+     "replace chain",
+     1
+    ]
+   ]
+  },
+  "rules": [
+   "free tune-up",
+   "wear-part discount"
+  ]
+ },
+ {
+  "id": "P03",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 125.5,
+  "request": "I bought a Mountain 29 here that you delivered to me on June 2, 2026, and I haven't had any tune-up done on it yet. I want the full tune-up and both tires replaced. How much is it?",
+  "case": {
+   "type": "mountain",
+   "delivered": "2026-06-02",
+   "service": "full tune-up",
+   "jobs": [
+    [
+     "replace tire",
+     2
+    ]
+   ]
+  },
+  "rules": [
+   "free tune-up",
+   "wear-part discount"
+  ]
+ },
+ {
+  "id": "P04",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 35.0,
+  "request": "I bought my Aero 5 here on January 10, 2026, and I've never brought it to the repair shop. I want a basic tune-up. How much does it cost me?",
+  "case": {
+   "type": "road",
+   "delivered": "2026-01-10",
+   "service": "basic tune-up"
+  },
+  "rules": []
+ },
+ {
+  "id": "P05",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 62.5,
+  "request": "I have an E-City 600 bought here and delivered on May 5, 2026, with no tune-up done yet. I want to give it the e-bike tune-up. How much do I pay?",
+  "case": {
+   "type": "city",
+   "electric": true,
+   "delivered": "2026-05-05",
+   "service": "e-bike tune-up"
+  },
+  "rules": [
+   "e-bike surcharge"
+  ]
+ },
+ {
+  "id": "P06",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 33.0,
+  "request": "My E-Mountain 29 is from another store. I want the brake pads on the front wheel replaced. How much is it?",
+  "case": {
+   "type": "mountain",
+   "electric": true,
+   "jobs": [
+    [
+     "replace brake pads (one wheel)",
+     1
+    ]
+   ]
+  },
+  "rules": [
+   "e-bike surcharge"
+  ]
+ },
+ {
+  "id": "P07",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 60.0,
+  "request": "I have a road bike from another store. I need it back within 24 hours: the rear tire and the inner tube need replacing. How much do you charge me?",
+  "case": {
+   "type": "road",
+   "rush": true,
+   "jobs": [
+    [
+     "replace tire",
+     1
+    ],
+    [
+     "replace inner tube",
+     1
+    ]
+   ]
+  },
+  "rules": [
+   "rush"
+  ]
+ },
+ {
+  "id": "P08",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 37.0,
+  "request": "I live in Portland. I want you to pick up my city bike at my home, which isn't from your store, to replace the shift cable. How much do I pay in total?",
+  "case": {
+   "type": "city",
+   "pickup": true,
+   "jobs": [
+    [
+     "replace shift cable",
+     1
+    ]
+   ]
+  },
+  "rules": [
+   "pickup"
+  ]
+ },
+ {
+  "id": "P09",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 199.0,
+  "request": "I live in Portland and I want you to pick up my mountain bike at my home, which I bought somewhere else, for a full tune-up and to replace the 12-speed chain and the cog. How much is it in total?",
+  "case": {
+   "type": "mountain",
+   "speeds": 12,
+   "pickup": true,
+   "service": "full tune-up",
+   "jobs": [
+    [
+     "replace chain",
+     1
+    ],
+    [
+     "replace cog",
+     1
+    ]
+   ]
+  },
+  "rules": []
+ },
+ {
+  "id": "P10",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 75.0,
+  "request": "My mountain bike, from another store, has hydraulic brakes. I want a full tune-up and both brakes bled. How much is it?",
+  "case": {
+   "type": "mountain",
+   "service": "full tune-up",
+   "jobs": [
+    [
+     "bleed hydraulic brake (one)",
+     2
+    ]
+   ]
+  },
+  "rules": [
+   "included in the full tune-up"
+  ]
+ },
+ {
+  "id": "P11",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 45.0,
+  "request": "I have a mountain bike that I didn't buy here. I just want both hydraulic brakes bled and the rear wheel trued. How much does it cost me?",
+  "case": {
+   "type": "mountain",
+   "jobs": [
+    [
+     "bleed hydraulic brake (one)",
+     2
+    ],
+    [
+     "true wheel (one)",
+     1
+    ]
+   ]
+  },
+  "rules": []
+ },
+ {
+  "id": "P12",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 0.0,
+  "request": "I have an E-Trekking that I bought here and you delivered to me on December 1, 2025. The battery check says it keeps 64% of its capacity. How much do you charge me for that visit?",
+  "case": {
+   "type": "city",
+   "electric": true,
+   "delivered": "2025-12-01",
+   "battery": 64
+  },
+  "rules": [
+   "battery warranty"
+  ]
+ },
+ {
+  "id": "P13",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 32.5,
+  "request": "I bought my E-Folding here and you delivered it to me on September 15, 2024. I want you to do the battery check, because I think it keeps less than 70%. If it comes out at 61%, how much do I pay for that visit, not counting the new battery?",
+  "case": {
+   "type": "city",
+   "electric": true,
+   "delivered": "2024-09-15",
+   "battery": 61
+  },
+  "rules": [
+   "e-bike surcharge"
+  ]
+ },
+ {
+  "id": "P14",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 32.5,
+  "request": "I have an E-Cargo from another store. If the battery check says it keeps 55%, how much do you charge me for that visit, not counting the new battery?",
+  "case": {
+   "type": "city",
+   "electric": true,
+   "battery": 55
+  },
+  "rules": [
+   "e-bike surcharge"
+  ]
+ },
+ {
+  "id": "P15",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 44.0,
+  "request": "I bought my City 5 here and you delivered it to me on March 3, 2025. The chain is worn: will you replace it for free under the warranty? If not, how much does it cost to replace it? It's 9-speed.",
+  "case": {
+   "type": "city",
+   "speeds": 9,
+   "delivered": "2025-03-03",
+   "jobs": [
+    [
+     "replace chain",
+     1
+    ]
+   ]
+  },
+  "rules": []
+ },
+ {
+  "id": "P16",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 93.0,
+  "request": "I bought a Gravel Road here, delivered on July 12, 2026, and you already did its free first tune-up in September. Now I want to replace both tires, which are mountain tires. How much is it?",
+  "case": {
+   "type": "mountain",
+   "delivered": "2026-07-12",
+   "tune_up_used": true,
+   "jobs": [
+    [
+     "replace tire",
+     2
+    ]
+   ]
+  },
+  "rules": []
+ },
+ {
+  "id": "P17",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 65.0,
+  "request": "I bought a Folding 20 here on May 25, 2026, and I haven't had any tune-up done on it yet. I want to do its first basic tune-up now and replace both inner tubes and the pads on both wheels. How much do I pay?",
+  "case": {
+   "type": "city",
+   "delivered": "2026-05-25",
+   "service": "basic tune-up",
+   "jobs": [
+    [
+     "replace inner tube",
+     2
+    ],
+    [
+     "replace brake pads (one wheel)",
+     2
+    ]
+   ]
+  },
+  "rules": [
+   "free tune-up",
+   "wear-part discount"
+  ]
+ },
+ {
+  "id": "P18",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 135.0,
+  "request": "I bought a Road Endurance here on March 30, 2026. I've never had a tune-up done on it. I want to give it the full tune-up and replace the chain, which is 11-speed. How much is it?",
+  "case": {
+   "type": "road",
+   "speeds": 11,
+   "delivered": "2026-03-30",
+   "service": "full tune-up",
+   "jobs": [
+    [
+     "replace chain",
+     1
+    ]
+   ]
+  },
+  "rules": []
+ },
+ {
+  "id": "P19",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 127.5,
+  "request": "I have an E-City 400 from another store. I want the e-bike tune-up and both tires replaced. How much does it cost me?",
+  "case": {
+   "type": "city",
+   "electric": true,
+   "service": "e-bike tune-up",
+   "jobs": [
+    [
+     "replace tire",
+     2
+    ]
+   ]
+  },
+  "rules": [
+   "e-bike surcharge"
+  ]
+ },
+ {
+  "id": "P20",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 102.5,
+  "request": "I live in Portland. I have an E-Mountain 29 that I didn't buy here, and I want you to pick it up at my home for a basic tune-up and to replace the 11-speed chain. How much do I pay in total?",
+  "case": {
+   "type": "mountain",
+   "electric": true,
+   "speeds": 11,
+   "pickup": true,
+   "service": "basic tune-up",
+   "jobs": [
+    [
+     "replace chain",
+     1
+    ]
+   ]
+  },
+  "rules": [
+   "e-bike surcharge"
+  ]
+ },
+ {
+  "id": "P21",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 63.0,
+  "request": "I have a city bike from another store and I urgently need, within 24 hours, a basic tune-up and the rear brake cable replaced. How much is it?",
+  "case": {
+   "type": "city",
+   "rush": true,
+   "service": "basic tune-up",
+   "jobs": [
+    [
+     "replace brake cable",
+     1
+    ]
+   ]
+  },
+  "rules": [
+   "rush"
+  ]
+ },
+ {
+  "id": "P22",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 10.0,
+  "request": "I live in Portland. I bought a North Fixie here, which you delivered to me on September 14, 2026, and I want you to pick it up at my home for its first basic tune-up. How much do I pay?",
+  "case": {
+   "type": "city",
+   "delivered": "2026-09-14",
+   "pickup": true,
+   "service": "basic tune-up"
+  },
+  "rules": [
+   "free tune-up",
+   "pickup"
+  ]
+ },
+ {
+  "id": "P23",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 174.0,
+  "request": "My road bike isn't from your store. I want to replace both tires, both inner tubes and the 11-speed chain. How much is it in total?",
+  "case": {
+   "type": "road",
+   "speeds": 11,
+   "jobs": [
+    [
+     "replace tire",
+     2
+    ],
+    [
+     "replace inner tube",
+     2
+    ],
+    [
+     "replace chain",
+     1
+    ]
+   ]
+  },
+  "rules": []
+ },
+ {
+  "id": "P24",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 40.0,
+  "request": "I bought a Trail Enduro here, delivered on August 8, 2026, and I haven't done its first tune-up yet. I want to give it a full tune-up, bleed both brakes and true both wheels. How much do I pay?",
+  "case": {
+   "type": "mountain",
+   "delivered": "2026-08-08",
+   "service": "full tune-up",
+   "jobs": [
+    [
+     "bleed hydraulic brake (one)",
+     2
+    ],
+    [
+     "true wheel (one)",
+     2
+    ]
+   ]
+  },
+  "rules": [
+   "free tune-up",
+   "included in the full tune-up"
+  ]
+ },
+ {
+  "id": "P25",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 114.0,
+  "request": "I have a Mountain 27 Sport from another store. I need you to replace the chain, which is 10-speed, and the cog within 24 hours. How much do you charge me?",
+  "case": {
+   "type": "mountain",
+   "speeds": 10,
+   "rush": true,
+   "jobs": [
+    [
+     "replace chain",
+     1
+    ],
+    [
+     "replace cog",
+     1
+    ]
+   ]
+  },
+  "rules": [
+   "rush"
+  ]
+ },
+ {
+  "id": "P26",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 100.0,
+  "request": "I bought a Kids 20 here on April 6, 2026, and I've never brought it in. I want the first basic tune-up and both tires replaced, which are city tires. How much is it?",
+  "case": {
+   "type": "city",
+   "delivered": "2026-04-06",
+   "service": "basic tune-up",
+   "jobs": [
+    [
+     "replace tire",
+     2
+    ]
+   ]
+  },
+  "rules": []
+ },
+ {
+  "id": "P27",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 58.5,
+  "request": "I have an E-City 400 bought here and delivered on March 15, 2026. I want the brake pads replaced on both wheels. How much do I pay?",
+  "case": {
+   "type": "city",
+   "electric": true,
+   "delivered": "2026-03-15",
+   "jobs": [
+    [
+     "replace brake pads (one wheel)",
+     2
+    ]
+   ]
+  },
+  "rules": [
+   "e-bike surcharge"
+  ]
+ },
+ {
+  "id": "P28",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 24.5,
+  "request": "I live in Portland and I have a road bike from another store. I want you to pick it up at my home to replace the inner tube of the rear wheel. How much is it in total?",
+  "case": {
+   "type": "road",
+   "pickup": true,
+   "jobs": [
+    [
+     "replace inner tube",
+     1
+    ]
+   ]
+  },
+  "rules": [
+   "pickup"
+  ]
+ },
+ {
+  "id": "P29",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 75.0,
+  "request": "I bought a Junior 24 here that you delivered to me on July 22, 2026. You already did its free first tune-up. Now I want a full tune-up. How much does it cost?",
+  "case": {
+   "type": "city",
+   "delivered": "2026-07-22",
+   "tune_up_used": true,
+   "service": "full tune-up"
+  },
+  "rules": []
+ },
+ {
+  "id": "P30",
+  "departments": [
+   "repair_shop"
+  ],
+  "answer": 77.0,
+  "request": "I bought a City 5 here on September 9, 2026, and I haven't had any tune-up done on it. I want to give it the full tune-up and replace the shift cable and the front brake cable. How much do I pay?",
+  "case": {
+   "type": "city",
+   "delivered": "2026-09-09",
+   "service": "full tune-up",
+   "jobs": [
+    [
+     "replace shift cable",
+     1
+    ],
+    [
+     "replace brake cable",
+     1
+    ]
+   ]
+  },
+  "rules": [
+   "free tune-up",
+   "wear-part discount"
+  ]
+ }
+]

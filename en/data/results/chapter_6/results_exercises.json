@@ -1,0 +1,907 @@
+{
+ "swarm, chunks of 5": {
+  "form": "swarm, chunks of 5",
+  "seconds": 29.5,
+  "report": {
+   "complaints": {
+    "delivery": 38,
+    "assembly": 19,
+    "repairs": 16,
+    "service": 26,
+    "price": 12
+   },
+   "products": [
+    "E-City 600",
+    "Folding 20",
+    "E-Cargo"
+   ]
+  },
+  "count_error": 19,
+  "products_right": 3,
+  "labels_right": 178,
+  "calls": 40,
+  "input_tokens": 16013,
+  "output_tokens": 1391,
+  "labels": {
+   "R001": {
+    "product": "City 5",
+    "complaint": "service"
+   },
+   "R005": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R006": {
+    "product": "Rain Jacket",
+    "complaint": "none"
+   },
+   "R007": {
+    "product": "Kids 20",
+    "complaint": "service"
+   },
+   "R008": {
+    "product": "Folding 20",
+    "complaint": "price"
+   },
+   "R009": {
+    "product": "E-Trekking",
+    "complaint": "repairs"
+   },
+   "R010": {
+    "product": "Folding 20",
+    "complaint": "delivery"
+   },
+   "R011": {
+    "product": "City Helmet",
+    "complaint": "delivery"
+   },
+   "R012": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R013": {
+    "product": "Aero 3",
+    "complaint": "assembly"
+   },
+   "R014": {
+    "product": "Rain Jacket",
+    "complaint": "delivery"
+   },
+   "R016": {
+    "product": "Folding 20",
+    "complaint": "assembly"
+   },
+   "R019": {
+    "product": "E-City 600",
+    "complaint": "repairs"
+   },
+   "R020": {
+    "product": "Gravel Road",
+    "complaint": "repairs"
+   },
+   "R021": {
+    "product": "Mountain 29",
+    "complaint": "repairs"
+   },
+   "R023": {
+    "product": "Mountain 29",
+    "complaint": "service"
+   },
+   "R025": {
+    "product": "E-Trekking",
+    "complaint": "assembly"
+   },
+   "R026": {
+    "product": "Folding 20",
+    "complaint": "service"
+   },
+   "R028": {
+    "product": "Mountain 29",
+    "complaint": "service"
+   },
+   "R029": {
+    "product": "E-Cargo",
+    "complaint": "assembly"
+   },
+   "R030": {
+    "product": "Rain Jacket",
+    "complaint": "price"
+   },
+   "R031": {
+    "product": "Kids 20",
+    "complaint": "delivery"
+   },
+   "R032": {
+    "product": "E-Cargo",
+    "complaint": "repairs"
+   },
+   "R034": {
+    "product": "City Helmet",
+    "complaint": "delivery"
+   },
+   "R038": {
+    "product": "Gravel Road",
+    "complaint": "delivery"
+   },
+   "R039": {
+    "product": "Kids 20",
+    "complaint": "assembly"
+   },
+   "R041": {
+    "product": "E-City 600",
+    "complaint": "price"
+   },
+   "R042": {
+    "product": "Mountain 29",
+    "complaint": "service"
+   },
+   "R045": {
+    "product": "E-City 600",
+    "complaint": "assembly"
+   },
+   "R047": {
+    "product": "E-Trekking",
+    "complaint": "delivery"
+   },
+   "R050": {
+    "product": "E-City 600",
+    "complaint": "repairs"
+   },
+   "R051": {
+    "product": "Gravel Road",
+    "complaint": "delivery"
+   },
+   "R052": {
+    "product": "Rain Jacket",
+    "complaint": "service"
+   },
+   "R053": {
+    "product": "Folding 20",
+    "complaint": "repairs"
+   },
+   "R055": {
+    "product": "City 5",
+    "complaint": "delivery"
+   },
+   "R056": {
+    "product": "U-Lock",
+    "complaint": "delivery"
+   },
+   "R059": {
+    "product": "Gravel Road",
+    "complaint": "price"
+   },
+   "R060": {
+    "product": "U-Lock",
+    "complaint": "delivery"
+   },
+   "R061": {
+    "product": "Kids 20",
+    "complaint": "delivery"
+   },
+   "R064": {
+    "product": "City Helmet",
+    "complaint": "service"
+   },
+   "R067": {
+    "product": "Mountain 29",
+    "complaint": "delivery"
+   },
+   "R068": {
+    "product": "E-City 600",
+    "complaint": "price"
+   },
+   "R069": {
+    "product": "Folding 20",
+    "complaint": "quality"
+   },
+   "R073": {
+    "product": "E-Cargo",
+    "complaint": "service"
+   },
+   "R074": {
+    "product": "E-City 600",
+    "complaint": "assembly"
+   },
+   "R075": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R076": {
+    "product": "Kids 20",
+    "complaint": "assembly"
+   },
+   "R078": {
+    "product": "E-Trekking",
+    "complaint": "assembly"
+   },
+   "R081": {
+    "product": "E-City 600",
+    "complaint": "service"
+   },
+   "R082": {
+    "product": "City Helmet",
+    "complaint": "service"
+   },
+   "R083": {
+    "product": "Folding 20",
+    "complaint": "assembly"
+   },
+   "R084": {
+    "product": "Folding 20",
+    "complaint": "assembly"
+   },
+   "R085": {
+    "product": "Aero 3",
+    "complaint": "delivery"
+   },
+   "R086": {
+    "product": "Mountain 29",
+    "complaint": "price"
+   },
+   "R088": {
+    "product": "Folding 20",
+    "complaint": "price"
+   },
+   "R090": {
+    "product": "Gravel Road",
+    "complaint": "delivery"
+   },
+   "R091": {
+    "product": "E-Cargo",
+    "complaint": "repairs"
+   },
+   "R092": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R093": {
+    "product": "City Helmet",
+    "complaint": "delivery"
+   },
+   "R094": {
+    "product": "E-Trekking",
+    "complaint": "service"
+   },
+   "R095": {
+    "product": "Rain Jacket",
+    "complaint": "service"
+   },
+   "R096": {
+    "product": "E-Cargo",
+    "complaint": "delivery"
+   },
+   "R098": {
+    "product": "E-City 600",
+    "complaint": "assembly"
+   },
+   "R100": {
+    "product": "Folding 20",
+    "complaint": "repairs"
+   },
+   "R101": {
+    "product": "E-Trekking",
+    "complaint": "repairs"
+   },
+   "R103": {
+    "product": "U-Lock",
+    "complaint": "service"
+   },
+   "R106": {
+    "product": "Rain Jacket",
+    "complaint": "shipping"
+   },
+   "R110": {
+    "product": "U-Lock",
+    "complaint": "price"
+   },
+   "R112": {
+    "product": "E-Trekking",
+    "complaint": "service"
+   },
+   "R113": {
+    "product": "City 5",
+    "complaint": "delivery"
+   },
+   "R116": {
+    "product": "Rain Jacket",
+    "complaint": "delivery"
+   },
+   "R117": {
+    "product": "Folding 20",
+    "complaint": "assembly"
+   },
+   "R119": {
+    "product": "U-Lock",
+    "complaint": "service"
+   },
+   "R123": {
+    "product": "Folding 20",
+    "complaint": "service"
+   },
+   "R125": {
+    "product": "E-City 600",
+    "complaint": "returns"
+   },
+   "R127": {
+    "product": "E-Cargo",
+    "complaint": "service"
+   },
+   "R128": {
+    "product": "E-City 600",
+    "complaint": "service"
+   },
+   "R130": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R132": {
+    "product": "Gravel Road",
+    "complaint": "delivery"
+   },
+   "R134": {
+    "product": "E-Cargo",
+    "complaint": "delivery"
+   },
+   "R135": {
+    "product": "E-Cargo",
+    "complaint": "price"
+   },
+   "R138": {
+    "product": "Kids 20",
+    "complaint": "service"
+   },
+   "R140": {
+    "product": "E-City 600",
+    "complaint": "repairs"
+   },
+   "R141": {
+    "product": "E-Cargo",
+    "complaint": "assembly"
+   },
+   "R142": {
+    "product": "E-Cargo",
+    "complaint": "delivery"
+   },
+   "R144": {
+    "product": "Mountain 29",
+    "complaint": "delivery"
+   },
+   "R145": {
+    "product": "Kids 20",
+    "complaint": "repairs"
+   },
+   "R146": {
+    "product": "Kids 20",
+    "complaint": "assembly"
+   },
+   "R147": {
+    "product": "Gravel Road",
+    "complaint": "assembly"
+   },
+   "R150": {
+    "product": "Folding 20",
+    "complaint": "repairs"
+   },
+   "R151": {
+    "product": "Folding 20",
+    "complaint": "repairs"
+   },
+   "R152": {
+    "product": "U-Lock",
+    "complaint": "delivery"
+   },
+   "R154": {
+    "product": "Mountain 29",
+    "complaint": "service"
+   },
+   "R156": {
+    "product": "E-City 600",
+    "complaint": "service"
+   },
+   "R158": {
+    "product": "Gravel Road",
+    "complaint": "repairs"
+   },
+   "R159": {
+    "product": "City Helmet",
+    "complaint": "price"
+   },
+   "R161": {
+    "product": "E-Trekking",
+    "complaint": "price"
+   },
+   "R162": {
+    "product": "Mountain 29",
+    "complaint": "delivery"
+   },
+   "R164": {
+    "product": "E-City 600",
+    "complaint": "service"
+   },
+   "R166": {
+    "product": "Aero 3",
+    "complaint": "delivery"
+   },
+   "R167": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R169": {
+    "product": "Aero 3",
+    "complaint": "price"
+   },
+   "R171": {
+    "product": "Aero 3",
+    "complaint": "delivery"
+   },
+   "R173": {
+    "product": "City Helmet",
+    "complaint": "delivery"
+   },
+   "R175": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R176": {
+    "product": "E-City 600",
+    "complaint": "assembly"
+   },
+   "R178": {
+    "product": "U-Lock",
+    "complaint": "service"
+   },
+   "R179": {
+    "product": "E-Cargo",
+    "complaint": "assembly"
+   },
+   "R180": {
+    "product": "E-Cargo",
+    "complaint": "none"
+   },
+   "R185": {
+    "product": "Aero 3",
+    "complaint": "repairs"
+   },
+   "R188": {
+    "product": "City 5",
+    "complaint": "service"
+   },
+   "R189": {
+    "product": "Mountain 29",
+    "complaint": "service"
+   },
+   "R192": {
+    "product": "Kids 20",
+    "complaint": "delivery"
+   },
+   "R193": {
+    "product": "City 5",
+    "complaint": "delivery"
+   },
+   "R195": {
+    "product": "E-City 600",
+    "complaint": "assembly"
+   },
+   "R199": {
+    "product": "City 5",
+    "complaint": "delivery"
+   }
+  }
+ },
+ "swarm, chunks of 20": {
+  "form": "swarm, chunks of 20",
+  "seconds": 32.6,
+  "report": {
+   "complaints": {
+    "delivery": 33,
+    "assembly": 20,
+    "repairs": 10,
+    "service": 21,
+    "price": 8
+   },
+   "products": [
+    "E-City 600",
+    "Folding 20",
+    "E-Cargo"
+   ]
+  },
+  "count_error": 30,
+  "products_right": 3,
+  "labels_right": 167,
+  "calls": 10,
+  "input_tokens": 11603,
+  "output_tokens": 1106,
+  "labels": {
+   "R001": {
+    "product": "City 5",
+    "complaint": "service"
+   },
+   "R005": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R011": {
+    "product": "City Helmet",
+    "complaint": "delivery"
+   },
+   "R012": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R013": {
+    "product": "Aero 3",
+    "complaint": "assembly"
+   },
+   "R014": {
+    "product": "Rain Jacket",
+    "complaint": "delivery"
+   },
+   "R016": {
+    "product": "Folding 20",
+    "complaint": "assembly"
+   },
+   "R019": {
+    "product": "E-City 600",
+    "complaint": "repairs"
+   },
+   "R020": {
+    "product": "Gravel Road",
+    "complaint": "repairs"
+   },
+   "R021": {
+    "product": "Mountain 29",
+    "complaint": "repairs"
+   },
+   "R023": {
+    "product": "Mountain 29",
+    "complaint": "service"
+   },
+   "R025": {
+    "product": "E-Trekking",
+    "complaint": "assembly"
+   },
+   "R026": {
+    "product": "Folding 20",
+    "complaint": "service"
+   },
+   "R029": {
+    "product": "E-Cargo",
+    "complaint": "assembly"
+   },
+   "R030": {
+    "product": "Rain Jacket",
+    "complaint": "price"
+   },
+   "R031": {
+    "product": "Kids 20",
+    "complaint": "delivery"
+   },
+   "R032": {
+    "product": "E-Cargo",
+    "complaint": "service"
+   },
+   "R034": {
+    "product": "City Helmet",
+    "complaint": "delivery"
+   },
+   "R038": {
+    "product": "Gravel Road",
+    "complaint": "delivery"
+   },
+   "R039": {
+    "product": "Kids 20",
+    "complaint": "assembly"
+   },
+   "R041": {
+    "product": "E-City 600",
+    "complaint": "price"
+   },
+   "R042": {
+    "product": "Mountain 29",
+    "complaint": "service"
+   },
+   "R045": {
+    "product": "E-City 600",
+    "complaint": "assembly"
+   },
+   "R047": {
+    "product": "Mountain 29",
+    "complaint": "delivery"
+   },
+   "R051": {
+    "product": "Gravel Road",
+    "complaint": "delivery"
+   },
+   "R052": {
+    "product": "Rain Jacket",
+    "complaint": "service"
+   },
+   "R053": {
+    "product": "Folding 20",
+    "complaint": "assembly"
+   },
+   "R055": {
+    "product": "City 5",
+    "complaint": "delivery"
+   },
+   "R056": {
+    "product": "U-Lock",
+    "complaint": "delivery"
+   },
+   "R059": {
+    "product": "Gravel Road",
+    "complaint": "price"
+   },
+   "R060": {
+    "product": "U-Lock",
+    "complaint": "delivery"
+   },
+   "R061": {
+    "product": "Kids 20",
+    "complaint": "delivery"
+   },
+   "R064": {
+    "product": "City Helmet",
+    "complaint": "service"
+   },
+   "R068": {
+    "product": "E-City 600",
+    "complaint": "price"
+   },
+   "R069": {
+    "product": "Folding 20",
+    "complaint": "assembly"
+   },
+   "R073": {
+    "product": "E-Cargo",
+    "complaint": "service"
+   },
+   "R074": {
+    "product": "E-City 600",
+    "complaint": "assembly"
+   },
+   "R075": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R076": {
+    "product": "Kids 20",
+    "complaint": "assembly"
+   },
+   "R078": {
+    "product": "E-Trekking",
+    "complaint": "assembly"
+   },
+   "R081": {
+    "product": "E-City 600",
+    "complaint": "service"
+   },
+   "R082": {
+    "product": "City Helmet",
+    "complaint": "service"
+   },
+   "R083": {
+    "product": "Folding 20",
+    "complaint": "assembly"
+   },
+   "R084": {
+    "product": "Folding 20",
+    "complaint": "assembly"
+   },
+   "R085": {
+    "product": "Aero 3",
+    "complaint": "delivery"
+   },
+   "R086": {
+    "product": "Mountain 29",
+    "complaint": "price"
+   },
+   "R088": {
+    "product": "Folding 20",
+    "complaint": "price"
+   },
+   "R090": {
+    "product": "Gravel Road",
+    "complaint": "delivery"
+   },
+   "R091": {
+    "product": "E-Cargo",
+    "complaint": "repairs"
+   },
+   "R092": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R093": {
+    "product": "City Helmet",
+    "complaint": "delivery"
+   },
+   "R095": {
+    "product": "Rain Jacket",
+    "complaint": "service"
+   },
+   "R096": {
+    "product": "E-Cargo",
+    "complaint": "delivery"
+   },
+   "R098": {
+    "product": "E-City 600",
+    "complaint": "assembly"
+   },
+   "R100": {
+    "product": "Folding 20",
+    "complaint": "repairs"
+   },
+   "R101": {
+    "product": "E-Trekking",
+    "complaint": "service"
+   },
+   "R106": {
+    "product": "Rain Jacket",
+    "complaint": "delivery"
+   },
+   "R112": {
+    "product": "E-Trekking",
+    "complaint": "service"
+   },
+   "R113": {
+    "product": "City 5",
+    "complaint": "delivery"
+   },
+   "R117": {
+    "product": "Folding 20",
+    "complaint": "delivery"
+   },
+   "R119": {
+    "product": "U-Lock",
+    "complaint": "service"
+   },
+   "R123": {
+    "product": "Folding 20",
+    "complaint": "service"
+   },
+   "R128": {
+    "product": "E-City 600",
+    "complaint": "service"
+   },
+   "R130": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R134": {
+    "product": "E-Cargo",
+    "complaint": "delivery"
+   },
+   "R138": {
+    "product": "Kids 20",
+    "complaint": "service"
+   },
+   "R140": {
+    "product": "E-City 600",
+    "complaint": "repairs"
+   },
+   "R141": {
+    "product": "E-Cargo",
+    "complaint": "assembly"
+   },
+   "R142": {
+    "product": "E-Cargo",
+    "complaint": "delivery"
+   },
+   "R144": {
+    "product": "Mountain 29",
+    "complaint": "service"
+   },
+   "R145": {
+    "product": "Kids 20",
+    "complaint": "repairs"
+   },
+   "R146": {
+    "product": "Kids 20",
+    "complaint": "assembly"
+   },
+   "R147": {
+    "product": "Gravel Road",
+    "complaint": "assembly"
+   },
+   "R151": {
+    "product": "Folding 20",
+    "complaint": "repairs"
+   },
+   "R152": {
+    "product": "U-Lock",
+    "complaint": "delivery"
+   },
+   "R153": {
+    "product": "Folding 20",
+    "complaint": "delivery"
+   },
+   "R154": {
+    "product": "Mountain 29",
+    "complaint": "price"
+   },
+   "R156": {
+    "product": "E-City 600",
+    "complaint": "service"
+   },
+   "R161": {
+    "product": "E-Trekking",
+    "complaint": "price"
+   },
+   "R162": {
+    "product": "Mountain 29",
+    "complaint": "delivery"
+   },
+   "R167": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R171": {
+    "product": "Aero 3",
+    "complaint": "delivery"
+   },
+   "R175": {
+    "product": "E-City 600",
+    "complaint": "delivery"
+   },
+   "R176": {
+    "product": "E-City 600",
+    "complaint": "assembly"
+   },
+   "R178": {
+    "product": "U-Lock",
+    "complaint": "service"
+   },
+   "R179": {
+    "product": "E-Cargo",
+    "complaint": "assembly"
+   },
+   "R185": {
+    "product": "Aero 3",
+    "complaint": "repairs"
+   },
+   "R188": {
+    "product": "City 5",
+    "complaint": "service"
+   },
+   "R193": {
+    "product": "City 5",
+    "complaint": "delivery"
+   },
+   "R194": {
+    "product": "City 5",
+    "complaint": "repairs"
+   },
+   "R195": {
+    "product": "Gravel Road",
+    "complaint": "assembly"
+   },
+   "R199": {
+    "product": "City 5",
+    "complaint": "delivery"
+   }
+  }
+ },
+ "swarm that counts": {
+  "form": "swarm that counts",
+  "seconds": 15.4,
+  "report": {
+   "complaints": {
+    "delivery": 44,
+    "assembly": 15,
+    "repairs": 24,
+    "service": 36,
+    "price": 20
+   },
+   "products": []
+  },
+  "count_error": 27,
+  "products_right": 0,
+  "labels_right": null,
+  "calls": 20,
+  "input_tokens": 12913,
+  "output_tokens": 780,
+  "labels": {}
+ }
+}
