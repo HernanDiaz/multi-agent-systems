@@ -51,7 +51,6 @@ Each chapter has its notebook on Google Colab and its video, with Robotín and t
 - To use Claude Haiku instead, follow the steps in the notebook: save your API key as a Colab secret named `ANTHROPIC_API_KEY` and set `USE_CLAUDE = True`. It is optional and paid by you; the book's figures are Qwen's.
 - The notebooks download the `en/data/` and `en/shared/` folders of this repository by themselves the first time.
 - A full experiment takes hours; the notebooks run short samples, and the full results the book cites are saved in `data/results/chapter_N/`, so the exercises marked "no GPU" can be done with them. The figures may change slightly with another GPU or other library versions.
-- The exercises that need the GPU and don't fit in the notebook are in `exercises.py`, in the chapter's folder inside `data/results/`. Run them from the `en/` folder, for example `python data/results/chapter_12/exercises.py`.
 
 ---
 
@@ -70,7 +69,7 @@ en/
 │   ├── north_cycles/      ← The store's program the software team works on
 │   ├── tasks/             ← The tasks of chapter 12, with their hidden tests
 │   ├── traces/            ← Saved traces analyzed in chapter 11
-│   └── results/           ← Each chapter's results and the programs of its exercises
+│   └── results/           ← The results of the book's experiments
 ├── notebook/N/        ← The book's links to each notebook on Colab
 └── video/N/           ← The book's links to each video
 ```
@@ -90,7 +89,7 @@ North Cycles, its customers and all its data are fictional. Every case bank has 
 | `purchasing/` | The purchases from suppliers, with their maximum price |
 | `north_cycles/` and `tasks/` | The store's management program, with its tests, and the tasks with hidden tests (chapter 12) |
 | `traces/` | Saved traces analyzed in chapter 11: chapter 1's team, with the labels of its failures, and chapter 5's debates |
-| `results/` | The book's runs with their traces, and the programs of each chapter's practice and exercises |
+| `results/` | The book's runs with their traces, chapter by chapter |
 
 ---
 

@@ -51,7 +51,6 @@ Cada capítulo tiene su cuaderno en Google Colab y su vídeo, con Robotín y el 
 - Activa la GPU gratuita: *Entorno de ejecución → Cambiar tipo de entorno de ejecución → GPU T4*. El modelo ocupa unos 8 GB y la primera vez tarda unos minutos en descargarse. Las partes que no llaman al modelo, como las hormigas del capítulo 6, no necesitan GPU.
 - Los cuadernos descargan solos, la primera vez, las carpetas `datos/` y `comun_libro/` de este repositorio.
 - Un experimento completo lleva horas; los cuadernos traen ejemplos cortos, y los resultados completos que cita el libro están guardados en `datos/resultados/capitulo_N/`, así que los ejercicios marcados «sin GPU» se hacen con ellos. Las cifras pueden variar un poco con otra GPU u otras versiones de las bibliotecas.
-- Los ejercicios que necesitan la GPU y no caben en el cuaderno están en `ejercicios.py`, en la carpeta del capítulo dentro de `datos/resultados/`. Se ejecutan desde la raíz del repositorio, por ejemplo `python datos/resultados/capitulo_12/ejercicios.py`.
 
 ---
 
@@ -70,7 +69,7 @@ multi-agent-systems/
 │   ├── ciclos_norte/      ← El programa de la tienda en el que trabaja el equipo de software
 │   ├── tareas/            ← Las tareas del capítulo 12, con sus pruebas ocultas
 │   ├── trazas/            ← Trazas guardadas que analiza el capítulo 11
-│   └── resultados/        ← Los resultados de cada capítulo y los programas de sus ejercicios
+│   └── resultados/        ← Los resultados de los experimentos del libro
 ├── cuaderno/N/        ← Los enlaces del libro a cada cuaderno en Colab
 └── video/N/           ← Los enlaces del libro a cada vídeo
 ```
@@ -90,7 +89,7 @@ Ciclos Norte, sus clientes y todos sus datos son inventados. Cada banco de casos
 | `compras/` | Las compras a proveedores, con su precio máximo |
 | `ciclos_norte/` y `tareas/` | El programa de gestión de la tienda, con sus pruebas, y las tareas con pruebas ocultas (capítulo 12) |
 | `trazas/` | Trazas guardadas que analiza el capítulo 11: el equipo del capítulo 1, con las etiquetas de sus fallos, y los debates del capítulo 5 |
-| `resultados/` | Las ejecuciones del libro con sus trazas, y los programas de la práctica y de los ejercicios de cada capítulo |
+| `resultados/` | Las ejecuciones del libro con sus trazas, capítulo a capítulo |
 
 ---
 
