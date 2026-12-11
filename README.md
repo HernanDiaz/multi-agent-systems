@@ -1,7 +1,7 @@
 <!-- Encabezado en HTML: GitHub Pages no interpreta Markdown dentro de un <div>, y así se ve igual en los dos sitios. -->
 <div align="center">
   <h1>Sistemas multiagente</h1>
-  <h3><em>Equipos de agentes que se reparten el trabajo, se comunican y se vigilan, medidos frente a un agente solo, con modelos abiertos en Python</em></h3>
+  <h3><em>Diseñar y evaluar equipos de agentes con modelos abiertos en Python</em></h3>
   <p>por <strong>Hernán Díaz Rodríguez, PhD</strong> · Profesor en la Universidad de Oviedo</p>
   <p>
     <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es"><img src="https://img.shields.io/badge/Licencia-CC%20BY--NC%204.0-lightgrey.svg" alt="Licencia: CC BY-NC 4.0"></a>
@@ -112,7 +112,7 @@ El modelo que usan los cuadernos, Qwen3-4B-Instruct-2507, se distribuye con lice
 ```bibtex
 @book{diazrodriguez2026multiagente,
   author    = {Hern{\'a}n D{\'\i}az Rodr{\'\i}guez},
-  title     = {Sistemas multiagente. Equipos de agentes que se reparten el trabajo, se comunican y se vigilan, medidos frente a un agente solo, con modelos abiertos en Python},
+  title     = {Sistemas multiagente. Dise{\~n}ar y evaluar equipos de agentes con modelos abiertos en Python},
   year      = {2026},
   publisher = {Publicaci{\'o}n independiente},
   url       = {https://github.com/HernanDiaz/multi-agent-systems}

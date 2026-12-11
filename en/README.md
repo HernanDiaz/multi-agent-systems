@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Multi-Agent Systems</h1>
-  <h3><em>Agent teams that share the work, talk to each other and check on each other, measured against a single agent with open models in Python</em></h3>
+  <h3><em>Designing and evaluating agent teams with open language models in Python</em></h3>
   <p>by <strong>Hernán Díaz Rodríguez, PhD</strong> · Professor at the University of Oviedo</p>
   <p>
     <a href="https://creativecommons.org/licenses/by-nc/4.0/"><img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg" alt="License: CC BY-NC 4.0"></a>
