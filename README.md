@@ -97,6 +97,23 @@ Ciclos Norte, sus clientes y todos sus datos son inventados. Cada banco de casos
 
 ---
 
+<!-- serie:inicio -->
+## La serie
+
+Este libro forma parte del itinerario **Aplicaciones con LLM** de la colección **IA en práctica**. Cada libro se puede leer por separado, pero este es el orden recomendado, del primer programa con un modelo de lenguaje a los equipos de agentes.
+
+| N.º | Libro | Código | Amazon |
+|---|---|---|---|
+| 5 | Ingeniería de aplicaciones con modelos de lenguaje | [llm-engineering](https://github.com/HernanDiaz/llm-engineering) | [Tapa blanda](https://www.amazon.es/dp/B0HMXCBCTN) · [Kindle](https://www.amazon.es/dp/B0HMXG3NXM) |
+| 6 | Herramientas, MCP y skills | [ai-tools-mcp-skills](https://github.com/HernanDiaz/ai-tools-mcp-skills) | [Tapa blanda](https://www.amazon.es/dp/B0HPDMVMHN) · [Kindle](https://www.amazon.es/dp/B0HPB8LGLC) |
+| 7 | Agentes I: fundamentos | [ai-agents-foundations](https://github.com/HernanDiaz/ai-agents-foundations) | [Tapa blanda](https://www.amazon.es/dp/B0HNJPT51T) · [Kindle](https://www.amazon.es/dp/B0HNHBBPXW) |
+| 8 | Agentes II: trabajar con agentes en proyectos reales | [ai-agents-real-projects](https://github.com/HernanDiaz/ai-agents-real-projects) | [Tapa blanda](https://www.amazon.es/dp/B0HR1DYMHW) · [Kindle](https://www.amazon.es/dp/B0HQZQT9XL) |
+| 9 | **Sistemas multiagente** (este libro) | [multi-agent-systems](https://github.com/HernanDiaz/multi-agent-systems) | [Tapa blanda](https://www.amazon.es/dp/B0HVR3KJ9Q) · [Kindle](https://www.amazon.es/dp/B0HVR7HGFK) |
+
+---
+
+<!-- serie:fin -->
+
 ## El autor
 
 **Hernán Díaz Rodríguez** es profesor del Departamento de Ciencias de la Computación e Inteligencia Artificial de la **Universidad de Oviedo**, donde se doctoró en Informática. Trabajó cinco años como ingeniero de software en el **CERN**.
